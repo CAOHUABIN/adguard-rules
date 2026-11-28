@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.11.28.0416
-# Last modified: 2026-11-28T04:16:26+07:00
+# Version: 2026.11.29.0415
+# Last modified: 2026-11-29T04:15:57+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 100905
+# 唯一域名数: 100917
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -2336,6 +2336,7 @@
 0.0.0.0 6p6vcukqz.com
 0.0.0.0 6pal.consobaby.com
 0.0.0.0 6ped2nd3yp.com
+0.0.0.0 6pmdcigfjy.com
 0.0.0.0 6px1vsaq0h.com
 0.0.0.0 6q77vsjez1.com
 0.0.0.0 6qcvth5fb.com
@@ -2600,6 +2601,7 @@
 0.0.0.0 7soyhrnb.xyz
 0.0.0.0 7ssw.cn
 0.0.0.0 7sz0wdk7.xyz
+0.0.0.0 7tbs5iz3q6.com
 0.0.0.0 7tshsz6k1.com
 0.0.0.0 7u7jwonbf.com
 0.0.0.0 7ue931y0gn.com
@@ -11667,6 +11669,7 @@
 0.0.0.0 awecre.com
 0.0.0.0 awecrptjmp.com
 0.0.0.0 aweekyeasty.com
+0.0.0.0 awej1m7rwu.com
 0.0.0.0 awejmp.com
 0.0.0.0 awembd.com
 0.0.0.0 awemdia.com
@@ -13726,6 +13729,7 @@
 0.0.0.0 bima.weathercn.com
 0.0.0.0 bimbim.com
 0.0.0.0 bimboramtils.com
+0.0.0.0 bimbutzhlm.icu
 0.0.0.0 biminibliss.rwbimini.com
 0.0.0.0 bimkikamraw.in
 0.0.0.0 bin-layer.de
@@ -21614,6 +21618,7 @@
 0.0.0.0 czejcgnayfcpg.space
 0.0.0.0 czeqjvr.com
 0.0.0.0 czernik.org
+0.0.0.0 czeudfxm.com
 0.0.0.0 czf.cchfjz.com
 0.0.0.0 czfkfrlqbbqjb.website
 0.0.0.0 czfqzozhchalv.online
@@ -30299,6 +30304,7 @@
 0.0.0.0 eperfectdata.com
 0.0.0.0 epernn.cn
 0.0.0.0 epezqy.plaisio.gr
+0.0.0.0 epfbzwz7ni.com
 0.0.0.0 epfpjvxydyxux.website
 0.0.0.0 epglwmppludtu.online
 0.0.0.0 ephesiansavvyinto.com
@@ -66761,6 +66767,7 @@
 0.0.0.0 proadscdn.com
 0.0.0.0 proapoetics.com
 0.0.0.0 proasuresh.com
+0.0.0.0 probability31.com
 0.0.0.0 probablebassinvoke.com
 0.0.0.0 probablepartner.com
 0.0.0.0 probandfrizzes.com
@@ -68067,6 +68074,7 @@
 0.0.0.0 qbhsocu.com
 0.0.0.0 qbiapxkofrlix.online
 0.0.0.0 qbiavgzkhyqji.space
+0.0.0.0 qbicp2n4d4.com
 0.0.0.0 qbipmmfyscior.site
 0.0.0.0 qbixxhbamudnt.space
 0.0.0.0 qbjjhdagqlpbm.site
@@ -68456,6 +68464,7 @@
 0.0.0.0 qiximed.com
 0.0.0.0 qixipi.kathykuohome.com
 0.0.0.0 qixledkawgizq.space
+0.0.0.0 qixw9yf7wy.com
 0.0.0.0 qiydigatu.com
 0.0.0.0 qiye11.ejunshi.net
 0.0.0.0 qiyeb.iaskbus.com
@@ -73681,6 +73690,7 @@
 0.0.0.0 sbrxqximkoeig.website
 0.0.0.0 sbsbetlinfevn.site
 0.0.0.0 sbttlj.togetter.com
+0.0.0.0 sbvpsl7wxa.com
 0.0.0.0 sbvxtnnfuwnkv.space
 0.0.0.0 sbw.ysjweb.com
 0.0.0.0 sbwpwveyqunmi.space
@@ -74213,6 +74223,7 @@
 0.0.0.0 sdtsad.com
 0.0.0.0 sdtwvqywgbjgw.website
 0.0.0.0 sdtzadpayrgsc.space
+0.0.0.0 sdveio8xk2.com
 0.0.0.0 sdvfvgj.cn
 0.0.0.0 sdvpvjlspoz.com
 0.0.0.0 sdvsv.com
@@ -95834,6 +95845,7 @@
 0.0.0.0 wwww.adleads.com
 0.0.0.0 wwxeyxdyyitzl.space
 0.0.0.0 wwxufo.com
+0.0.0.0 wwyheoyifctigp.com
 0.0.0.0 wwyoqaf3g.com
 0.0.0.0 wwyorfapt.in
 0.0.0.0 wwyoyuutoudbf.space
