@@ -74,10 +74,15 @@ def main():
     L.append("")
     L.append("> 以下均为 **jsDelivr CDN 加速地址，国内可直接访问**（GitHub raw 在国内常无法访问，仅作海外备用）。")
     L.append("")
-    L.append("| 用途 | 订阅地址 |")
-    L.append("|---|---|")
-    L.append("| DNS 拦截（AdGuard `||域名^` 格式，推荐） | https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/dns_blocklist_adguard.txt |")
-    L.append("| Safari 精简拦截规则（主机名版，约 4.9 万条） | https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/safari_rules.txt |")
+    subs = [
+        ("DNS 拦截（AdGuard `||域名^` 格式，推荐）", "dns_blocklist_adguard.txt"),
+        ("Safari 精简拦截规则（主机名版，约 4.9 万条）", "safari_rules.txt"),
+    ]
+    for label, fn in subs:
+        L.append(f"**{label}**")
+        L.append("")
+        L.append(f"https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/{fn}")
+        L.append("")
     L.append("")
     L.append("> **注意**：全格式规则 `adguard_rules_merged.txt` 与国际 DNS 的纯域名/hosts 格式体积过大，已移出 CDN 仓库以保证单包在 jsDelivr 50MB 上限内；CDN 仅分发上方 AdGuard `||域名^` 格式与 Safari 精简版，拦截域名集合与纯域名/hosts 格式完全相同。")
     L.append("")
@@ -87,22 +92,26 @@ def main():
     L.append("")
     L.append("由 AdGuard Chinese filter + EasyList China + 乘风(CJX) + anti-AD + jiekouAD + AWAvenue Ads Rule 合并去重生成，专为国内网络环境整理，不含国际全量列表，体积更小、误伤更低。")
     L.append("")
-    L.append("| 用途 | 订阅地址 |")
-    L.append("|---|---|")
-    L.append("| 国内 DNS 拦截（AdGuard `||域名^` 格式） | https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/dns_cn_blocklist_adguard.txt |")
-    L.append("| 国内 DNS 拦截（一行一个域名） | https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/dns_cn_blocklist.txt |")
-    L.append("| 国内 DNS 拦截（hosts 格式） | https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/dns_cn_blocklist_hosts.txt |")
-    L.append("| 国内全格式广告过滤规则 | https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/adguard_cn_rules.txt |")
-    L.append("| 国内 Safari 精简（iPhone/iPad AdGuard，约4.9万条） | https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/safari_cn_rules.txt |")
+    cn_subs = [
+        ("国内 DNS 拦截（AdGuard `||域名^` 格式，推荐）", "dns_cn_blocklist_adguard.txt"),
+        ("国内 DNS 拦截（一行一个域名）", "dns_cn_blocklist.txt"),
+        ("国内 DNS 拦截（hosts 格式）", "dns_cn_blocklist_hosts.txt"),
+        ("国内全格式广告过滤规则", "adguard_cn_rules.txt"),
+        ("国内 Safari 精简（iPhone/iPad AdGuard，约 4.9 万条）", "safari_cn_rules.txt"),
+    ]
+    for label, fn in cn_subs:
+        L.append(f"**{label}**")
+        L.append("")
+        L.append(f"https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/{fn}")
+        L.append("")
     L.append("")
     L.append("> 需要同时拦截国际站点广告时，建议叠加全量规则或国际通用列表。")
     L.append("")
     L.append("## 合并来源")
     L.append("")
-    L.append("| 类别 | 规则列表 | 规则数 | 订阅地址 |")
-    L.append("|---|---|---:|---|")
     for cat, name, cnt, url in sources:
-        L.append(f"| {cat} | {name} | {cnt} | {url} |")
+        L.append(f"- **[{cat}] {name}**（{cnt} 条）")
+        L.append(f"  {url}")
     L.append("")
     L.append("## 说明")
     L.append("")
