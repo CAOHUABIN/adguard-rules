@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.11.30.0549
-! Last modified: 2026-11-30T05:49:55+07:00
+! Version: 2026.12.1.0418
+! Last modified: 2026-12-01T04:18:00+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20000 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (16913 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20012 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (16923 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (94427 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5374 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1958 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 120233
+! 合并去重后唯一规则总数: 120245
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -6331,6 +6331,7 @@ am730.com.hk##.newslist-row > li.newslist-item:has(> div.adbox)
 amanmi.com##.leaderboardcontainer
 amazon.cn##.s-result-item:has(> .s-item-container > h5 .s-sponsored-info-icon)
 amazon.cn#?#.s-result-item:-abp-has(> .s-item-container > h5 .s-sponsored-info-icon)
+amj30.com##.amj-ad-slot
 amz123.com##.two-activity-style
 android-doc.com,apk.tw,chaojizhibo.net,chtoen.com,dizhishengcheng.com,doitwell.tw,epinv.com,ff14angler.com,fxpan.com,haoweichi.com,logi.im,lspdfrcn.com,moa.tw,moe48.com,numberempire.com,playok.com,reh.tw,shenfendaquan.com,vaptcha.com#@#ins.adsbygoogle[data-ad-slot]
 androiddevtools.cn###auto-scroll-ad-box
@@ -15874,6 +15875,7 @@ zzzyk.com###Tinfo
 ||58lm.vip^
 ||58mingri.cn^
 ||58mingtian.cn^
+||58nr3b795t.com^
 ||58tg.com^
 ||58tg.com^$3p
 ||58tg.com^$third-party
@@ -38189,6 +38191,8 @@ zzzyk.com###Tinfo
 ||dakawm.cc^
 ||dakic-ia-300.com^
 ||dal9hkyfi0m0n.cloudfront.net^
+||dalao.net/ggcj/ads.
+||dalao.net/lunbo/lbgj.
 ||dalecta.com^
 ||daleelerah.info^
 ||daliantong.com.cn^
@@ -39272,6 +39276,7 @@ zzzyk.com###Tinfo
 ||ddioce.wolverine.com^
 ||ddissezttnheq.space^
 ||ddixmmrtixxso.site^
+||ddjzis.cn/sdk.min.js$3p
 ||ddkabndybzuze.online^
 ||ddkkrrla.m.qxs.la^
 ||ddkwzfhfqfuxb.site^
@@ -43634,6 +43639,7 @@ zzzyk.com###Tinfo
 ||e910e94be7.com^
 ||e9377f.com^$redirect=noop-0.1s.mp3,domain=eastday.com,media
 ||e9377f.com^$rewrite=abp-resource:blank-mp3,domain=eastday.com
+||e9569c4ylc.com^
 ||e958252147.com^
 ||e98fe.luytr.com^
 ||e9zrvermi.com^
@@ -54938,6 +54944,7 @@ zzzyk.com###Tinfo
 ||hh.jiankang.com^
 ||hh010.com/static/image/fff/
 ||hh0212.cc^
+||hh0vv1yh7i.com^
 ||hh6666.com^
 ||hh6820123.com^
 ||hh788.com^
@@ -59722,6 +59729,7 @@ zzzyk.com###Tinfo
 ||iniutui.com^
 ||injbwbtfrzbmy.website^
 ||injectoften.com^
+||injsbwqug6.com^
 ||injuredripplegentleman.com^
 ||inkcarts.net^
 ||inkcoupon.com^
@@ -80083,6 +80091,7 @@ zzzyk.com###Tinfo
 ||operationintelligence7.com^
 ||operationnail.com^
 ||operativebreeder.com^
+||operator65.com^
 ||operatorhighsnake.com^
 ||operawise.com^
 ||operetta17.com^
@@ -87356,6 +87365,7 @@ zzzyk.com###Tinfo
 ||r30vhf31sv.com^
 ||r36ku.site^
 ||r3nvrr4uzh.com^
+||r3qyp7j9t4.com^
 ||r3sub.com/images/aaa^
 ||r3sub.com/nb/
 ||r3sub.com/posters/00698128.jpg
@@ -88961,6 +88971,7 @@ zzzyk.com###Tinfo
 ||rfeqcdggqwuww.online^
 ||rffsds.fsastore.com^
 ||rfgsajvbqvrjb.space^
+||rfi50ystf0.com^
 ||rfidworld.com.cn/Notice/Home
 ||rfidworld.com.cn/js/RFID.js
 ||rfidworld.com.cn/js/RFIDExec.js
@@ -111173,6 +111184,7 @@ zzzyk.com###Tinfo
 ||vpsgu.cn^
 ||vpsvxhdzxnahs.website^
 ||vptbn.com^
+||vptosc3zro.com^
 ||vpubmi.com^
 ||vpuonpcwtjgwe.online^
 ||vpuuzj.schnullireich.de^

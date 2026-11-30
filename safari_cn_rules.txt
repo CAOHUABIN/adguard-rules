@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.11.30.0549
-! Last modified: 2026-11-30T05:49:56+07:00
+! Version: 2026.12.1.0418
+! Last modified: 2026-12-01T04:18:00+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/101365（按来源收录数优先截取）
+! 覆盖域名: 49000/101373（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -2903,6 +2903,7 @@
 ||56l9o1j3lk.com^
 ||56wj96l0x.com^
 ||56yk.com^
+||58nr3b795t.com^
 ||595image.com^
 ||5b2de2d8g.com^
 ||5b518c8he0.com^
@@ -3747,6 +3748,7 @@
 ||e68k5d1yw6.com^
 ||e75liqii98.com^
 ||e81j0an3d.com^
+||e9569c4ylc.com^
 ||e9zrvermi.com^
 ||eabids.com^
 ||ead2qybt9e.com^
@@ -4167,6 +4169,7 @@
 ||hfqarnolmm.com^
 ||hfrkamhoz.com^
 ||hg237nbher.com^
+||hh0vv1yh7i.com^
 ||hhba03201kdh.com^
 ||hhba03211kdh.com^
 ||hhba03221kdh.com^
@@ -4302,6 +4305,7 @@
 ||incapacity75.top^
 ||inception27.com^
 ||information43.com^
+||injsbwqug6.com^
 ||innveu2ji6.com^
 ||ino4637d0.com^
 ||institution2.com^
@@ -4900,6 +4904,7 @@
 ||open.oneplus.net^
 ||openrcv.baidu.com^
 ||operation67.com^
+||operator65.com^
 ||operetta17.com^
 ||opev2lhm7h.com^
 ||opg4g472vl.com^
@@ -5149,6 +5154,7 @@
 ||qzs43ai3p.com^
 ||r0d2dzltw7.com^
 ||r27y52dd7.com^
+||r3qyp7j9t4.com^
 ||r4uws5iu3g.com^
 ||r5n8ic3on.com^
 ||r6yigjfvp.com^
@@ -5186,6 +5192,7 @@
 ||revocation30.com^
 ||rf10b9mq8.com^
 ||rf7wv5iip.com^
+||rfi50ystf0.com^
 ||rfk2ddbh9.com^
 ||rgaagnida.com^
 ||rgdnlzsth.icu^
@@ -5715,6 +5722,7 @@
 ||volume68.top^
 ||vophiptv.com^
 ||vovvrpueuffrjw.com^
+||vptosc3zro.com^
 ||vpw1lig85.com^
 ||vpx4fmj4z6.com^
 ||vpxyw6rbv3.com^
@@ -49002,11 +49010,3 @@
 ||jqkcett.icu^
 ||jqki.cn^
 ||jqkncwgomcsaf.site^
-||jqktoecjleeuh.website^
-||jqlpnqzcnehhb.site^
-||jqlrrfgqthdvn.online^
-||jqlvpjklvlnyw.online^
-||jqlzwb.bauhaus.fi^
-||jqmrfjqmhtdpd.space^
-||jqmt.qq.com^
-||jqmwcfrmhzmqd.online^

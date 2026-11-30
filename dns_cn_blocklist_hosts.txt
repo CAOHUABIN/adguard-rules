@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.11.30.0549
-# Last modified: 2026-11-30T05:49:56+07:00
+# Version: 2026.12.1.0418
+# Last modified: 2026-12-01T04:18:00+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 101669
+# 唯一域名数: 101677
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -1945,6 +1945,7 @@
 0.0.0.0 58lm.vip
 0.0.0.0 58mingri.cn
 0.0.0.0 58mingtian.cn
+0.0.0.0 58nr3b795t.com
 0.0.0.0 58tg.com
 0.0.0.0 58xiao.cn
 0.0.0.0 58xwz.cn
@@ -28307,6 +28308,7 @@
 0.0.0.0 e8ys.com
 0.0.0.0 e90m7tos2.com
 0.0.0.0 e910e94be7.com
+0.0.0.0 e9569c4ylc.com
 0.0.0.0 e958252147.com
 0.0.0.0 e98fe.luytr.com
 0.0.0.0 e9zrvermi.com
@@ -39100,6 +39102,7 @@
 0.0.0.0 hgzqyoxssozyp.space
 0.0.0.0 hh.jiankang.com
 0.0.0.0 hh0212.cc
+0.0.0.0 hh0vv1yh7i.com
 0.0.0.0 hh6666.com
 0.0.0.0 hh6820123.com
 0.0.0.0 hh788.com
@@ -43599,6 +43602,7 @@
 0.0.0.0 iniutui.com
 0.0.0.0 injbwbtfrzbmy.website
 0.0.0.0 injectoften.com
+0.0.0.0 injsbwqug6.com
 0.0.0.0 injuredripplegentleman.com
 0.0.0.0 inkcarts.net
 0.0.0.0 inkcoupon.com
@@ -63044,6 +63048,7 @@
 0.0.0.0 operationintelligence7.com
 0.0.0.0 operationnail.com
 0.0.0.0 operativebreeder.com
+0.0.0.0 operator65.com
 0.0.0.0 operatorhighsnake.com
 0.0.0.0 operawise.com
 0.0.0.0 operetta17.com
@@ -69989,6 +69994,7 @@
 0.0.0.0 r30vhf31sv.com
 0.0.0.0 r36ku.site
 0.0.0.0 r3nvrr4uzh.com
+0.0.0.0 r3qyp7j9t4.com
 0.0.0.0 r40xff8q48.com
 0.0.0.0 r42tag.com
 0.0.0.0 r44r4l5na1.com
@@ -71575,6 +71581,7 @@
 0.0.0.0 rfeqcdggqwuww.online
 0.0.0.0 rffsds.fsastore.com
 0.0.0.0 rfgsajvbqvrjb.space
+0.0.0.0 rfi50ystf0.com
 0.0.0.0 rfihub.com
 0.0.0.0 rfihub.net
 0.0.0.0 rfiimntrbauqn.website
@@ -93153,6 +93160,7 @@
 0.0.0.0 vpsgu.cn
 0.0.0.0 vpsvxhdzxnahs.website
 0.0.0.0 vptbn.com
+0.0.0.0 vptosc3zro.com
 0.0.0.0 vpubmi.com
 0.0.0.0 vpuonpcwtjgwe.online
 0.0.0.0 vpuuzj.schnullireich.de
