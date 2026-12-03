@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.3.0419
-! Last modified: 2026-12-03T04:19:20+07:00
+! Version: 2026.12.4.0420
+! Last modified: 2026-12-04T04:20:09+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/101439（按来源收录数优先截取）
+! 覆盖域名: 49000/101432（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -2857,6 +2857,7 @@
 ||43y3q8h5mz.com^
 ||444223564.xyz^
 ||44b2zlch5q.com^
+||45myi5mxf.com^
 ||4667gwyg1.com^
 ||46q8oxohlt.com^
 ||48dswtxkw.com^
@@ -2887,6 +2888,7 @@
 ||4xdma060ad.com^
 ||4xr7sy3gu.com^
 ||4yduy53ik.com^
+||4z6d2u4uu.com^
 ||4zm6p17ppr.com^
 ||51tongji.trafficmanager.net^
 ||51y5.net^
@@ -3140,6 +3142,7 @@
 ||aa3zx8wko.top^
 ||aa52jm08ly.com^
 ||aa7hzjsow.com^
+||aar2axdd3.com^
 ||ab.cnbanbao.com^
 ||ab1bhie0c.com^
 ||ab41q03rvf.com^
@@ -3754,7 +3757,6 @@
 ||dwchovra.com^
 ||dwh3rjyzxj.com^
 ||dwjlxiuio.com^
-||dwyeuy.com^
 ||dxp.baidu.com^
 ||dxzgwti.com^
 ||dynamo57.com^
@@ -4185,7 +4187,6 @@
 ||herculean57.com^
 ||heuristic95.top^
 ||hffxc.com^
-||hfisngksng.com^
 ||hfqarnolmm.com^
 ||hfrkamhoz.com^
 ||hg237nbher.com^
@@ -4303,9 +4304,7 @@
 ||ilyf4amifh.com^
 ||im-x.jd.com^
 ||imasdk.googleapis.com^
-||img.175532.com^
 ||img.263y.com^
-||img.911787.com^
 ||img.zuowenwang.net^
 ||img1.eywdf.com^
 ||img1.hblds.com^
@@ -4512,7 +4511,6 @@
 ||kqmz0ym0fo.com^
 ||kqzyfj.com^
 ||kr1cbkoow.com^
-||krbulhb.com^
 ||kreirkaer.com^
 ||krhi1dc7m.com^
 ||krmxearc1.com^
@@ -4565,7 +4563,6 @@
 ||lftw3i7d5.com^
 ||lgaekait.com^
 ||lgu7in90o.com^
-||lh1dki82.com^
 ||lh6s24tadl.com^
 ||lht8yhbbl.com^
 ||likelihood55.com^
@@ -4699,7 +4696,6 @@
 ||megaihargi.com^
 ||meihu56.cn^
 ||membrane68.com^
-||mernrza.com^
 ||metheny.cn^
 ||metrika.yandex.ru^
 ||mg0pfou5o.com^
@@ -4710,8 +4706,10 @@
 ||mhittahqa.com^
 ||mhlxxxekfd.com^
 ||mhmciof8ef.com^
+||mhw00qjpn.com^
 ||mi1804pen.com^
 ||mi1pbnrk8d.com^
+||mi2zs39i1.com^
 ||miaozhen.com^
 ||mias92zmaf.com^
 ||microscope9.com^
@@ -4777,7 +4775,6 @@
 ||n2xj2mxg3z.com^
 ||n3567.com^
 ||n4kd6phdxw.com^
-||n55ylc001.vip^
 ||n6al211kbp.com^
 ||n6pepvekwa.com^
 ||n7fyrdeen.com^
@@ -4961,6 +4958,7 @@
 ||p4p.sina.com.cn^
 ||p5si0mu8u7.com^
 ||p66jed4iv.com^
+||p6kw8oizo.com^
 ||p6q6qpze3f.com^
 ||p99c3kwxg.com^
 ||paintbrush27.top^
@@ -5118,6 +5116,7 @@
 ||qenb2pxx.xyz^
 ||qezkdby1jj.com^
 ||qf51ho9qtz.com^
+||qfc8iw6zn.com^
 ||qgreedreau.com^
 ||qhaelqata.com^
 ||qhangrotl.com^
@@ -5203,7 +5202,6 @@
 ||remainder38.com^
 ||remedyy46.com^
 ||renamereptiliantrance.com^
-||renrenkanpian.com^
 ||reportlog.dftoutiao.com^
 ||reservation35.top^
 ||retrieval-bd.duote.com^
@@ -5330,7 +5328,6 @@
 ||shiyiyuefalkjui.com^
 ||shuzilm.cn^
 ||shxubwa.xyz^
-||sikncs.com^
 ||similarity98.com^
 ||simplewebanalysis.com^
 ||sj2xvswu3r.com^
@@ -5339,6 +5336,7 @@
 ||skirmish33.top^
 ||sky.dunsuan.com^
 ||sl2qzbsn5.com^
+||slprwfs5k.com^
 ||slz99md2o.com^
 ||sm-cloud.yunsafe.top^
 ||smkqwa.icu^
@@ -5459,7 +5457,6 @@
 ||tgdlqeqpbh.com^
 ||tgurcoinei.com^
 ||thefatherofsalmon.com^
-||theweeklydonut.org^
 ||thj36m3dm.com^
 ||thragmoth.com^
 ||thraittidz.com^
@@ -5792,6 +5789,7 @@
 ||w766ewvx75.com^
 ||w9cvyte89.com^
 ||w9p70nort.com^
+||wackighuqaposf.com^
 ||waioidmwg.com^
 ||waly7k3sg3.com^
 ||wap001.bytravel.cn^
@@ -5837,6 +5835,7 @@
 ||wnacammull.com^
 ||wo30sg1orn.com^
 ||wo6h5tx8w.com^
+||wondering12.com^
 ||worldwide.sogou.com^
 ||wowad.wow-classic.com^
 ||wpsxwkz.com^
@@ -6063,7 +6062,6 @@
 ||yl9c8v1le.com^
 ||ylkvxrimr.com^
 ||ym3jmnu05.com^
-||ymdxl.com^
 ||ynkunarlg.com^
 ||ynwibbkll.com^
 ||yohle.com^
@@ -6152,7 +6150,6 @@
 ||zhuqellv.com^
 ||zig1te84n.com^
 ||zither89.com^
-||ziweuu.com^
 ||ziwl05nrf1.com^
 ||zj5mqsb06x.com^
 ||zj7coeb5i.com^
@@ -30629,7 +30626,6 @@
 ||drau.viessmann.si^
 ||draviteinosine.com^
 ||drawerexperienceletting.com^
-||drawers06.com^
 ||drawersrespectively.com^
 ||drawfxk.com^
 ||drawncooler.com^
@@ -31533,6 +31529,7 @@
 ||dwvohsgysgfrr.online^
 ||dwwpaoatfgjvo.space^
 ||dwxlqmcwoyuub.space^
+||dwyeuy.com^
 ||dwyngjb.icu^
 ||dwzhyllh.com^
 ||dwzymufmsgzlj.online^
@@ -37466,7 +37463,6 @@
 ||fponhion.in^
 ||fpooraaqmxbnc.space^
 ||fposfzmqexyzw.online^
-||fpoyvjgdm.com^
 ||fpozepoxngmmn.site^
 ||fpptmv.mrmarvis.co.uk^
 ||fpqdhexikoire.online^
@@ -42294,6 +42290,7 @@
 ||hfhmqcggyjcne.online^
 ||hficukpfywa.in^
 ||hfikijarghc.in^
+||hfisngksng.com^
 ||hfjk3wa.com^
 ||hfk7j.top^
 ||hflaxbnxpcqwq.online^
@@ -44450,9 +44447,6 @@
 ||ig.igmarkets.com^
 ||ig.nadex.com^
 ||ig.nukefans.net^
-||ig65.vip^
-||ig66.vip^
-||ig67.vip^
 ||igaifhilhbjmt.site^
 ||igame2steam.com^
 ||igaming-warp-service.io^
@@ -45342,10 +45336,12 @@
 ||img-dsp.oss-cn-beijing.aliyuncs.com^
 ||img-x.jd.com^
 ||img.12584.cn^
+||img.175532.com^
 ||img.1whour.com^
 ||img.86yp.cn^
 ||img.88ads.com^
 ||img.88rpg.net^
+||img.911787.com^
 ||img.91p51.com^
 ||img.adnyg.com.w.kunlungr.com^
 ||img.apnanalytics.com^
@@ -49010,3 +49006,7 @@
 ||jpqqpuglphfvt.space^
 ||jprbql.jdsports.fr^
 ||jprtyvsdttwhl.com^
+||jprutbffhyhgi.space^
+||jptgtr.astellas.jp^
+||jptobh.network.com.tr^
+||jptptukicludh.space^

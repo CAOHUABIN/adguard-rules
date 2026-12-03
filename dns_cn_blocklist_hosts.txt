@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.3.0419
-# Last modified: 2026-12-03T04:19:20+07:00
+# Version: 2026.12.4.0420
+# Last modified: 2026-12-04T04:20:09+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 101743
+# 唯一域名数: 101736
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -1614,6 +1614,7 @@
 0.0.0.0 452tapgn.de
 0.0.0.0 459b6951ca.com
 0.0.0.0 45b58980d0.com
+0.0.0.0 45myi5mxf.com
 0.0.0.0 466128.com
 0.0.0.0 4667gwyg1.com
 0.0.0.0 467.red
@@ -1766,6 +1767,7 @@
 0.0.0.0 4y13js.work
 0.0.0.0 4yduy53ik.com
 0.0.0.0 4z48fqo12n.com
+0.0.0.0 4z6d2u4uu.com
 0.0.0.0 4zm6p17ppr.com
 0.0.0.0 5.5ppt.net
 0.0.0.0 5.61.55.143
@@ -5003,6 +5005,7 @@
 0.0.0.0 aaqrvt.thefryecompany.com
 0.0.0.0 aaqryhueblhms.site
 0.0.0.0 aaqzvhtajrveg.online
+0.0.0.0 aar2axdd3.com
 0.0.0.0 aarems.org
 0.0.0.0 aarpannuity.newyorklife.com
 0.0.0.0 aarpfda.newyorklife.com
@@ -26643,7 +26646,6 @@
 0.0.0.0 drau.viessmann.si
 0.0.0.0 draviteinosine.com
 0.0.0.0 drawerexperienceletting.com
-0.0.0.0 drawers06.com
 0.0.0.0 drawersrespectively.com
 0.0.0.0 drawfxk.com
 0.0.0.0 drawknife37.top
@@ -33828,7 +33830,6 @@
 0.0.0.0 fponhion.in
 0.0.0.0 fpooraaqmxbnc.space
 0.0.0.0 fposfzmqexyzw.online
-0.0.0.0 fpoyvjgdm.com
 0.0.0.0 fpozepoxngmmn.site
 0.0.0.0 fpptmv.mrmarvis.co.uk
 0.0.0.0 fpqdhexikoire.online
@@ -41418,9 +41419,6 @@
 0.0.0.0 ig.igmarkets.com
 0.0.0.0 ig.nadex.com
 0.0.0.0 ig.nukefans.net
-0.0.0.0 ig65.vip
-0.0.0.0 ig66.vip
-0.0.0.0 ig67.vip
 0.0.0.0 igaifhilhbjmt.site
 0.0.0.0 igame2steam.com
 0.0.0.0 igaming-warp-service.io
@@ -48980,7 +48978,6 @@
 0.0.0.0 ladxxr.sonovente.com
 0.0.0.0 ladymetro.com
 0.0.0.0 ladysabryna-xxiqlkt.work
-0.0.0.0 lafacw.xyz
 0.0.0.0 laferia.cr
 0.0.0.0 lafontainedessenterue.cn
 0.0.0.0 lafundahyxevo.website
@@ -57054,6 +57051,7 @@
 0.0.0.0 mhuzsmkbekzrk.site
 0.0.0.0 mhvgzqdmtecnc.site
 0.0.0.0 mhvvhwnusnqir.site
+0.0.0.0 mhw00qjpn.com
 0.0.0.0 mhwbhn.tohapi.fr
 0.0.0.0 mhwnlmindermr.space
 0.0.0.0 mhwozc.cn
@@ -57074,6 +57072,7 @@
 0.0.0.0 mi1.cc
 0.0.0.0 mi1804pen.com
 0.0.0.0 mi1pbnrk8d.com
+0.0.0.0 mi2zs39i1.com
 0.0.0.0 mi82ltk3veb7.com
 0.0.0.0 miadates.com
 0.0.0.0 mialbj6.com
@@ -60408,7 +60407,6 @@
 0.0.0.0 njenrdgpthqep.online
 0.0.0.0 njgkzmkkapqjv.online
 0.0.0.0 njgxjzvgsrzfb.website
-0.0.0.0 njhlvz.icu
 0.0.0.0 njhomnejxycer.space
 0.0.0.0 njih.net
 0.0.0.0 njiohggwvhfmx.space
@@ -63642,7 +63640,6 @@
 0.0.0.0 ouhoxibwjvwuz.site
 0.0.0.0 ouiiadyzaieqx.space
 0.0.0.0 ouijarapper.com
-0.0.0.0 ouiokaq.top
 0.0.0.0 ouiwfrtqcwjeu.online
 0.0.0.0 oujaakdigunqy.space
 0.0.0.0 oujudpodmnumr.space
@@ -64204,6 +64201,7 @@
 0.0.0.0 p6-be-pack-sign.pglstatp-toutiao.com
 0.0.0.0 p66-ad.adkwai.com
 0.0.0.0 p66jed4iv.com
+0.0.0.0 p6kw8oizo.com
 0.0.0.0 p6n0g0ia.xyz
 0.0.0.0 p6q6qpze3f.com
 0.0.0.0 p74ugyuur.com
@@ -66378,7 +66376,6 @@
 0.0.0.0 pm.eu.viatrisconnect.it
 0.0.0.0 pm.geniusmonkey.com
 0.0.0.0 pm.pmu.fr
-0.0.0.0 pm.poqwua.cn
 0.0.0.0 pm0.net
 0.0.0.0 pm14.com
 0.0.0.0 pmakzeshoa.in
@@ -68812,6 +68809,7 @@
 0.0.0.0 qfaofgurgui.com
 0.0.0.0 qfbles.elefant.ro
 0.0.0.0 qfc4ac1f6.com
+0.0.0.0 qfc8iw6zn.com
 0.0.0.0 qfcdgy.cn
 0.0.0.0 qfcxpa.dreamcloudsleep.com
 0.0.0.0 qfdilgjxpdevp.online
@@ -69855,7 +69853,6 @@
 0.0.0.0 qxalqljjhzhtv.online
 0.0.0.0 qxauwo.sportisimo.ro
 0.0.0.0 qxawczrzwjrfg.space
-0.0.0.0 qxaz2xcw.com
 0.0.0.0 qxbkmxojrqwkb.online
 0.0.0.0 qxbpi331k.com
 0.0.0.0 qxcqurvolreou.space
@@ -76217,7 +76214,6 @@
 0.0.0.0 shouji360.org
 0.0.0.0 shoujiawang.cn
 0.0.0.0 shoukigaigoors.net
-0.0.0.0 shouldercommandmentlimitless.com
 0.0.0.0 shouliang.52lvgucci.com
 0.0.0.0 shouyili.mobi
 0.0.0.0 shouyoutan.com
@@ -76949,6 +76945,7 @@
 0.0.0.0 slowlyfocuseddose.com
 0.0.0.0 slowupsacrist.com
 0.0.0.0 slpineexyksjm.website
+0.0.0.0 slprwfs5k.com
 0.0.0.0 slqcfosyuqqsj.site
 0.0.0.0 slqdkguiypxzu.online
 0.0.0.0 slqhoitusidsr.site
@@ -89104,7 +89101,6 @@
 0.0.0.0 txgtadnmmwwte.space
 0.0.0.0 txh201a51k.com
 0.0.0.0 txhwoqrtjbfer.online
-0.0.0.0 txhywh.cn
 0.0.0.0 txivjvgsknejc.site
 0.0.0.0 txjfso.com
 0.0.0.0 txjgnbljkekft.space
@@ -89331,7 +89327,6 @@
 0.0.0.0 u346zd.top
 0.0.0.0 u349036.ff112222.com
 0.0.0.0 u39q45jzoj.com
-0.0.0.0 u40pdqw.com
 0.0.0.0 u44.pnc.com
 0.0.0.0 u46.pnc.com
 0.0.0.0 u47.pnc.com
@@ -92262,7 +92257,6 @@
 0.0.0.0 veritrol.com
 0.0.0.0 verizon-branch.locationlabs.com
 0.0.0.0 vermilyerthen.com
-0.0.0.0 vernaellac.com
 0.0.0.0 verse-content.com
 0.0.0.0 verseballs.com
 0.0.0.0 versesbinary.com
@@ -93880,6 +93874,7 @@
 0.0.0.0 wabsyederly.com
 0.0.0.0 waceggtwvsqoz.online
 0.0.0.0 wacimltzklfmg.online
+0.0.0.0 wackighuqaposf.com
 0.0.0.0 wackysketch.com
 0.0.0.0 wadecarbohydrate.com
 0.0.0.0 waeddgujincxb.online
@@ -95263,7 +95258,6 @@
 0.0.0.0 wildlyzonereseptivereseptive.com
 0.0.0.0 wildmatch.com
 0.0.0.0 wildpetalfarm.com
-0.0.0.0 wildwist.com
 0.0.0.0 wildwoodavenue.com
 0.0.0.0 wilecrrlefaxq.space
 0.0.0.0 willcollect.com
@@ -95491,7 +95485,6 @@
 0.0.0.0 wl.eastlady.cn
 0.0.0.0 wl.hd.sohu.com
 0.0.0.0 wl.houyi.baofeng.net
-0.0.0.0 wl.uqwjdhgv.top
 0.0.0.0 wl.xsoftmall.com
 0.0.0.0 wlafx4trk.com
 0.0.0.0 wlbsrcojwcrzo.site
@@ -95710,6 +95703,7 @@
 0.0.0.0 wonderadblock.com
 0.0.0.0 wonderconqueriris.com
 0.0.0.0 wonderhsjnsd.com
+0.0.0.0 wondering12.com
 0.0.0.0 wonderingaffront.com
 0.0.0.0 wonderingtipmortify.com
 0.0.0.0 wondermakings.com
@@ -98739,7 +98733,6 @@
 0.0.0.0 ydwekhadydlnz.space
 0.0.0.0 ydwlkj.com
 0.0.0.0 ydwsjt-2.com
-0.0.0.0 ydxdg.xyz
 0.0.0.0 ydxgph.top
 0.0.0.0 ydyuboloevfpv.space
 0.0.0.0 ydzfkzrmnqplv.site

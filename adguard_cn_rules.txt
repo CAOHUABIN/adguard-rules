@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.3.0419
-! Last modified: 2026-12-03T04:19:19+07:00
+! Version: 2026.12.4.0420
+! Last modified: 2026-12-04T04:20:08+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20038 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (16945 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20007 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (16955 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (94449 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 120313
+! 合并去重后唯一规则总数: 120295
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -9099,6 +9099,7 @@ html-js.com##div[style="margin:10px auto;width:1000px;"]
 htmleaf.com##.htmleaf-adv
 htmlsucai.com,sucai8.cn,ui.cn#@#.adv_img
 httpcn.com##a[href^="http://www.okbmf.com/"] > img
+https://*.*/?$script,3p,header=link:/<https:\/\/googleads\.g\.doubleclick\.net>;/,domain=nanai.tw|foodieteller.com|candylife.tw|uptogo.com.tw|pokemonhubs.com|free.com.tw|daybuy.tw
 huaban.com###top_promotion
 huaban.com##.hb-ad
 huaban.com##.promotion
@@ -10857,8 +10858,6 @@ mysteel.com##body:style(background-image: none !important;)
 mytheme.cn##.ad01
 mywpku.com##.sidebar-recommended
 naifei.im##div[class^="wp-none"]
-nanai.tw,foodieteller.com,candylife.tw,uptogo.com.tw,pokemonhubs.com,free.com.tw,daybuy.tw##+js(abort-on-property-write, __PROXY_META)
-nanai.tw,foodieteller.com,candylife.tw,uptogo.com.tw,pokemonhubs.com,free.com.tw,daybuy.tw##+js(abort-on-property-write, __ad_unblock_id_obfuscation)
 nanai.tw,foodieteller.com,candylife.tw,uptogo.com.tw,pokemonhubs.com,free.com.tw,daybuy.tw##body .code-block
 nanfengyl.com##.index-top-ad1
 nanfengyl.com##.top-ad-txt
@@ -11696,6 +11695,11 @@ romzj.com##.sectionThree
 roomie.tw##div[id^="outer_Post"]
 rou.video##.grid > div[class^="col-span"]:has(> div[class] > div[id^="ts_ad_native"])
 rou.video##.grid > div[class^="col-span"]:has(> div[class] > ins)
+rou.video##aside > section div.border-b:has(> div.min-w-0[style^="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div.min-w-0[style="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div[class][style="display:contents"] > a[href^="/api/hop/"])
+rou.video##div.min-w-0[style^="overflow-anchor:"]
+rou.video##div[data-slot]
 rouman5.com###headlessui-portal-root
 rouman5.com##.col-md-4 > div.row:has(> div.col > div[style] > ins[id])
 rouman5.com##.col-md-4 > div.row:has(> div.col > h5:contains(支持一下吧))
@@ -15436,6 +15440,7 @@ zzzyk.com###Tinfo
 ||452tapgn.de^
 ||459b6951ca.com^
 ||45b58980d0.com^
+||45myi5mxf.com^
 ||466128.com^
 ||4667gwyg1.com^
 ||467.red^
@@ -15601,6 +15606,7 @@ zzzyk.com###Tinfo
 ||4y13js.work^
 ||4yduy53ik.com^
 ||4z48fqo12n.com^
+||4z6d2u4uu.com^
 ||4zm6p17ppr.com^
 ||5.5ppt.net^
 ||5.61.55.143^
@@ -19172,6 +19178,7 @@ zzzyk.com###Tinfo
 ||aaqrvt.thefryecompany.com^
 ||aaqryhueblhms.site^
 ||aaqzvhtajrveg.online^
+||aar2axdd3.com^
 ||aarems.org^
 ||aarpannuity.newyorklife.com^
 ||aarpfda.newyorklife.com^
@@ -41913,7 +41920,6 @@ zzzyk.com###Tinfo
 ||drau.viessmann.si^
 ||draviteinosine.com^
 ||drawerexperienceletting.com^
-||drawers06.com^
 ||drawersrespectively.com^
 ||drawfxk.com^
 ||drawknife37.top^
@@ -49328,7 +49334,6 @@ zzzyk.com###Tinfo
 ||fponhion.in^
 ||fpooraaqmxbnc.space^
 ||fposfzmqexyzw.online^
-||fpoyvjgdm.com^
 ||fpozepoxngmmn.site^
 ||fpptmv.mrmarvis.co.uk^
 ||fpqdhexikoire.online^
@@ -57454,9 +57459,6 @@ zzzyk.com###Tinfo
 ||ig.igmarkets.com^
 ||ig.nadex.com^
 ||ig.nukefans.net^
-||ig65.vip^
-||ig66.vip^
-||ig67.vip^
 ||igaifhilhbjmt.site^
 ||igame2steam.com^
 ||igamepark.biz/ads_output.php
@@ -61760,7 +61762,6 @@ zzzyk.com###Tinfo
 ||jfzobolqyt.com^
 ||jg0c.sfr.fr^
 ||jg0y00ciyr.com^
-||jg1668.com^$3p
 ||jg43iqqd.xyz^
 ||jg8zueqa4e.com^
 ||jgafrwlycdgtv.site^
@@ -62848,7 +62849,6 @@ zzzyk.com###Tinfo
 ||jscdndel.com^
 ||jschuangnuo.com^
 ||jsckjqr.com^
-||jsckjqr.com^$3p
 ||jscode.acg68.com^
 ||jscode.jbzj.com^
 ||jscoinminer.com^
@@ -64653,7 +64653,6 @@ zzzyk.com###Tinfo
 ||koljnda.com^
 ||kolkkaflatcap.com^
 ||kologyrtyndwean.info^
-||kolsh.cn^$3p
 ||kombblqgxclmc.site^
 ||komctirkbibzd.online^
 ||komiic.com/ads/
@@ -65506,7 +65505,6 @@ zzzyk.com###Tinfo
 ||ladxxr.sonovente.com^
 ||ladymetro.com^
 ||ladysabryna-xxiqlkt.work^
-||lafacw.xyz^
 ||laferia.cr^
 ||lafontainedessenterue.cn^
 ||lafundahyxevo.website^
@@ -70065,7 +70063,6 @@ zzzyk.com###Tinfo
 ||m.lyjz001.com^
 ||m.lzida.com^
 ||m.m216j.cn^
-||m.m216j.cn^$3p
 ||m.m216j.com^
 ||m.m5z3e.cn^
 ||m.m72r.cn^
@@ -70108,7 +70105,6 @@ zzzyk.com###Tinfo
 ||m.mywd.com^
 ||m.mz39d.cn^
 ||m.n83v0h.cn^
-||m.nanyangqiaoxiang.cn^$3p
 ||m.natural.ai^
 ||m.navi.com^
 ||m.nbaob.com^
@@ -70188,7 +70184,6 @@ zzzyk.com###Tinfo
 ||m.qdiut.com^
 ||m.qh70wg.cn^
 ||m.qhout.com^
-||m.qhxcdmfj.cn^$3p
 ||m.qianka.com^
 ||m.qingzhencai.net^
 ||m.qishuba.com/jump/
@@ -72892,7 +72887,6 @@ zzzyk.com###Tinfo
 ||mdevstat.qqlive.qq.com^
 ||mdfbzgwhrfffg.site^
 ||mdfhgzkechrdi.site^
-||mdfsbn.com^$3p
 ||mdfull.com^
 ||mdgncqucctria.website^
 ||mdhotidv.com^
@@ -73859,6 +73853,7 @@ zzzyk.com###Tinfo
 ||mhuzsmkbekzrk.site^
 ||mhvgzqdmtecnc.site^
 ||mhvvhwnusnqir.site^
+||mhw00qjpn.com^
 ||mhwbhn.tohapi.fr^
 ||mhwnlmindermr.space^
 ||mhwozc.cn^
@@ -73879,6 +73874,7 @@ zzzyk.com###Tinfo
 ||mi1.cc^
 ||mi1804pen.com^
 ||mi1pbnrk8d.com^
+||mi2zs39i1.com^
 ||mi82ltk3veb7.com^
 ||miadates.com^
 ||mialbj6.com^
@@ -75346,7 +75342,6 @@ zzzyk.com###Tinfo
 ||mscbsc.com/images/5g300x90.jpg
 ||msclick2.kuwo.cn^
 ||mscorkmjoxgwu.site^
-||mscs.svaeuzh.cn^$3p
 ||msdn.hk/templets/msdn/*/gg.js
 ||msdn.hk/templets/msdn/css/index.js
 ||msdn.hk/templets/msdn/css/msdng.js
@@ -77404,7 +77399,6 @@ zzzyk.com###Tinfo
 ||njenrdgpthqep.online^
 ||njgkzmkkapqjv.online^
 ||njgxjzvgsrzfb.website^
-||njhlvz.icu^
 ||njhomnejxycer.space^
 ||njih.net^
 ||njiohggwvhfmx.space^
@@ -79029,7 +79023,6 @@ zzzyk.com###Tinfo
 ||ofbdaktxxxldn.space^
 ||ofbsujpuwhu.com^
 ||ofbvuvopwojr.in^
-||ofd.meng-an.cn^$3p
 ||ofdajwabl.in^
 ||ofdewygzwpvjh.com^
 ||ofdigrnikzqvp.space^
@@ -79120,7 +79113,6 @@ zzzyk.com###Tinfo
 ||ofxelmzxcrkhp.site^
 ||ofymjcdwjuvdi.online^
 ||og-ali1.com^
-||og.zyzjpx.cn^$3p
 ||og2ebeuxa.com^
 ||og7231kq7.com^
 ||ogads-pa.clients6.google.com^
@@ -80695,7 +80687,6 @@ zzzyk.com###Tinfo
 ||ouhoxibwjvwuz.site^
 ||ouiiadyzaieqx.space^
 ||ouijarapper.com^
-||ouiokaq.top^
 ||ouiwfrtqcwjeu.online^
 ||oujaakdigunqy.space^
 ||oujudpodmnumr.space^
@@ -81265,6 +81256,7 @@ zzzyk.com###Tinfo
 ||p5regbg09.com^
 ||p5si0mu8u7.com^
 ||p66jed4iv.com^
+||p6kw8oizo.com^
 ||p6n0g0ia.xyz^
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
@@ -83570,7 +83562,6 @@ zzzyk.com###Tinfo
 ||pm.eu.viatrisconnect.it^
 ||pm.geniusmonkey.com^
 ||pm.pmu.fr^
-||pm.poqwua.cn^
 ||pm0.net^
 ||pm14.com^
 ||pmakzeshoa.in^
@@ -86059,6 +86050,7 @@ zzzyk.com###Tinfo
 ||qfaofgurgui.com^
 ||qfbles.elefant.ro^
 ||qfc4ac1f6.com^
+||qfc8iw6zn.com^
 ||qfcdgy.cn^
 ||qfcxpa.dreamcloudsleep.com^
 ||qfdilgjxpdevp.online^
@@ -87219,7 +87211,6 @@ zzzyk.com###Tinfo
 ||qxalqljjhzhtv.online^
 ||qxauwo.sportisimo.ro^
 ||qxawczrzwjrfg.space^
-||qxaz2xcw.com^
 ||qxbkmxojrqwkb.online^
 ||qxbpi331k.com^
 ||qxcqurvolreou.space^
@@ -87422,7 +87413,6 @@ zzzyk.com###Tinfo
 ||r45jho6ug.com^
 ||r4nds.absorba.com^
 ||r4uws5iu3g.com^
-||r528e.cn^$3p
 ||r5dfwjtb.icu^
 ||r5g13d8py3.com^
 ||r5gcp9.com^
@@ -90481,7 +90471,6 @@ zzzyk.com###Tinfo
 ||ryxpsssrmbhzl.site^
 ||ryytqnbvuclhd.com^
 ||rz0f7uxv9.com^
-||rz261.cn^$3p
 ||rz2xtcvuy.com^
 ||rz38db915.com^
 ||rz6jf5oqz.com^
@@ -93744,7 +93733,6 @@ zzzyk.com###Tinfo
 ||shouji360.org^
 ||shoujiawang.cn^
 ||shoukigaigoors.net^
-||shouldercommandmentlimitless.com^
 ||shouliang.52lvgucci.com^
 ||shouyili.mobi^
 ||shouyoutan.com^
@@ -94542,6 +94530,7 @@ zzzyk.com###Tinfo
 ||slowlyfocuseddose.com^
 ||slowupsacrist.com^
 ||slpineexyksjm.website^
+||slprwfs5k.com^
 ||slqcfosyuqqsj.site^
 ||slqdkguiypxzu.online^
 ||slqhoitusidsr.site^
@@ -103116,7 +103105,6 @@ zzzyk.com###Tinfo
 ||tonanalytics.mugiwarattagentai.agency^
 ||tonefuse.com^
 ||tonemedia.com^
-||tongbaimi.cn^$3p
 ||tonghuacun.com/js/uc.js
 ||tongj.xilu.com/
 ||tongj.xilu.com^
@@ -105858,7 +105846,6 @@ zzzyk.com###Tinfo
 ||trends.newsmaxwidget.com^
 ||trends.privacywall.org^
 ||trenhdg.com^
-||trenhdg.com^$3p
 ||trentbereal.com^
 ||trepanation07.top^
 ||treppenunky.com^
@@ -107020,7 +107007,6 @@ zzzyk.com###Tinfo
 ||txgtadnmmwwte.space^
 ||txh201a51k.com^
 ||txhwoqrtjbfer.online^
-||txhywh.cn^
 ||txivjvgsknejc.site^
 ||txjfso.com^
 ||txjgnbljkekft.space^
@@ -107264,7 +107250,6 @@ zzzyk.com###Tinfo
 ||u346zd.top^
 ||u349036.ff112222.com^
 ||u39q45jzoj.com^
-||u40pdqw.com^
 ||u44.pnc.com^
 ||u46.pnc.com^
 ||u47.pnc.com^
@@ -110256,7 +110241,6 @@ zzzyk.com###Tinfo
 ||veritrol.com^
 ||verizon-branch.locationlabs.com^
 ||vermilyerthen.com^
-||vernaellac.com^
 ||verse-content.com^
 ||verseballs.com^
 ||versesbinary.com^
@@ -111920,6 +111904,7 @@ zzzyk.com###Tinfo
 ||wabsyederly.com^
 ||waceggtwvsqoz.online^
 ||wacimltzklfmg.online^
+||wackighuqaposf.com^
 ||wackysketch.com^
 ||wacowla.com/wp-content/plugins/popover/js/
 ||wadecarbohydrate.com^
@@ -112978,6 +112963,7 @@ zzzyk.com###Tinfo
 ||wenoolgo.icu^
 ||wenshenbang.com^$3p
 ||wenshenbang.com^$third-party
+||wenshushu.cn/ap/ad|
 ||wensixuetang.com^
 ||wenxue.weimeifan.net^
 ||wenxue.youzhicn.com^
@@ -113364,7 +113350,6 @@ zzzyk.com###Tinfo
 ||wildlyzonereseptivereseptive.com^
 ||wildmatch.com^
 ||wildpetalfarm.com^
-||wildwist.com^
 ||wildwoodavenue.com^
 ||wilecrrlefaxq.space^
 ||willcollect.com^
@@ -113600,7 +113585,6 @@ zzzyk.com###Tinfo
 ||wl.eastlady.cn^
 ||wl.hd.sohu.com^
 ||wl.houyi.baofeng.net^
-||wl.uqwjdhgv.top^
 ||wl.xsoftmall.com^
 ||wlafx4trk.com^
 ||wlbsrcojwcrzo.site^
@@ -113832,6 +113816,7 @@ zzzyk.com###Tinfo
 ||wonderadblock.com^
 ||wonderconqueriris.com^
 ||wonderhsjnsd.com^
+||wondering12.com^
 ||wonderingaffront.com^
 ||wonderingtipmortify.com^
 ||wondermakings.com^
@@ -117067,7 +117052,6 @@ zzzyk.com###Tinfo
 ||ydwekhadydlnz.space^
 ||ydwlkj.com^
 ||ydwsjt-2.com^
-||ydxdg.xyz^
 ||ydxgph.top^
 ||ydyuboloevfpv.space^
 ||ydzfkzrmnqplv.site^
@@ -117436,7 +117420,6 @@ zzzyk.com###Tinfo
 ||yisheng120.info^
 ||yitaopt.com^
 ||yitfwbngptvjt.online^
-||yitongfang.com^$3p
 ||yitongwl.cn^
 ||yiunpfniv.com^
 ||yiuonzcmzxodc.site^
@@ -119213,7 +119196,6 @@ zzzyk.com###Tinfo
 ||zhomsqvldksoy.site^
 ||zhongkaowu.com^$3p
 ||zhongkaowu.com^$third-party
-||zhongwangmy.cn^$3p
 ||zhongwenqing.com^
 ||zhongxingad.com^
 ||zhongxinlm.com^
