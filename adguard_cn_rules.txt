@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.4.0420
-! Last modified: 2026-12-04T04:20:08+07:00
+! Version: 2026.12.5.0418
+! Last modified: 2026-12-05T04:18:55+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20007 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (16955 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20019 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (16966 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (94449 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 120295
+! 合并去重后唯一规则总数: 120306
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -16200,6 +16200,7 @@ zzzyk.com###Tinfo
 ||6789.net^$3p
 ||6789.net^$third-party
 ||67c15249d7.com^
+||67pu1g7bix.com^
 ||67qlvj0jcj.com^
 ||68-175.net.jumia.co.ke^
 ||680dd52882.com^
@@ -44874,6 +44875,7 @@ zzzyk.com###Tinfo
 ||elatedemploy.com^
 ||elatorklanism.com^
 ||elaydark.com^
+||elbbpqdwh2.com^
 ||elbep.xyz^
 ||elbqvcoqdsido.online^
 ||elbvlyqj.com^
@@ -52931,6 +52933,7 @@ zzzyk.com###Tinfo
 ||gp.zaiyunli.cn^
 ||gp123.cc/20*ad/
 ||gp2mi428s.com^
+||gp3p62y644.com^
 ||gpawrschgrqzb.space^
 ||gpbemgixdkodl.com^
 ||gpcasla.org^
@@ -53655,6 +53658,7 @@ zzzyk.com###Tinfo
 ||guzbriirddblp.space^
 ||guzsjdl.cn^
 ||gv0a0qcb0e.com^
+||gv0c5bmz8u.com^
 ||gvbekpgazjwy.com^
 ||gvbhae0.com^
 ||gvbt3xwg.xyz^
@@ -78590,6 +78594,7 @@ zzzyk.com###Tinfo
 ||o18.click^
 ||o18.link^
 ||o1fhfeu6qa.com^
+||o1k24yedr3.com^
 ||o1ych4jb.com^
 ||o2.ikontwerpflyers.nl^
 ||o2.jyjyj.cn^
@@ -79017,6 +79022,7 @@ zzzyk.com###Tinfo
 ||oeyqfwftrbzvh.space^
 ||of-bo.com^
 ||of-results.com^
+||of224usrpq.com^
 ||of384py2xt.com^
 ||ofbbkeaf.in^
 ||ofbcfjafesiuu.website^
@@ -89238,6 +89244,7 @@ zzzyk.com###Tinfo
 ||rihhfqeqwimni.website^
 ||rihurxgrxghfh.online^
 ||riilabmhzs.icu^
+||riilowasuc.icu^
 ||riju.com/pr/$domain=jpfans.com|jpseek.com
 ||rilnkygbfbvru.site^
 ||rilsozgcmtyio.online^
@@ -100500,6 +100507,7 @@ zzzyk.com###Tinfo
 ||t5gp7rzz4.com^
 ||t6ec3seyq.com^
 ||t75.qyqc4s.com^
+||t77uhajw5f.com^
 ||t7baxp1xmw00.boxoffice.adventuretix.com^
 ||t7cp4fldl.com^
 ||t7fv5mjt8i.com^
@@ -107539,6 +107547,7 @@ zzzyk.com###Tinfo
 ||udxbyiawbxrnp.space^
 ||udxhzseguwjdr.space^
 ||udxsuy.helline.fr^
+||udyfuqdqndbwef.com^
 ||udyuotwqcz.com^
 ||udzpel.com^
 ||udzucw.haggar.com^
@@ -111132,6 +111141,7 @@ zzzyk.com###Tinfo
 ||voldarinis.com^
 ||volgograd-info.ru^
 ||volgreal.com^
+||volleyball32.com^
 ||vologda-info.ru^
 ||volomedia.com^
 ||vols7feed.com^
@@ -114180,6 +114190,7 @@ zzzyk.com###Tinfo
 ||wsacjdg.cn^
 ||wsakskmiyxegs.space^
 ||wsaovlmqyzglj.space^
+||wsbjknoa.com^
 ||wschao.xyz^
 ||wsd.guonongllc.com^
 ||wsdfame.com^

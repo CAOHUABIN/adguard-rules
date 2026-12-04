@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.4.0420
-! Last modified: 2026-12-04T04:20:09+07:00
+! Version: 2026.12.5.0418
+! Last modified: 2026-12-05T04:18:56+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/101432（按来源收录数优先截取）
+! 覆盖域名: 49000/101443（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -2141,6 +2141,7 @@
 ||ssp.hinet.net^
 ||ssp.kdnet.net^
 ||ssp.moeli.net^
+||ssp.qq.com^
 ||ssp.zf313.com^
 ||sssvd.china.com^
 ||staircase59.com^
@@ -2945,6 +2946,7 @@
 ||666579.xyz^
 ||666aa777bb.com^
 ||66l11y82dn.com^
+||67pu1g7bix.com^
 ||68b1hx8ej.com^
 ||68pzwbugo.com^
 ||68td4yete.com^
@@ -3802,6 +3804,7 @@
 ||ejiwvof.icu^
 ||ekpsn3kja.com^
 ||el2m3qr7v.com^
+||elbbpqdwh2.com^
 ||elclaq.icu^
 ||electrode28.com^
 ||electronic23.com^
@@ -4070,6 +4073,7 @@
 ||gorgon.youdao.com^
 ||gownbea.icu^
 ||gp.jstv.com^
+||gp3p62y644.com^
 ||gpfwx.cn^
 ||gpu2rbzpe.com^
 ||gqot4qlr9.com^
@@ -4132,6 +4136,7 @@
 ||guuia6hxf.com^
 ||guulgakv.com^
 ||guwd.cn^
+||gv0c5bmz8u.com^
 ||gvje.cn^
 ||gvodieta.com^
 ||gvrugeri.com^
@@ -4875,6 +4880,7 @@
 ||o03fssif8l.com^
 ||o0rnzwzst5.com^
 ||o1fhfeu6qa.com^
+||o1k24yedr3.com^
 ||o2o.api.xiaomi.com^
 ||o2x4h2txrc.com^
 ||o40d17vln.com^
@@ -4894,6 +4900,7 @@
 ||oe9s24wy9.com^
 ||oeaznhm2wx.com^
 ||oekkuthy.com^
+||of224usrpq.com^
 ||of384py2xt.com^
 ||offerwall.yandex.net^
 ||ofoltekbn.com^
@@ -5218,6 +5225,7 @@
 ||rhnipjxcxlhzbc.com^
 ||rhombus74.com^
 ||ridfvncgizfjlq.com^
+||riilowasuc.icu^
 ||rio9s1zdpd.com^
 ||riveter35.top^
 ||rk2kpo4ef.com^
@@ -5364,7 +5372,6 @@
 ||srqxnvjdd.com^
 ||srtb.msn.cn^
 ||ss494hpnq.com^
-||ssp.qq.com^
 ||ssyegkbu0g.com^
 ||stadig.ifeng.com^
 ||starboard65.com^
@@ -5424,6 +5431,7 @@
 ||t5a64j1v4.com^
 ||t5gp7rzz4.com^
 ||t6ec3seyq.com^
+||t77uhajw5f.com^
 ||t7cp4fldl.com^
 ||t7fv5mjt8i.com^
 ||t7h2otlhd.com^
@@ -5596,6 +5604,7 @@
 ||udc.yahoo.com^
 ||udcm.yahoo.com^
 ||udghekzitv.com^
+||udyfuqdqndbwef.com^
 ||ue8im.com^
 ||ueaeahze.com^
 ||uetx75ibcu.com^
@@ -5736,6 +5745,7 @@
 ||vmyv.cn^
 ||vnlozunyvl.com^
 ||volcano93.top^
+||volleyball32.com^
 ||volume68.top^
 ||vophiptv.com^
 ||vovvrpueuffrjw.com^
@@ -5845,6 +5855,7 @@
 ||wrksb2gt0.com^
 ||wrlhhgeyh.com^
 ||ws9jdpz802.com^
+||wsbjknoa.com^
 ||wsnxw6ihs.com^
 ||wtreqnine.com^
 ||wtrevvit.com^
@@ -48999,14 +49010,3 @@
 ||jponmlkj.carte-gr.total.fr^
 ||jpoqotqyjhqqz.space^
 ||jppvokqyuzemm.space^
-||jpqed.xyz^
-||jpqgntjhqguns.online^
-||jpqlqtnvbtvhx.space^
-||jpqnvgjnxyjdt.site^
-||jpqqpuglphfvt.space^
-||jprbql.jdsports.fr^
-||jprtyvsdttwhl.com^
-||jprutbffhyhgi.space^
-||jptgtr.astellas.jp^
-||jptobh.network.com.tr^
-||jptptukicludh.space^
