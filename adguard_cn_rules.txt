@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.6.0418
-! Last modified: 2026-12-06T04:18:24+07:00
+! Version: 2026.12.7.0418
+! Last modified: 2026-12-07T04:18:51+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20030 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (16977 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20042 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (16989 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (95088 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 120957
+! 合并去重后唯一规则总数: 120969
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -14476,6 +14476,7 @@ zzzyk.com###Tinfo
 ||1uei2j0mz0.com^
 ||1ujz59h62z.com^
 ||1urjtp1t6.com^
+||1v8s1md377.com^
 ||1vd2esrss.com^
 ||1vtkmu16.xyz^
 ||1vyt1eguj27.ommasign.com^
@@ -15381,6 +15382,7 @@ zzzyk.com###Tinfo
 ||41grk.icu^
 ||41hckkm9.xyz^
 ||41vtzzt0s.com^
+||41y6xq3e4i.com^
 ||4207008.com^
 ||42299b10ef.com^
 ||4242jj.com^
@@ -16321,6 +16323,7 @@ zzzyk.com###Tinfo
 ||6ogiuks905.com^
 ||6opo.com^
 ||6ovzwbq4o.com^
+||6oyp8fdhex.com^
 ||6p6vcukqz.com^
 ||6pal.consobaby.com^
 ||6park.com/img/*0.gif
@@ -28452,6 +28455,7 @@ zzzyk.com###Tinfo
 ||bilsyndication.com^
 ||biltongmandala.com^
 ||bima.weathercn.com^
+||bimbahnsgd.icu^
 ||bimbim.com^
 ||bimboramtils.com^
 ||bimbutzhlm.icu^
@@ -42873,6 +42877,7 @@ zzzyk.com###Tinfo
 ||durationmedia.net^
 ||durchsichtig.xyz^
 ||duregqgfvravp.space^
+||durh8bqy5e.com^
 ||duringcereal.com^
 ||durmastspatio.com^
 ||duryltubbist.com^
@@ -50001,6 +50006,7 @@ zzzyk.com###Tinfo
 ||ftzets.silkfred.com^
 ||ftzgeyzkhae.com^
 ||fu68.com^
+||fu9v9kac4f.com^
 ||fuagesilk.com^
 ||fuahwnyxymhlq.site^
 ||fubbedcubes.com^
@@ -50560,6 +50566,7 @@ zzzyk.com###Tinfo
 ||g8nwdolod.com^
 ||g8tor.com^
 ||g9111879410.co^
+||g94qqcmsqw.com^
 ||g9508048080.co^
 ||g9706132415.co^
 ||g990421675.co^
@@ -56880,6 +56887,7 @@ zzzyk.com###Tinfo
 ||hw-ot-ad.a.yximgs.com^
 ||hw-p2p-pull.video-voip.com^
 ||hw-p2p.pull.yximgs.com^
+||hw8jjyemv9.com^
 ||hwad.zuimeitianqi.com^
 ||hwads-t.api.my7v.com^
 ||hwbinokqwynap.website^
@@ -69270,6 +69278,7 @@ zzzyk.com###Tinfo
 ||lsxhxrpnhrqoj.space^
 ||lsxymknlbwhfi.site^
 ||lt3f9p5ox2.com^
+||lt51ysm6y7.com^
 ||ltackvyticqaq.online^
 ||ltahudax.in^
 ||ltam2.secureforms.mcafee.com^
@@ -106266,6 +106275,7 @@ zzzyk.com###Tinfo
 ||travel.x.unikoom.com^
 ||travel44.top^
 ||travelerpic.com^
+||traveling76.com^
 ||travellingcrushslit.com^
 ||travellingpresidentding.com^
 ||travelrobotflower.com^
@@ -112380,6 +112390,7 @@ zzzyk.com###Tinfo
 ||w4b52osbr5.com^
 ||w4nw434j7n.com^
 ||w4o7aea80ss3-a.akamaihd.net^
+||w4p6yyta9s.com^
 ||w4pma.cn^
 ||w4vecl1cks.com^
 ||w505cb.cc^
@@ -118886,6 +118897,7 @@ zzzyk.com###Tinfo
 ||yw78.cn^
 ||yw800.com.cn^
 ||ywalclekbfxew.website^
+||ywasssvozjbewl.com^
 ||ywayoh.ecipo.hu^
 ||ywbflroaxaeiu.website^
 ||ywcorovtblhap.online^
