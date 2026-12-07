@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.7.0418
-# Last modified: 2026-12-07T04:18:51+07:00
+# Version: 2026.12.8.0417
+# Last modified: 2026-12-08T04:17:58+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 102410
+# 唯一域名数: 102421
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -248,6 +248,7 @@
 0.0.0.0 0m483y7.cn
 0.0.0.0 0mkeb9vth.com
 0.0.0.0 0n6h.cn
+0.0.0.0 0nbwsbpng.com
 0.0.0.0 0nh9bt6v6a.com
 0.0.0.0 0ns32h.com
 0.0.0.0 0nyzdw2maq.com
@@ -787,6 +788,7 @@
 0.0.0.0 1p5j4qb3zc.com
 0.0.0.0 1p8ln1dtr.de
 0.0.0.0 1pel.com
+0.0.0.0 1phnr4w78.com
 0.0.0.0 1phyxws373.com
 0.0.0.0 1pop.online
 0.0.0.0 1pqfa71mc.de
@@ -3016,6 +3018,7 @@
 0.0.0.0 99e65b5625.com
 0.0.0.0 99f7022009.com
 0.0.0.0 99fb9570e4.com
+0.0.0.0 99mh2epeb.com
 0.0.0.0 99stats.com
 0.0.0.0 99youmeng.com
 0.0.0.0 9a3a93a569.com
@@ -9385,6 +9388,7 @@
 0.0.0.0 apbowmogh.in
 0.0.0.0 apbrum.com
 0.0.0.0 apbrumavwr.in
+0.0.0.0 apbt38tex.com
 0.0.0.0 apbvtaxfigjsj.online
 0.0.0.0 apcauf.com
 0.0.0.0 apcinfo.motorolasolutions.com
@@ -29603,6 +29607,7 @@
 0.0.0.0 ekmpinpoint.com
 0.0.0.0 ekmwghvquysrt.site
 0.0.0.0 eknnygiotrgnb.site
+0.0.0.0 eknpl8bhz.com
 0.0.0.0 ekogulzaxpito.site
 0.0.0.0 ekpaftmexlnus.online
 0.0.0.0 ekpafzj.com
@@ -66849,6 +66854,7 @@
 0.0.0.0 pmzdnfhaqtqgg.website
 0.0.0.0 pmzer.com
 0.0.0.0 pn.vg
+0.0.0.0 pn42gxzur.com
 0.0.0.0 pn9f3utrxu.com
 0.0.0.0 pnaagn.haekplanter-heijnen.dk
 0.0.0.0 pnajcjelrjxnm.website
@@ -74770,6 +74776,7 @@
 0.0.0.0 sbiwxwegeswrr.site
 0.0.0.0 sbiyegajkasmy.online
 0.0.0.0 sbjfoagerucue.space
+0.0.0.0 sbjwi560s.com
 0.0.0.0 sbkqhnmzamynib.com
 0.0.0.0 sbkzujohszxzh.site
 0.0.0.0 sbldw.cn
@@ -84542,6 +84549,7 @@
 0.0.0.0 text.mitarbeiterangebote.de
 0.0.0.0 text.rahmenvereinbarungen.de
 0.0.0.0 text6film.com
+0.0.0.0 textbook98.com
 0.0.0.0 textbookextremelycivic.com
 0.0.0.0 textlink.simba.taobao.com
 0.0.0.0 textureblaze.co
@@ -84972,6 +84980,7 @@
 0.0.0.0 tiatmuadwuhwy.online
 0.0.0.0 tibacta.com
 0.0.0.0 tibicencoelect.click
+0.0.0.0 tibjkdhsma.icu
 0.0.0.0 tibjwishrj.icu
 0.0.0.0 tibsalimjrhdl.space
 0.0.0.0 ticcdn.com
@@ -92373,6 +92382,7 @@
 0.0.0.0 v3pnvck24.com
 0.0.0.0 v4-lm.adukwai.com
 0.0.0.0 v4dwkcv.com
+0.0.0.0 v4hxv1tw0.com
 0.0.0.0 v4ox630nia.com
 0.0.0.0 v53groc9v.com
 0.0.0.0 v5ad.com
@@ -97393,6 +97403,7 @@
 0.0.0.0 wztjgjnllocvj.online
 0.0.0.0 wzvqgevepjmwi.online
 0.0.0.0 wzwhvquciwzsst.com
+0.0.0.0 wzwkckcqfmpmil.com
 0.0.0.0 wzwndbifflvvw.website
 0.0.0.0 wzxxconhwowni.space
 0.0.0.0 wzyjup.patch.com
