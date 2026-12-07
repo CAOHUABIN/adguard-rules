@@ -3,8 +3,8 @@
 """DNS 过滤规则整合：从多个 DNS 拦截源提取域名，统一规范化、去重，输出多种格式。"""
 import os, re
 
-RAW = "/home/user/Doubao/chats/38450599647723266/adguard_rules/raw"
-OUT = "/home/user/Doubao/chats/38450599647723266/adguard_rules/output"
+RAW = os.path.join(os.environ.get("ADGUARD_ROOT") or os.path.dirname(os.path.abspath(__file__)), "raw")
+OUT = os.path.join(os.environ.get("ADGUARD_ROOT") or os.path.dirname(os.path.abspath(__file__)), "output")
 
 # DNS 拦截来源：(文件, 名称, 官方地址)
 DNS_SOURCES = [

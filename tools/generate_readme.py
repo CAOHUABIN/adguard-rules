@@ -3,7 +3,7 @@
 """从生成的规则文件头部读取统计信息，重新生成完整 README（覆盖写入，避免重复追加）。"""
 import os, re
 
-OUT = "/home/user/Doubao/chats/38450599647723266/adguard_rules/output"
+OUT = os.path.join(os.environ.get("ADGUARD_ROOT") or os.path.dirname(os.path.abspath(__file__)), "output")
 
 def header_kv(path, key):
     try:

@@ -4,8 +4,8 @@
 聚焦国内站点场景，不含国际全量列表，体积更小、更贴合国内网络、降低对国内正常服务的误伤。"""
 import os, re, datetime
 
-RAW = "/home/user/Doubao/chats/38450599647723266/adguard_rules/raw"
-OUT = "/home/user/Doubao/chats/38450599647723266/adguard_rules/output"
+RAW = os.path.join(os.environ.get("ADGUARD_ROOT") or os.path.dirname(os.path.abspath(__file__)), "raw")
+OUT = os.path.join(os.environ.get("ADGUARD_ROOT") or os.path.dirname(os.path.abspath(__file__)), "output")
 
 # 国内网络核心来源：(文件名, 名称, 订阅URL, 类别)
 CN_SOURCES = [

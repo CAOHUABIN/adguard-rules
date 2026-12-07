@@ -7,7 +7,7 @@
 """
 import os, re
 
-ROOT = "/home/user/Doubao/chats/38450599647723266/adguard_rules"
+ROOT = os.environ.get("ADGUARD_ROOT") or os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(ROOT, "raw")
 OUT = os.path.join(ROOT, "output")
 CAP = 49000  # Safari 单内容拦截器规则上限约 50000，留余量

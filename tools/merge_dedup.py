@@ -3,8 +3,8 @@
 """AdGuard 规则合并去重工具：把多个来源的拦截规则合并、去重，输出通用规则文件与 DNS 域名规则文件。"""
 import os, re, sys
 
-RAW = "/home/user/Doubao/chats/38450599647723266/adguard_rules/raw"
-OUT = "/home/user/Doubao/chats/38450599647723266/adguard_rules/output"
+RAW = os.path.join(os.environ.get("ADGUARD_ROOT") or os.path.dirname(os.path.abspath(__file__)), "raw")
+OUT = os.path.join(os.environ.get("ADGUARD_ROOT") or os.path.dirname(os.path.abspath(__file__)), "output")
 
 # 来源：(文件名, 名称, 订阅URL, 类别)
 SOURCES = [
