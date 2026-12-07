@@ -6,22 +6,22 @@
 
 ## 1. 最全 · 国内外 DNS 拦截（57.7 万域名）
 ```
-https://cdn.jsdelivr.net/gh/CAOHUABIN/doubao-adguard-rules@main/dns_blocklist_adguard.txt
+https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/dns_blocklist_adguard.txt
 ```
 
 ## 2. 最全 · 国内外 Safari 拦截（4.9 万条）
 ```
-https://cdn.jsdelivr.net/gh/CAOHUABIN/doubao-adguard-rules@main/safari_rules.txt
+https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/safari_rules.txt
 ```
 
 ## 3. 最全 · 国内 DNS 拦截（9.6 万域名）
 ```
-https://cdn.jsdelivr.net/gh/CAOHUABIN/doubao-adguard-rules@main/dns_cn_blocklist_adguard.txt
+https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/dns_cn_blocklist_adguard.txt
 ```
 
 ## 4. 最全 · 国内 Safari 拦截（4.9 万条）
 ```
-https://cdn.jsdelivr.net/gh/CAOHUABIN/doubao-adguard-rules@main/safari_cn_rules.txt
+https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/safari_cn_rules.txt
 ```
 
 ---
