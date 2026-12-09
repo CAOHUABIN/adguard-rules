@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.9.0417
-! Last modified: 2026-12-09T04:17:52+07:00
+! Version: 2026.12.10.0416
+! Last modified: 2026-12-10T04:16:18+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/103045（按来源收录数优先截取）
+! 覆盖域名: 49000/103054（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -3003,6 +3003,7 @@
 ||03mhpavj25.com^
 ||049bv1hdzn.com^
 ||078pwrxpbg.com^
+||08heb61d3.com^
 ||08su45co5x.com^
 ||094kk.com^
 ||0etmx4b4o.com^
@@ -3057,6 +3058,7 @@
 ||1udy3nzsqx.com^
 ||1urjtp1t6.com^
 ||1wkg.cn^
+||1x15x8gcn.com^
 ||2016.bkill.net^
 ||2020mustang.com^
 ||22vie9ula.com^
@@ -3143,6 +3145,7 @@
 ||5yahh8v3.xyz^
 ||5yqi3kg1g.com^
 ||5zxkdat6t8.com^
+||610ci4yu5.com^
 ||664095r19h.com^
 ||6651tp.com^
 ||666579.xyz^
@@ -3822,6 +3825,7 @@
 ||dneimig.com^
 ||dnnxq2b16.com^
 ||dns.weibo.cn^
+||dofmwousyu.icu^
 ||dogwood96.com^
 ||dowrrav.com^
 ||dp2c7quvk7.com^
@@ -3931,6 +3935,7 @@
 ||eutrnfnm.com^
 ||events.reddit.com^
 ||events.redditmedia.com^
+||evpp1ve9p.com^
 ||evpxl9a8h.com^
 ||evycvuy.icu^
 ||ewbaenkiu.com^
@@ -5399,6 +5404,7 @@
 ||spatula91.com^
 ||spatula93.top^
 ||spcode.baidu.com^
+||specific34.com^
 ||spellbind33.com^
 ||spendsdetachment.com^
 ||spnuninugr.com^
@@ -5693,6 +5699,7 @@
 ||urimnugocfr.com^
 ||usc8nll40.com^
 ||usqok.cn^
+||usv1go6q0.com^
 ||ut5hnwzebu.com^
 ||uttbtgsqxi.com^
 ||utzacheiye.com^
@@ -5934,6 +5941,7 @@
 ||x3lps9uuog.com^
 ||x3p7c2tvda.com^
 ||x42zfctilh.com^
+||x5tvs1t32.com^
 ||x6d93mku0.com^
 ||x6kd8l204b.com^
 ||x7qhjjryf1.com^
@@ -6023,6 +6031,7 @@
 ||xo60kab7yv.com^
 ||xommzrn.com^
 ||xoqsxdpx.xyz^
+||xp1k3ntqj.com^
 ||xpjcg.oss-accelerate.aliyuncs.com^
 ||xqhfb9hzrs.com^
 ||xqmd2dzzvh.com^
@@ -49001,12 +49010,3 @@
 ||jewelryedu.cn^
 ||jewelryforest.com^
 ||jewelrysprings.com^
-||jewelsobstructionerosion.com^
-||jewishadgroup.com^
-||jewishcontentnetwork.com^
-||jexbndsybbpni.space^
-||jexphjnpjnyvv.online^
-||jeycmzwemqzfr.com^
-||jeyttn.snipes.com^
-||jeyvhaskvbtbh.website^
-||jezer.site^

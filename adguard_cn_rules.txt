@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.9.0417
-! Last modified: 2026-12-09T04:17:51+07:00
+! Version: 2026.12.10.0416
+! Last modified: 2026-12-10T04:16:17+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20068 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (17015 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20077 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (17024 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (96340 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 121911
+! 合并去重后唯一规则总数: 121920
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -13653,6 +13653,7 @@ zzzyk.com###Tinfo
 ||087tqb.cn^
 ||08d59ed715.com^
 ||08e4efb6b8.com^
+||08heb61d3.com^
 ||08pkgxft0u.com^
 ||08su45co5x.com^
 ||09241190c8.com^
@@ -14496,6 +14497,7 @@ zzzyk.com###Tinfo
 ||1worldonline.com^
 ||1wvfp73huh.ufs.sh^
 ||1wxj1q0wo5.com^
+||1x15x8gcn.com^
 ||1x3x.com^
 ||1x6666.com/img/
 ||1x6arks9.xyz^
@@ -16104,6 +16106,7 @@ zzzyk.com###Tinfo
 ||60ah.com^
 ||60cxjeiyq.com^
 ||61.10.2.86/dev/xopen.php
+||610ci4yu5.com^
 ||61165.com^
 ||612.com^
 ||612.com^$script,domain=cr173.com
@@ -41785,6 +41788,7 @@ zzzyk.com###Tinfo
 ||doebirddrowner.com^
 ||doeeyeddear.com^
 ||dof9zd9l290mz.cloudfront.net^
+||dofmwousyu.icu^
 ||dog89nqcp3al4.cloudfront.net^
 ||dogblowenjoyer.com^
 ||dogcbhkupqzor.website^
@@ -47188,6 +47192,7 @@ zzzyk.com###Tinfo
 ||evolvenation.com^
 ||evopmncakdrrg.site^
 ||evorra.net^
+||evpp1ve9p.com^
 ||evpxl9a8h.com^
 ||evrfoazjvoism.website^
 ||evrget.nikkan-gendai.com^
@@ -97110,6 +97115,7 @@ zzzyk.com###Tinfo
 ||speciedecerp.com^
 ||speciesjewelry.com^
 ||specific-property.pro^
+||specific34.com^
 ||specificallycries.com^
 ||specificallyfollowsbraid.com^
 ||specificallyglimmerdispose.com^
@@ -110308,6 +110314,7 @@ zzzyk.com###Tinfo
 ||usuf.candukang.cn^
 ||usurv.com^
 ||usuxodfefavbm.space^
+||usv1go6q0.com^
 ||usvrkrkqfnzbh.online^
 ||usvslqoguid.com^
 ||usw18-268-pdb.net.mydays.de^
@@ -116508,6 +116515,7 @@ zzzyk.com###Tinfo
 ||x4jdm.tv/mdp.js
 ||x57772.com^
 ||x5hnj21.com^
+||x5tvs1t32.com^
 ||x6d93mku0.com^
 ||x6kd8l204b.com^
 ||x6y1.com^
@@ -117601,6 +117609,7 @@ zzzyk.com###Tinfo
 ||xoykxivejo.com^
 ||xp.allianz.de^
 ||xp.atlassian.com^
+||xp1k3ntqj.com^
 ||xp2023-pix.s3.amazonaws.com^
 ||xp3366.com^
 ||xp600.com/js/
