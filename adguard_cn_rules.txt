@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.10.0416
-! Last modified: 2026-12-10T04:16:17+07:00
+! Version: 2026.12.11.0415
+! Last modified: 2026-12-11T04:15:59+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20077 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (17024 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20086 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (17029 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (96340 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 121920
+! 合并去重后唯一规则总数: 121929
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -13028,7 +13028,11 @@ x.jd.com
 x3cn.com###portal_block_12045
 x3cn.com##body > div#qmenu_menu ~ div[style]:has(> a[target="_blank"])
 x3cn.com##div[style="margin:3px auto"] + table
+x6d.com##.dad.addd
+x6d.com##.index-top-ad
+x6d.com##.index-wz-ad
 x6d.com##li:has(> .myad)
+x6d.com##li:has(> a[rel~="sponsored"])
 x6d.com#?#li:-abp-has(> .myad)
 x6d.com,xiaodao0.com##a[href^="/ad."]
 x6g.com##.addd
@@ -17211,6 +17215,7 @@ zzzyk.com###Tinfo
 ||9duw.com/js/sj
 ||9duw.com/pic/
 ||9e031f589f.com^
+||9e09x6pgkh.com^
 ||9e11ec3a56.com^
 ||9e1b47e1b9.com^
 ||9e6b5751c2.com^
@@ -39966,6 +39971,7 @@ zzzyk.com###Tinfo
 ||deliveryinterference.com^
 ||deliverytraffico.com^
 ||deliverywhiskerspsychopath.com^
+||dell.com^$domain=kmh001.com
 ||dell.compellent.com^
 ||delookiinasfier.cc^
 ||delp-heizungsbau.de^
@@ -52233,6 +52239,7 @@ zzzyk.com###Tinfo
 ||gkhergik.com^
 ||gkhowdigwwclj.site^
 ||gkhrjlvjscfqi.online^
+||gkhvwn.com^
 ||gkikhldehxcuh.space^
 ||gkiymzihcndek.website^
 ||gkjiqxvktjmla.site^
@@ -65203,6 +65210,7 @@ zzzyk.com###Tinfo
 ||kmfpbvvenjmd.com^
 ||kmfqivcurfuku.site^
 ||kmgfjc.cn^
+||kmh001.com/images/ad/
 ||kmhmyaj.cn^
 ||kmhnk00.com^
 ||kmihknj.cn^
@@ -95865,6 +95873,7 @@ zzzyk.com###Tinfo
 ||smartytech.io^
 ||smartytouch.co^
 ||smartzonessva.com^
+||smashing64.com^
 ||smashpops.com^
 ||smashquartz.com^
 ||smashshoe.com^

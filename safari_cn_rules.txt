@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.10.0416
-! Last modified: 2026-12-10T04:16:18+07:00
+! Version: 2026.12.11.0416
+! Last modified: 2026-12-11T04:16:00+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/103054（按来源收录数优先截取）
+! 覆盖域名: 49000/103057（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -3245,6 +3245,7 @@
 ||99d8z9oqnu.com^
 ||9a4v0clpi.com^
 ||9ck9umcyvt.com^
+||9e09x6pgkh.com^
 ||9f0v3lpzag.com^
 ||9g3yx40s6.com^
 ||9h4lchgwh.com^
@@ -4109,6 +4110,7 @@
 ||gjqtsjmz1f.com^
 ||gjt6z9wga.com^
 ||gjzpwnuifk.com^
+||gkhvwn.com^
 ||gklsfigkom.com^
 ||gkuresx.com^
 ||glacier32.com^
@@ -5389,6 +5391,7 @@
 ||sl2qzbsn5.com^
 ||slz99md2o.com^
 ||sm-cloud.yunsafe.top^
+||smashing64.com^
 ||smkqwa.icu^
 ||sn0z9i4bax.com^
 ||snlyplsoli.com^
@@ -49007,6 +49010,3 @@
 ||jevybnmrhousp.site^
 ||jewellerybroadlyisabella.com^
 ||jewellyosselet.com^
-||jewelryedu.cn^
-||jewelryforest.com^
-||jewelrysprings.com^
