@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.12.0418
-# Last modified: 2026-12-12T04:18:41+07:00
+# Version: 2026.12.13.0418
+# Last modified: 2026-12-13T04:18:41+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 104304
+# 唯一域名数: 104310
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -1186,6 +1186,7 @@
 0.0.0.0 2performant.com
 0.0.0.0 2pogg4c.cn
 0.0.0.0 2pqma2nuv.com
+0.0.0.0 2q09zlupl7.com
 0.0.0.0 2qj7mq3w4uxe.com
 0.0.0.0 2qpqwkx.cn
 0.0.0.0 2qqqqq.oss-cn-hongkong.aliyuncs.com
@@ -2715,6 +2716,7 @@
 0.0.0.0 86k3uw8q98.com
 0.0.0.0 86kx.com
 0.0.0.0 86o5bui4n.com
+0.0.0.0 86w26080j6.com
 0.0.0.0 87665c98df.com
 0.0.0.0 876920.com
 0.0.0.0 877mcpiom.com
@@ -47318,6 +47320,7 @@
 0.0.0.0 jptifzvqhanvha.com
 0.0.0.0 jptobh.network.com.tr
 0.0.0.0 jptptukicludh.space
+0.0.0.0 jpui6adfde.com
 0.0.0.0 jpush.cn
 0.0.0.0 jpush.html5.qq.com
 0.0.0.0 jpush.io
@@ -73212,6 +73215,7 @@
 0.0.0.0 restorepushed.com
 0.0.0.0 restrainfannylimb.com
 0.0.0.0 restrainstorm.com
+0.0.0.0 restroom23.com
 0.0.0.0 restroomwildlifetactical.com
 0.0.0.0 restructureinvention.com
 0.0.0.0 resulticks.com
@@ -97712,6 +97716,7 @@
 0.0.0.0 wittyshack.com
 0.0.0.0 witwayabide.com
 0.0.0.0 witwitpux.in
+0.0.0.0 wityd3uuym.com
 0.0.0.0 witzajmqjroic.website
 0.0.0.0 wiufscrwsopgb.site
 0.0.0.0 wiumlqifnhvl.com
@@ -101119,6 +101124,7 @@
 0.0.0.0 ycqurwvvwgjvi.site
 0.0.0.0 ycreateam.cn
 0.0.0.0 ycruqyvxvsijm.site
+0.0.0.0 ycrzo5n1vj.com
 0.0.0.0 ycsdfxnxmcehm.website
 0.0.0.0 ycsixagtzyhs.com
 0.0.0.0 ycstajztzoyiu.online

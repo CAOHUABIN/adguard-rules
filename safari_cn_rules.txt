@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.12.0418
-! Last modified: 2026-12-12T04:18:41+07:00
+! Version: 2026.12.13.0418
+! Last modified: 2026-12-13T04:18:41+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/104000（按来源收录数优先截取）
+! 覆盖域名: 49000/104006（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -3195,6 +3195,7 @@
 ||2juyabihe.com^
 ||2lpwji3xr.com^
 ||2p3ebtxsp.com^
+||2q09zlupl7.com^
 ||2r2zhs64a7.com^
 ||2wqs6d2gp.com^
 ||2y2lttjs.hair^
@@ -3305,6 +3306,7 @@
 ||83z19h37fj.com^
 ||85270jylmzsym.top^
 ||86o5bui4n.com^
+||86w26080j6.com^
 ||8861202.com^
 ||8al17kw6d.com^
 ||8cj70f905.com^
@@ -4490,6 +4492,7 @@
 ||jke1.jianke.com^
 ||jmosl.com^
 ||jo9q3dhqf.com^
+||jpui6adfde.com^
 ||jrge.cn^
 ||js.kt250.com^
 ||js.oh100.com^
@@ -5249,6 +5252,7 @@
 ||renamereptiliantrance.com^
 ||reportlog.dftoutiao.com^
 ||reservation35.top^
+||restroom23.com^
 ||retrieval-bd.duote.com^
 ||reversible68.com^
 ||revocation30.com^
@@ -5885,6 +5889,7 @@
 ||widow5blackfr.com^
 ||wih5mo0586.top^
 ||winnower18.top^
+||wityd3uuym.com^
 ||wj8i1rlp2b.com^
 ||wk5fo6pyf.com^
 ||wkjwumtex3.com^
@@ -6107,6 +6112,7 @@
 ||yb2es1rd82.com^
 ||ycglik.icu^
 ||ycikokryl.com^
+||ycrzo5n1vj.com^
 ||yczl5qg8jr.com^
 ||ydeyivh.xyz^
 ||ydholdred.com^
@@ -49004,9 +49010,3 @@
 ||jabgbmoddpmjp.site^
 ||jacaminfley.com^
 ||jackalbegging.com^
-||jackalclenchedbedside.com^
-||jackalhouseholdnostrils.com^
-||jackalsmovie.com^
-||jackaltimer.com^
-||jackao.net^
-||jackcivilization.com^
