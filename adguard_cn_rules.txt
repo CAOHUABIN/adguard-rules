@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.13.0418
-! Last modified: 2026-12-13T04:18:40+07:00
+! Version: 2026.12.14.0420
+! Last modified: 2026-12-14T04:20:21+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20098 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (17041 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20105 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (17049 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (97411 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 122877
+! 合并去重后唯一规则总数: 122884
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -3433,7 +3433,6 @@ $websocket,domain=wap.yushuwu.cloud
 445nan.com##+js(set-constant, coupletData, [])
 445nan.com##+js(set-constant, midData, [])
 445nan.com##+js(set-constant, topData, [])
-445nan.com#@#.ad-box:not(#ad-banner):not(:empty)
 4c.cn##div[id^="mid_ad"]
 4c.cn##div[id^="top_ad"]
 4gamers.com.tw##.aroma-home-page-float-ads
@@ -32637,6 +32636,7 @@ zzzyk.com###Tinfo
 ||cfnokaixpcius.online^
 ||cfphzvdymxipz.online^
 ||cfpisltkhedst.online^
+||cfq892pkj.com^
 ||cfredh.cn^
 ||cfrnyp.kars4kids.org^
 ||cfs10.blog.daum.net^
@@ -44228,6 +44228,7 @@ zzzyk.com###Tinfo
 ||e5726f832b.com^
 ||e596ovi4.xyz^
 ||e59x4phq3a.com^
+||e5er9tfyh.com^
 ||e5nnk.com^
 ||e5obq1v261.www.lurkit.com^
 ||e67f6fea84.com^
@@ -45258,6 +45259,7 @@ zzzyk.com###Tinfo
 ||ehiakjopnzwcc.online^
 ||ehicdgehflpdct.com^
 ||ehk.trenhdg.com^
+||ehkyqsuth.com^
 ||ehmgtreajjlof.site^
 ||ehncfgawzaafw.website^
 ||ehpjcjbqoplgmm.com^
@@ -50494,6 +50496,7 @@ zzzyk.com###Tinfo
 ||fszpzd.xyz^
 ||ft.com/a.html
 ||ft.groc.press^
+||ft114i56v.com^
 ||ft8e.top^
 ||ftaysn.meinekette.de^
 ||ftblltrck.com^
@@ -82841,6 +82844,7 @@ zzzyk.com###Tinfo
 ||p78vz5tcho.com^
 ||p7cloud.net^
 ||p7h1silo3f.app.cainthus.com^
+||p7kgoxrho.com^
 ||p7w3bmhmns.com^
 ||p8u.hinet.net^
 ||p8v8ww8rs.com^
@@ -90377,6 +90381,7 @@ zzzyk.com###Tinfo
 ||reports.tunein.com^
 ||reportsk.web.sdo.com^
 ||repost.us^
+||represent27.com^
 ||representationenterprise.com^
 ||representationevaluationdescription.com^
 ||representationhairchain.com^
@@ -91353,6 +91358,7 @@ zzzyk.com###Tinfo
 ||rnybul.gismeteo.lv^
 ||rnybul.gismeteo.md^
 ||rnyhid.pepperfry.com^
+||rnzmwexic.com^
 ||ro-go.experian.com^
 ||ro-shade.top^
 ||roaddynamics.com^
@@ -119009,6 +119015,7 @@ zzzyk.com###Tinfo
 ||xxp4802or.com^
 ||xxpnnq.sklepmartes.pl^
 ||xxqfcncvtvplm.space^
+||xxrcueex1.com^
 ||xxrvhvgqksptg.online^
 ||xxrxmqryrzeon.site^
 ||xxsdtb.edreams.com^

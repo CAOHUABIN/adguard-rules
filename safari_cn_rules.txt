@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.13.0418
-! Last modified: 2026-12-13T04:18:41+07:00
+! Version: 2026.12.14.0420
+! Last modified: 2026-12-14T04:20:21+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/104006（按来源收录数优先截取）
+! 覆盖域名: 49000/104014（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -3718,6 +3718,7 @@
 ||cehb1d1lsm.com^
 ||ceremony79.com^
 ||cf7xvu3z6z.com^
+||cfq892pkj.com^
 ||cg38hrusov.com^
 ||cgcg01010ht.com^
 ||cgcg01011ht.com^
@@ -3937,6 +3938,7 @@
 ||e2us4880k.com^
 ||e4qn0um0b.com^
 ||e59x4phq3a.com^
+||e5er9tfyh.com^
 ||e68k5d1yw6.com^
 ||e75liqii98.com^
 ||e81j0an3d.com^
@@ -3958,6 +3960,7 @@
 ||egvhd2ggc1.com^
 ||egvnfpnb31.com^
 ||ehh91kb6ic.com^
+||ehkyqsuth.com^
 ||ehsf5afviv.com^
 ||ehvkaakviw.com^
 ||ej8f5vk381.com^
@@ -4093,6 +4096,7 @@
 ||fstats.xyz^
 ||fsuooh.cc^
 ||fsxqfjkg.com^
+||ft114i56v.com^
 ||ftdpjbzkeprjhs.com^
 ||fumiad.dxys.pro^
 ||funambulist98.com^
@@ -4997,6 +5001,7 @@
 ||p66jed4iv.com^
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
+||p7kgoxrho.com^
 ||p99c3kwxg.com^
 ||paintbrush27.top^
 ||paintbrush82.top^
@@ -5251,6 +5256,7 @@
 ||remedyy46.com^
 ||renamereptiliantrance.com^
 ||reportlog.dftoutiao.com^
+||represent27.com^
 ||reservation35.top^
 ||restroom23.com^
 ||retrieval-bd.duote.com^
@@ -5288,6 +5294,7 @@
 ||rnikvuneo.com^
 ||rnrjpr8gc.com^
 ||rnvwzd0t9.com^
+||rnzmwexic.com^
 ||roj7ah16d.com^
 ||ronfjvonmo.com^
 ||rorwdbuazjbxta.com^
@@ -6072,6 +6079,7 @@
 ||xxdongfa.com^
 ||xxhfuaek.icu^
 ||xxp4802or.com^
+||xxrcueex1.com^
 ||xxsmtz8.com^
 ||xxts11130zs.com^
 ||xxts11131zs.com^
@@ -49002,11 +49010,3 @@
 ||ja-jp-a8.etudehouse.com^
 ||ja-jp.siemensplmevents.com^
 ||ja.yushuha.com^
-||ja2n2u30a6rgyd.com^
-||jaattafibqjst.website^
-||jaavnacsdw.com^
-||jabalproperties.org^
-||jabamluepvebg.space^
-||jabgbmoddpmjp.site^
-||jacaminfley.com^
-||jackalbegging.com^

@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.13.0418
-# Last modified: 2026-12-13T04:18:41+07:00
+# Version: 2026.12.14.0420
+# Last modified: 2026-12-14T04:20:21+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 104310
+# 唯一域名数: 104318
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -17841,6 +17841,7 @@
 0.0.0.0 cfnokaixpcius.online
 0.0.0.0 cfphzvdymxipz.online
 0.0.0.0 cfpisltkhedst.online
+0.0.0.0 cfq892pkj.com
 0.0.0.0 cfredh.cn
 0.0.0.0 cfrnyp.kars4kids.org
 0.0.0.0 cfs10.blog.daum.net
@@ -28889,6 +28890,7 @@
 0.0.0.0 e5726f832b.com
 0.0.0.0 e596ovi4.xyz
 0.0.0.0 e59x4phq3a.com
+0.0.0.0 e5er9tfyh.com
 0.0.0.0 e5nnk.com
 0.0.0.0 e5obq1v261.www.lurkit.com
 0.0.0.0 e67f6fea84.com
@@ -29863,6 +29865,7 @@
 0.0.0.0 ehiakjopnzwcc.online
 0.0.0.0 ehicdgehflpdct.com
 0.0.0.0 ehk.trenhdg.com
+0.0.0.0 ehkyqsuth.com
 0.0.0.0 ehmgtreajjlof.site
 0.0.0.0 ehncfgawzaafw.website
 0.0.0.0 ehpjcjbqoplgmm.com
@@ -34979,6 +34982,7 @@
 0.0.0.0 fszelmalzhjn.com
 0.0.0.0 fszpzd.xyz
 0.0.0.0 ft.groc.press
+0.0.0.0 ft114i56v.com
 0.0.0.0 ft8e.top
 0.0.0.0 ftaysn.meinekette.de
 0.0.0.0 ftblltrck.com
@@ -65780,6 +65784,7 @@
 0.0.0.0 p78vz5tcho.com
 0.0.0.0 p7cloud.net
 0.0.0.0 p7h1silo3f.app.cainthus.com
+0.0.0.0 p7kgoxrho.com
 0.0.0.0 p7w3bmhmns.com
 0.0.0.0 p8u.hinet.net
 0.0.0.0 p8v8ww8rs.com
@@ -72984,6 +72989,7 @@
 0.0.0.0 reports.tunein.com
 0.0.0.0 reportsk.web.sdo.com
 0.0.0.0 repost.us
+0.0.0.0 represent27.com
 0.0.0.0 representationenterprise.com
 0.0.0.0 representationevaluationdescription.com
 0.0.0.0 representationhairchain.com
@@ -73935,6 +73941,7 @@
 0.0.0.0 rnybul.gismeteo.lv
 0.0.0.0 rnybul.gismeteo.md
 0.0.0.0 rnyhid.pepperfry.com
+0.0.0.0 rnzmwexic.com
 0.0.0.0 ro-go.experian.com
 0.0.0.0 ro-shade.top
 0.0.0.0 roaddynamics.com
@@ -100705,6 +100712,7 @@
 0.0.0.0 xxp4802or.com
 0.0.0.0 xxpnnq.sklepmartes.pl
 0.0.0.0 xxqfcncvtvplm.space
+0.0.0.0 xxrcueex1.com
 0.0.0.0 xxrvhvgqksptg.online
 0.0.0.0 xxrxmqryrzeon.site
 0.0.0.0 xxsdtb.edreams.com
