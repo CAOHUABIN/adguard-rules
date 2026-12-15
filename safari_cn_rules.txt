@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.15.0417
-! Last modified: 2026-12-15T04:17:53+07:00
+! Version: 2026.12.16.0419
+! Last modified: 2026-12-16T04:19:18+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/102435（按来源收录数优先截取）
+! 覆盖域名: 49000/102442（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -4099,6 +4099,7 @@
 ||fwvzx907rr.com^
 ||fx455rrt4b.com^
 ||fy1vifdn5.com^
+||fyaxqe5gn.com^
 ||fz55vq.site^
 ||fz94px.site^
 ||fzavvanz.com^
@@ -4583,6 +4584,7 @@
 ||l5pv793tm.com^
 ||l6906qxga.com^
 ||l6h17ybxe.com^
+||l7n5uc7at.com^
 ||l9moubljmc.com^
 ||lamtc2wny.com^
 ||laundry76.top^
@@ -5087,6 +5089,7 @@
 ||precipice55.com^
 ||prelude69.com^
 ||prescription55.top^
+||prescription64.com^
 ||pretension48.top^
 ||preuquqre.com^
 ||probing34.com^
@@ -5857,6 +5860,7 @@
 ||w.xiaopiaoyou.com^
 ||w0054.com^
 ||w1irjtvdt4.com^
+||w2byxi37n.com^
 ||w2q5p09n8.com^
 ||w2qyyljk71.com^
 ||w3fov7zal.com^
@@ -6052,6 +6056,7 @@
 ||xlekg58lub.com^
 ||xlivrdr.com^
 ||xlog.jd.com^
+||xlppzplwridpru.com^
 ||xlviirdr.com^
 ||xlx2ddw4f.com^
 ||xmgi1tqka.com^
@@ -43267,6 +43272,7 @@
 ||hk2sch130022135.wns.windows.com^
 ||hk2wns1.wns.windows.com^
 ||hk2wns1b.wns.windows.com^
+||hkai.io^
 ||hkaixrkwqwubw.website^
 ||hkcreusidccff.online^
 ||hkctmldg.icu^
@@ -44957,6 +44963,7 @@
 ||igfgnaesszzpk.space^
 ||igfjkh.vw.com.tr^
 ||iggcszxljlchr.website^
+||iggdf88.com^
 ||iggfwsbqonyyw.online^
 ||ighogaish.com^
 ||iginimhtppjum.website^
@@ -49003,10 +49010,3 @@
 ||jielou.net^
 ||jieshimaya.xyz^
 ||jiesnybbvihbm.space^
-||jiezoiq.cn^
-||jifenqiang.com^
-||jifflebreasts.com^
-||jifhntjtfvhvh.online^
-||jifjai.instamotion.com^
-||jifyelda.top^
-||jiglkxgen.com^

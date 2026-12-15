@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.15.0417
-# Last modified: 2026-12-15T04:17:52+07:00
+# Version: 2026.12.16.0419
+# Last modified: 2026-12-16T04:19:17+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 102739
+# 唯一域名数: 102746
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -34983,6 +34983,7 @@
 0.0.0.0 fy6x8o.cn
 0.0.0.0 fyal.e9emh.cn
 0.0.0.0 fyauuswqwavou.website
+0.0.0.0 fyaxqe5gn.com
 0.0.0.0 fybzuyvspginc.website
 0.0.0.0 fyccsw.eobuwie.com.pl
 0.0.0.0 fycltijkdbwro.space
@@ -40050,6 +40051,7 @@
 0.0.0.0 hk2sch130022135.wns.windows.com
 0.0.0.0 hk2wns1.wns.windows.com
 0.0.0.0 hk2wns1b.wns.windows.com
+0.0.0.0 hkai.io
 0.0.0.0 hkaixrkwqwubw.website
 0.0.0.0 hkcreusidccff.online
 0.0.0.0 hkctmldg.icu
@@ -41883,6 +41885,7 @@
 0.0.0.0 igfgnaesszzpk.space
 0.0.0.0 igfjkh.vw.com.tr
 0.0.0.0 iggcszxljlchr.website
+0.0.0.0 iggdf88.com
 0.0.0.0 iggfwsbqonyyw.online
 0.0.0.0 ighogaish.com
 0.0.0.0 igidx20u6.com
@@ -49444,6 +49447,7 @@
 0.0.0.0 l6906qxga.com
 0.0.0.0 l6h17ybxe.com
 0.0.0.0 l7bcsnwc7nzr3uo.icu
+0.0.0.0 l7n5uc7at.com
 0.0.0.0 l80ays.com
 0.0.0.0 l8opsdgim.com
 0.0.0.0 l8rbwdji18.com
@@ -67809,6 +67813,7 @@
 0.0.0.0 preqptqpydmbg.space
 0.0.0.0 presage.io
 0.0.0.0 prescription55.top
+0.0.0.0 prescription64.com
 0.0.0.0 presence.teams.live.com
 0.0.0.0 presentationplenty.com
 0.0.0.0 presentdust.com
@@ -94672,6 +94677,7 @@
 0.0.0.0 w1irjtvdt4.com
 0.0.0.0 w2.okcloud.me
 0.0.0.0 w2528.com
+0.0.0.0 w2byxi37n.com
 0.0.0.0 w2g-mtrx.w2g.tv
 0.0.0.0 w2g-ping.b-cdn.net
 0.0.0.0 w2q5p09n8.com
@@ -98564,6 +98570,7 @@
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 xlokimrsoocsv.site
 0.0.0.0 xlovecam.com
+0.0.0.0 xlppzplwridpru.com
 0.0.0.0 xlqtqzm.com
 0.0.0.0 xlrdr.com
 0.0.0.0 xlrm-tech.com

@@ -2,9 +2,9 @@
 
 多源合并去重生成的 AdGuard 拦截规则与 DNS 拦截清单，每日自动重新拉取来源、合并去重并推送更新。
 
-- 全格式广告过滤规则（本地生成，不经 CDN 分发）：**943441** 条（adguard_rules_merged.txt）
-- DNS 拦截域名：**629865** 个（dns_blocklist*.txt）
-- 国内网络专用规则：**121313** 条 / **102739** 个域名（adguard_cn_rules.txt 等）
+- 全格式广告过滤规则（本地生成，不经 CDN 分发）：**943893** 条（adguard_rules_merged.txt）
+- DNS 拦截域名：**630142** 个（dns_blocklist*.txt）
+- 国内网络专用规则：**121321** 条 / **102746** 个域名（adguard_cn_rules.txt 等）
 
 ## 订阅地址（AdGuard / AdGuard Home 直接添加）
 
@@ -52,31 +52,31 @@ https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/safari_cn_rules.txt
 
 ## 合并来源
 
-- **[广告] AdGuard Base filter（基础广告过滤）**（138789 条）
+- **[广告] AdGuard Base filter（基础广告过滤）**（139170 条）
   https://filters.adtidy.org/extension/ublock/filters/2.txt
-- **[隐私] AdGuard Tracking Protection（跟踪防护）**（547479 条）
+- **[隐私] AdGuard Tracking Protection（跟踪防护）**（547492 条）
   https://filters.adtidy.org/extension/ublock/filters/3.txt
-- **[社交] AdGuard Social Media（社交媒体）**（16712 条）
+- **[社交] AdGuard Social Media（社交媒体）**（16722 条）
   https://filters.adtidy.org/extension/ublock/filters/4.txt
-- **[广告] AdGuard Mobile Ads（移动端广告）**（8036 条）
+- **[广告] AdGuard Mobile Ads（移动端广告）**（8040 条）
   https://filters.adtidy.org/extension/ublock/filters/11.txt
-- **[干扰] AdGuard Annoyances（干扰元素）**（60941 条）
+- **[干扰] AdGuard Annoyances（干扰元素）**（60992 条）
   https://filters.adtidy.org/extension/ublock/filters/14.txt
-- **[广告] AdGuard DNS filter（DNS广告过滤）**（205843 条）
+- **[广告] AdGuard DNS filter（DNS广告过滤）**（206203 条）
   https://filters.adtidy.org/extension/ublock/filters/15.txt
 - **[隐私] AdGuard URL Tracking（URL跟踪参数清除）**（2758 条）
   https://filters.adtidy.org/extension/ublock/filters/17.txt
-- **[中文] AdGuard Chinese filter（中文过滤）**（20918 条）
+- **[中文] AdGuard Chinese filter（中文过滤）**（20926 条）
   https://filters.adtidy.org/extension/ublock/filters/224.txt
-- **[广告] EasyList（国际广告）**（81396 条）
+- **[广告] EasyList（国际广告）**（81736 条）
   https://easylist-downloads.adblockplus.org/easylist.txt
-- **[隐私] EasyPrivacy（国际隐私/跟踪）**（54051 条）
+- **[隐私] EasyPrivacy（国际隐私/跟踪）**（54054 条）
   https://easylist-downloads.adblockplus.org/easyprivacy.txt
-- **[中文] EasyList China（中文广告）**（17840 条）
+- **[中文] EasyList China（中文广告）**（17845 条）
   https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 - **[中文] 乘风广告过滤规则（CJX）**（1169 条）
   https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
-- **[广告] AdGuard DNS filter（iOS 专用版）**（205859 条）
+- **[广告] AdGuard DNS filter（iOS 专用版）**（206215 条）
   https://filters.adtidy.org/dns/filter_1_ios.txt
 - **[广告] 217heidai AdBlock DNS（合并去重 DNS）**（241907 条）
   https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt
