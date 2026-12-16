@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.16.0419
-# Last modified: 2026-12-16T04:19:17+07:00
+# Version: 2026.12.17.0416
+# Last modified: 2026-12-17T04:16:54+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 102746
+# 唯一域名数: 102758
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -2073,6 +2073,7 @@
 0.0.0.0 5o8aj5nt.de
 0.0.0.0 5p35xkp1p.com
 0.0.0.0 5p478n58i9.com
+0.0.0.0 5pb5kbx4i5.com
 0.0.0.0 5pi13h3q.de
 0.0.0.0 5pziu06m3k.com
 0.0.0.0 5qnyx6k5w.com
@@ -35044,6 +35045,7 @@
 0.0.0.0 fzlnk.com
 0.0.0.0 fzlpixsrxtixp.site
 0.0.0.0 fzltkaptycrlv.website
+0.0.0.0 fznmt5c71b.com
 0.0.0.0 fznonartdndab.site
 0.0.0.0 fzodghiaakwth.com
 0.0.0.0 fzoggyqmjxyhg.space
@@ -46227,6 +46229,7 @@
 0.0.0.0 jizzads.com
 0.0.0.0 jizzarchives.com
 0.0.0.0 jj.198dh.cn
+0.0.0.0 jj0vthns6k.com
 0.0.0.0 jj123.com.cn
 0.0.0.0 jj5zwmzcze.com
 0.0.0.0 jjade.xyz
@@ -48128,6 +48131,7 @@
 0.0.0.0 kgvhlxcevwbsb.space
 0.0.0.0 kgvuhnihhxiyf.site
 0.0.0.0 kgzfmbpkbydoj.online
+0.0.0.0 kh60iqag4.com
 0.0.0.0 khanjeeyapness.website
 0.0.0.0 khavar.com
 0.0.0.0 khccdmsgobvjz.space
@@ -49106,6 +49110,7 @@
 0.0.0.0 kvnygdvpnbflo.website
 0.0.0.0 kvqecputivmxv.online
 0.0.0.0 kvqiteyuyzxfc.website
+0.0.0.0 kvrpzamc.com
 0.0.0.0 kvsadman.com
 0.0.0.0 kvskic.jadore-jun.jp
 0.0.0.0 kvskvclkziqne.online
@@ -62788,6 +62793,7 @@
 0.0.0.0 ogzqfnrjkvvdd.space
 0.0.0.0 ogzucf.all4golf.de
 0.0.0.0 ogzwxfqdketms.site
+0.0.0.0 oh4jvaxpas.com
 0.0.0.0 ohabyhzhqzinz.space
 0.0.0.0 ohaplvrbzkcee.site
 0.0.0.0 ohayoo.io
@@ -64855,6 +64861,7 @@
 0.0.0.0 p5mcwdbu.ginzo-buy.jp
 0.0.0.0 p5regbg09.com
 0.0.0.0 p5si0mu8u7.com
+0.0.0.0 p5y45sk1v3.com
 0.0.0.0 p6-be-pack-sign.pglstatp-toutiao.com
 0.0.0.0 p66-ad.adkwai.com
 0.0.0.0 p66jed4iv.com
@@ -65833,6 +65840,7 @@
 0.0.0.0 peraumushru.com
 0.0.0.0 percentmobile.com
 0.0.0.0 percentscalespoorly.com
+0.0.0.0 perceptive47.com
 0.0.0.0 perchincomenotorious.com
 0.0.0.0 percussivetakelaunch.com
 0.0.0.0 percycle.com
@@ -66687,6 +66695,7 @@
 0.0.0.0 pl.volunteeringhb.org.nz
 0.0.0.0 pl.weinshops.online
 0.0.0.0 pl.youku.com
+0.0.0.0 pl3quqopi.com
 0.0.0.0 pl53l7tyw.com
 0.0.0.0 pl7ncaj0b.com
 0.0.0.0 pla.fwdcdn.com
@@ -92618,6 +92627,7 @@
 0.0.0.0 uzpuaveerqjei.site
 0.0.0.0 uzrating.com
 0.0.0.0 uzrtgekpw.com
+0.0.0.0 uzsp2p4ca8.com
 0.0.0.0 uzsrh.cn
 0.0.0.0 uzt7ud70j1.com
 0.0.0.0 uztnsoobcrzoy.site
@@ -99096,6 +99106,7 @@
 0.0.0.0 xun.mobi
 0.0.0.0 xunchn.com
 0.0.0.0 xunfan.net
+0.0.0.0 xunlaot.com
 0.0.0.0 xunleiii.com
 0.0.0.0 xunmzrwndykji.online
 0.0.0.0 xunyangdianzi4.cn
@@ -102169,6 +102180,7 @@
 0.0.0.0 zortbjmomecqq.site
 0.0.0.0 zosdscrdnltbz.space
 0.0.0.0 zotcjeig.xyz
+0.0.0.0 zotdqyanon.icu
 0.0.0.0 zotifypvvjhyf.space
 0.0.0.0 zotqhsyqbetkg.online
 0.0.0.0 zouloafi.net

@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.16.0419
-! Last modified: 2026-12-16T04:19:17+07:00
+! Version: 2026.12.17.0416
+! Last modified: 2026-12-17T04:16:54+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20130 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (17066 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20142 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (17078 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (95804 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 121321
+! 合并去重后唯一规则总数: 121333
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -16042,6 +16042,7 @@ zzzyk.com###Tinfo
 ||5o8aj5nt.de^
 ||5p35xkp1p.com^
 ||5p478n58i9.com^
+||5pb5kbx4i5.com^
 ||5pi13h3q.de^
 ||5pziu06m3k.com^
 ||5qnyx6k5w.com^
@@ -50585,6 +50586,7 @@ zzzyk.com###Tinfo
 ||fzlol.com/images/$script
 ||fzlpixsrxtixp.site^
 ||fzltkaptycrlv.website^
+||fznmt5c71b.com^
 ||fznonartdndab.site^
 ||fzodghiaakwth.com^
 ||fzoggyqmjxyhg.space^
@@ -62551,6 +62553,7 @@ zzzyk.com###Tinfo
 ||jizzads.com^
 ||jizzarchives.com^
 ||jj.198dh.cn^
+||jj0vthns6k.com^
 ||jj123.com.cn^
 ||jj5zwmzcze.com^
 ||jjade.xyz^
@@ -64601,6 +64604,7 @@ zzzyk.com###Tinfo
 ||kgvhlxcevwbsb.space^
 ||kgvuhnihhxiyf.site^
 ||kgzfmbpkbydoj.online^
+||kh60iqag4.com^
 ||khanjeeyapness.website^
 ||khavar.com^
 ||khccdmsgobvjz.space^
@@ -65636,6 +65640,7 @@ zzzyk.com###Tinfo
 ||kvnygdvpnbflo.website^
 ||kvqecputivmxv.online^
 ||kvqiteyuyzxfc.website^
+||kvrpzamc.com^
 ||kvsadman.com^
 ||kvskic.jadore-jun.jp^
 ||kvskvclkziqne.online^
@@ -79817,6 +79822,7 @@ zzzyk.com###Tinfo
 ||ogzucf.all4golf.de^
 ||ogzwxfqdketms.site^
 ||oh100.com/js/pubuliu.
+||oh4jvaxpas.com^
 ||ohabyhzhqzinz.space^
 ||ohaplvrbzkcee.site^
 ||ohayoo.io^
@@ -81924,6 +81930,7 @@ zzzyk.com###Tinfo
 ||p5mcwdbu.ginzo-buy.jp^
 ||p5regbg09.com^
 ||p5si0mu8u7.com^
+||p5y45sk1v3.com^
 ||p66jed4iv.com^
 ||p6kw8oizo.com^
 ||p6n0g0ia.xyz^
@@ -82967,6 +82974,7 @@ zzzyk.com###Tinfo
 ||peraumushru.com^
 ||percentmobile.com^
 ||percentscalespoorly.com^
+||perceptive47.com^
 ||perchincomenotorious.com^
 ||percussivetakelaunch.com^
 ||percycle.com^
@@ -83884,6 +83892,7 @@ zzzyk.com###Tinfo
 ||pl.volunteeringhb.org.nz^
 ||pl.weinshops.online^
 ||pl.youku.com^
+||pl3quqopi.com^
 ||pl520.com^$3p
 ||pl520.com^$third-party
 ||pl53l7tyw.com^
@@ -110598,6 +110607,7 @@ zzzyk.com###Tinfo
 ||uzpuaveerqjei.site^
 ||uzrating.com^
 ||uzrtgekpw.com^
+||uzsp2p4ca8.com^
 ||uzsrh.cn^
 ||uzt7ud70j1.com^
 ||uztnsoobcrzoy.site^
@@ -117399,6 +117409,7 @@ zzzyk.com###Tinfo
 ||xun.mobi^
 ||xunchn.com^
 ||xunfan.net^
+||xunlaot.com^
 ||xunleiii.com^
 ||xunmzrwndykji.online^
 ||xunsu.cc/js/indexbottom.js
@@ -120703,6 +120714,7 @@ zzzyk.com###Tinfo
 ||zortbjmomecqq.site^
 ||zosdscrdnltbz.space^
 ||zotcjeig.xyz^
+||zotdqyanon.icu^
 ||zotifypvvjhyf.space^
 ||zotqhsyqbetkg.online^
 ||zoukankan.com^$csp=script-src 'self' * 'unsafe-eval'
