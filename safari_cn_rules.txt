@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.19.0416
-! Last modified: 2026-12-19T04:16:08+07:00
+! Version: 2026.12.20.0415
+! Last modified: 2026-12-20T04:15:29+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/103237（按来源收录数优先截取）
+! 覆盖域名: 49000/103246（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -3218,6 +3218,7 @@
 ||2lpwji3xr.com^
 ||2p3ebtxsp.com^
 ||2r2zhs64a7.com^
+||2s834jr0a.com^
 ||2wqs6d2gp.com^
 ||2y2lttjs.hair^
 ||31ezrbosr6.com^
@@ -3357,6 +3358,7 @@
 ||98k0ocqaf6.com^
 ||990ir3zfu.com^
 ||999aa666bb.com^
+||9ckex7lxg.com^
 ||9g3yx40s6.com^
 ||9h4lchgwh.com^
 ||9kqh3r24zv.com^
@@ -3635,6 +3637,7 @@
 ||blackthorn88.com^
 ||ble7orbnz.com^
 ||blhkzjnamvlxxg.com^
+||blossomfx.cn^
 ||blowlamp38.top^
 ||blowlamp65.com^
 ||bm6c3pthv.com^
@@ -4771,6 +4774,7 @@
 ||mindmanager.cc^
 ||miniye.xjts.cn^
 ||minutes20.com^
+||mjcnps2nd.com^
 ||mjursnb.com^
 ||mjvb60t4g.com^
 ||mk0d5qbdj.com^
@@ -4864,6 +4868,7 @@
 ||neraenyqq.com^
 ||news.fangdaijisuanqi.com^
 ||news.qcyz.cn^
+||newspaper65.com^
 ||nfrvficeao.com^
 ||ngfkrduait.com^
 ||nghivugi92.com^
@@ -5202,6 +5207,7 @@
 ||qh7ptb6mc.com^
 ||qhaelqata.com^
 ||qhangrotl.com^
+||qhdjhsc.com^
 ||qhirlilzda.com^
 ||qifacaisklop.com^
 ||qigreveth.com^
@@ -5231,6 +5237,7 @@
 ||qphlllvgt.com^
 ||qq2tdd0xx.com^
 ||qqdata.ab.qq.com^
+||qrh7yf3hj.com^
 ||qrumphathu.com^
 ||qrzwjfq.xyz^
 ||qsne.cn^
@@ -5647,6 +5654,7 @@
 ||tsdtvcx579.com^
 ||tsearch.snssdk.com^
 ||tsjt0k8wa.com^
+||tskmnawb.com^
 ||tslkd9ygnh.com^
 ||tsyndicate.com^
 ||tt.biquge.la^
@@ -6035,6 +6043,7 @@
 ||xdyn03121jy.com^
 ||xdyn03130jy.com^
 ||xdyn03131jy.com^
+||xe9plzebu.com^
 ||xejaxlfypblfvg.com^
 ||xenlzn.icu^
 ||xfdlfj.icu^
@@ -49001,12 +49010,3 @@
 ||jcyjatacjo.in^
 ||jd-forever.com^
 ||jd.c-ptsp.com.cn^
-||jd2ujc.cn^
-||jd5c.top^
-||jdabrdxqtvzrb.site^
-||jdarqqrnvtjdm.site^
-||jdauflfpdmoop.online^
-||jdaxvtlwprmlz.space^
-||jdb.jiudingcapital.cn^
-||jdb.jiudingcapital.com^
-||jdbjhd.saniweb.nl^

@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.19.0416
-# Last modified: 2026-12-19T04:16:07+07:00
+# Version: 2026.12.20.0415
+# Last modified: 2026-12-20T04:15:29+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 103541
+# 唯一域名数: 103550
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -1194,6 +1194,7 @@
 0.0.0.0 2rwonuh.com
 0.0.0.0 2s2enegt0.de
 0.0.0.0 2s5rm8cz8p.com
+0.0.0.0 2s834jr0a.com
 0.0.0.0 2smarttracker.com
 0.0.0.0 2smt6mfgo.de
 0.0.0.0 2spdo6g9h.de
@@ -3055,6 +3056,7 @@
 0.0.0.0 9cc9ckp.com
 0.0.0.0 9ce3ff881b.com
 0.0.0.0 9ck9umcyvt.com
+0.0.0.0 9ckex7lxg.com
 0.0.0.0 9cow.cn
 0.0.0.0 9cp.cn
 0.0.0.0 9cp1.com
@@ -14401,6 +14403,7 @@
 0.0.0.0 bloom-88.com
 0.0.0.0 bloomreach.co
 0.0.0.0 bloomsend.com
+0.0.0.0 blossomfx.cn
 0.0.0.0 blossomrainbow.pro
 0.0.0.0 blossoms.com
 0.0.0.0 blossomstorm.com
@@ -58364,6 +58367,7 @@
 0.0.0.0 mjapvwzhaozgl.website
 0.0.0.0 mjaytlowjzixs.site
 0.0.0.0 mjca-yijws.global.ssl.fastly.net
+0.0.0.0 mjcnps2nd.com
 0.0.0.0 mjdvamevlrsxv.site
 0.0.0.0 mjdvqfoffagkp.online
 0.0.0.0 mjf.lijun8.com
@@ -61030,6 +61034,7 @@
 0.0.0.0 newsmaxfeednetwork.com
 0.0.0.0 newsnet.in.ua
 0.0.0.0 newspage.xilu.com
+0.0.0.0 newspaper65.com
 0.0.0.0 newspaperprohibited.com
 0.0.0.0 newsplusultra.es
 0.0.0.0 newspush.sinajs.cn
@@ -70108,6 +70113,7 @@
 0.0.0.0 qhaqrwrsfjiev.site
 0.0.0.0 qhbetzsrzzslg.site
 0.0.0.0 qhchh.com
+0.0.0.0 qhdjhsc.com
 0.0.0.0 qhdjhw.com
 0.0.0.0 qhdlakajcgcul.space
 0.0.0.0 qhdzljxsb.cn
@@ -70651,6 +70657,7 @@
 0.0.0.0 qrfdaxoxjwgyu.space
 0.0.0.0 qrfgfqrokccwh.site
 0.0.0.0 qrgetitbngtiz.online
+0.0.0.0 qrh7yf3hj.com
 0.0.0.0 qri2r94eeajr.innovationcast.com
 0.0.0.0 qrigpyenjfbcv.site
 0.0.0.0 qriqiz.lifeisgood.com
@@ -90124,6 +90131,7 @@
 0.0.0.0 tsjt0k8wa.com
 0.0.0.0 tsk4.com
 0.0.0.0 tsk5.com
+0.0.0.0 tskmnawb.com
 0.0.0.0 tslbahi.top
 0.0.0.0 tslianm.com
 0.0.0.0 tsliat.medme.pl
@@ -98800,6 +98808,7 @@
 0.0.0.0 xdzdbukezpcyc.space
 0.0.0.0 xdzrviphnjqpn.com
 0.0.0.0 xe2c.com
+0.0.0.0 xe9plzebu.com
 0.0.0.0 xeayxkzdnaqxq.site
 0.0.0.0 xeb3x4yj4t.com
 0.0.0.0 xebmcayqpzmlf.site
