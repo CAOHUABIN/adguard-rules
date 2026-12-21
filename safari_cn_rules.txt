@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.21.0415
-! Last modified: 2026-12-21T04:15:25+07:00
+! Version: 2026.12.22.0415
+! Last modified: 2026-12-22T04:15:01+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/104084（按来源收录数优先截取）
+! 覆盖域名: 49000/104094（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -3393,6 +3393,7 @@
 ||999aa666bb.com^
 ||9g3yx40s6.com^
 ||9h4lchgwh.com^
+||9hjs6w68y.com^
 ||9kqh3r24zv.com^
 ||9mdg9cu59.com^
 ||9nzrfglryy.com^
@@ -3567,6 +3568,7 @@
 ||annulment10.top^
 ||anwexda.com^
 ||ao2doihore.com^
+||aop0xe8jy.com^
 ||aopytfhhfc.com^
 ||api-adservices.apple.com^
 ||api.installer.xiaomi.com^
@@ -4630,6 +4632,7 @@
 ||kvzscvzk0t.com^
 ||kw7addjwr.com^
 ||kwn91x0jke.top^
+||kwyw3fg6o.com^
 ||kxsu.cn^
 ||kzi6mbwbk.com^
 ||kzki21j8f6.com^
@@ -4712,6 +4715,7 @@
 ||loleteal.com^
 ||lomvmz5ze3.com^
 ||lonarzelq.com^
+||loqeyxunsf.icu^
 ||lp340p7czf.com^
 ||lp780937a.com^
 ||lpalartra.com^
@@ -4813,6 +4817,7 @@
 ||mo0lqi51s1.com^
 ||mobads.baidu.com^
 ||monopoly36.top^
+||monument33.com^
 ||mosflower.cn^
 ||mountain48.top^
 ||mouseflow.com^
@@ -5384,12 +5389,14 @@
 ||rwjfbjhktsftpe.com^
 ||rwtraqur.com^
 ||rwtzv9ehv.com^
+||rxdvrdd7t.com^
 ||rxglmys.icu^
 ||rxi8jcy0aq.com^
 ||rxzfhfmoegfvts.com^
 ||ry6wy3dr62usd0fnicfk.com^
 ||ryd626moj.com^
 ||rz0f7uxv9.com^
+||rz1q6whab.com^
 ||rz2xtcvuy.com^
 ||rz38db915.com^
 ||rz6jf5oqz.com^
@@ -5725,6 +5732,7 @@
 ||u25022.com^
 ||u33011.com^
 ||u39q45jzoj.com^
+||u4y8boveo.com^
 ||u62x055tr.com^
 ||u67qpnaexu.com^
 ||u6uy9lzdcj.com^
@@ -6203,6 +6211,7 @@
 ||ydholdred.com^
 ||ydjs.zol.com.cn^
 ||ydxgph.top^
+||ye4h1o2mg.com^
 ||yeql3hzbd.com^
 ||yfmwnkd1ti.com^
 ||yg0051thk.com^
@@ -6324,6 +6333,7 @@
 ||zmg15qfvi.com^
 ||zmhpphp.forum^
 ||zmk852tp7.com^
+||zmvntjml7.com^
 ||zo0nk647a.com^
 ||zoaenkekd.com^
 ||zodflbjwjyzxjg.com^
@@ -49000,13 +49010,3 @@
 ||izavztlazjjdi.website^
 ||izblcyhxdvzkk.com^
 ||izbwce.secretoutlet.com.br^
-||izccryctmxtwb.website^
-||izcftgjuemufo.site^
-||izcjyeehxaesm.online^
-||izdonegkaboga.website^
-||izdqjwkgioinb.site^
-||izea.com^
-||izearanks.com^
-||izeczulkfstho.site^
-||izeeto.com^
-||izegag.shop24direct.de^

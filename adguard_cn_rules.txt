@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.21.0415
-! Last modified: 2026-12-21T04:15:25+07:00
+! Version: 2026.12.22.0415
+! Last modified: 2026-12-22T04:15:01+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20189 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (17116 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20199 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (17126 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (97477 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 122968
+! 合并去重后唯一规则总数: 122978
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -17259,6 +17259,7 @@ zzzyk.com###Tinfo
 ||9gq160veo.com^
 ||9h1111.com^
 ||9h4lchgwh.com^
+||9hjs6w68y.com^
 ||9i5x05ovp7.com^
 ||9ihome.com/info/ADTopvnet/
 ||9ipin.cn^
@@ -23759,6 +23760,7 @@ zzzyk.com###Tinfo
 ||aoooccc.lizhuizhui.cn^
 ||aooptout.zoominformation.com^
 ||aoovqo8t.stats.lncld.net^
+||aop0xe8jy.com^
 ||aopcoms.aoptec.com^
 ||aopikqzneorvp.site^
 ||aoprnvcldvvhh.website^
@@ -66415,6 +66417,7 @@ zzzyk.com###Tinfo
 ||kwxxuqnikarny.site^
 ||kwxytrygpcmxu.space^
 ||kwyiknngshfhg.site^
+||kwyw3fg6o.com^
 ||kxapewakwxtyy.site^
 ||kxbqaaxjeqjqk.website^
 ||kxbqbq.amicafarmacia.com^
@@ -69824,6 +69827,7 @@ zzzyk.com###Tinfo
 ||lopqrx.xyz^
 ||lopsideddebate.com^
 ||loqeuzassx.icu^
+||loqeyxunsf.icu^
 ||loqnomgwbsiel.site^
 ||lorbvzbwuswno.site^
 ||lordhelpuswithssl.com^
@@ -76345,6 +76349,7 @@ zzzyk.com###Tinfo
 ||montpdp.top^
 ||monu.delivery^
 ||monugkcokxrjb.online^
+||monument33.com^
 ||monumental-equipment.com^
 ||monumentsmaterialeasel.com^
 ||monxserver.com^
@@ -92323,6 +92328,7 @@ zzzyk.com###Tinfo
 ||rxbctukdsacky.site^
 ||rxbmckvoxesqa.online^
 ||rxdqldqeltnsz.space^
+||rxdvrdd7t.com^
 ||rxejlzilribwc.online^
 ||rxeosevsso.com^
 ||rxesfcmmlyqso.site^
@@ -92405,6 +92411,7 @@ zzzyk.com###Tinfo
 ||ryxpsssrmbhzl.site^
 ||ryytqnbvuclhd.com^
 ||rz0f7uxv9.com^
+||rz1q6whab.com^
 ||rz2xtcvuy.com^
 ||rz38db915.com^
 ||rz6jf5oqz.com^
@@ -109490,6 +109497,7 @@ zzzyk.com###Tinfo
 ||u47.pnc.com^
 ||u4h8saw19.com^
 ||u4q3l5ksmw.com^
+||u4y8boveo.com^
 ||u51.me^
 ||u51o6pqk.xyz^
 ||u55011.com^
@@ -119626,6 +119634,7 @@ zzzyk.com###Tinfo
 ||ye.dun.163yun.com^
 ||ye.tsdlp.com^
 ||ye3q5kjp8s.com^
+||ye4h1o2mg.com^
 ||yeabble.com^
 ||yearlyartist.com^
 ||yearnerhouve.com^
@@ -122191,6 +122200,7 @@ zzzyk.com###Tinfo
 ||zmrmnxrykntyd.site^
 ||zmrzis8ow.com^
 ||zmtqdeijsqyjj.website^
+||zmvntjml7.com^
 ||zmvwfd.icu^
 ||zmwoclhxaxwuc.website^
 ||zmwrbpghsmkgx.online^
