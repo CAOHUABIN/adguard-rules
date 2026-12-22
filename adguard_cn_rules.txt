@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.22.0415
-! Last modified: 2026-12-22T04:15:01+07:00
+! Version: 2026.12.23.0414
+! Last modified: 2026-12-23T04:14:32+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20199 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (17126 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (20210 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (17135 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (97477 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 122978
+! 合并去重后唯一规则总数: 122989
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -5761,6 +5761,7 @@ $websocket,domain=wap.yushuwu.cloud
 @@||mail.td^$generichide
 @@||manhua.weibo.com/adv/
 @@||manwa.me^
+@@||mashable.com/images/mashable-$domain=mashable.com
 @@||masterkong.com.cn/adimages/
 @@||mcbar.cn^$generichide
 @@||mcc.xunliandata.com/mci-reward/static/img/ad.
@@ -11780,6 +11781,7 @@ senfun.net##.player-recommend
 serengeseba.com##.content > li > a[href^="http"]
 seselah.com###video-ads
 setn.com###aspnetForm > .rightFloat
+setn.com##+js(remove-node-text, script, GoogleADExecute)
 setn.com##.e_ad
 sex-gen.com##.navi
 sex8.cc###nv > ul.cl > li > a[href^="http"]
@@ -16545,6 +16547,7 @@ zzzyk.com###Tinfo
 ||78dm.net/channel/test?
 ||78f201e862.com^
 ||78land.com/js/fumeiti.js
+||78lrsb2ldo.com^
 ||78rkcgj4i8c6.www.cefirates.com^
 ||79181531227.com^
 ||797sun.com/include/js/common_footer.
@@ -42055,6 +42058,7 @@ zzzyk.com###Tinfo
 ||doebirddrowner.com^
 ||doeeyeddear.com^
 ||dof9zd9l290mz.cloudfront.net^
+||dofmamonyj.icu^
 ||dofmwousyu.icu^
 ||dog89nqcp3al4.cloudfront.net^
 ||dogblowenjoyer.com^
@@ -58407,6 +58411,7 @@ zzzyk.com###Tinfo
 ||iezqpnzggramn.site^
 ||iezxmddndn.com^
 ||if.yyjsbz.cn^
+||if5m4go0d1.com^
 ||ifabpvyydoimk.website^
 ||ifacelog.iqiyi.com^
 ||ifactz.com^
@@ -64677,6 +64682,7 @@ zzzyk.com###Tinfo
 ||k.xmtsyg.com^
 ||k04y9ezfjw.com^
 ||k06kldksi3.com^
+||k086c240xe.com^
 ||k08999.com^
 ||k08tn5uk9.com^
 ||k0b9nwt6d.com^
@@ -75450,6 +75456,7 @@ zzzyk.com###Tinfo
 ||miniebefalls.com^
 ||minigames.versusgame.com^
 ||minikenfiercen.com^
+||minimum75.com^
 ||minimumbaku.com^
 ||minimumomnipotentintern.com^
 ||minimumshortest.com^
@@ -76939,6 +76946,7 @@ zzzyk.com###Tinfo
 ||mtypitea.net^
 ||mtywhpvf.com^
 ||mu6m1.com^
+||muagcoqppa.com^
 ||mublxuwrqlozo.online^
 ||muchenzhongguo.com^
 ||muddledaftermath.com^
@@ -80134,6 +80142,7 @@ zzzyk.com###Tinfo
 ||o3gxzoewxl1x.cp.zomro.com^
 ||o40d17vln.com^
 ||o4nofsh6.de^
+||o4sfphas9l.com^
 ||o4uxrk33.com^
 ||o522zsxbgf.com^
 ||o5y2zd1lq8.com^
@@ -102613,6 +102622,7 @@ zzzyk.com###Tinfo
 ||t3.wubiinlee.com^
 ||t33ng.com^
 ||t3e.firstchoice.co.uk^
+||t3ibsq49vk.com^
 ||t3nlink.com^
 ||t4e.sainsburys.co.uk^
 ||t4ft.de^
@@ -119003,6 +119013,7 @@ zzzyk.com###Tinfo
 ||xvsnpmplbdn.com^
 ||xvteew.lacoste.jp^
 ||xvtqdotyggrjt.site^
+||xvu7964gzo.com^
 ||xvuslink.com^
 ||xvvoitelqemgl.space^
 ||xvvvuchrlkezb.site^

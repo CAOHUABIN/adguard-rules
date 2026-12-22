@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.22.0415
-! Last modified: 2026-12-22T04:15:01+07:00
+! Version: 2026.12.23.0414
+! Last modified: 2026-12-23T04:14:33+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/104094（按来源收录数优先截取）
+! 覆盖域名: 49000/104103（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -3340,6 +3340,7 @@
 ||76qrln0bb.com^
 ||776.jstatic.xyz^
 ||77wye93uy1.com^
+||78lrsb2ldo.com^
 ||79181531227.com^
 ||7996epzfh.com^
 ||7ho8oc3svg.com^
@@ -3961,6 +3962,7 @@
 ||dm.zuowenku.net^
 ||dms.vancss.com^
 ||dns.weibo.cn^
+||dofmamonyj.icu^
 ||dogwood96.com^
 ||dowrrav.com^
 ||dp2c7quvk7.com^
@@ -4450,6 +4452,7 @@
 ||icws.jb51.net^
 ||idavmk1276.com^
 ||identity39.com^
+||if5m4go0d1.com^
 ||ifb33zuqc.com^
 ||igexin.com^
 ||iggdf88.com^
@@ -4571,6 +4574,7 @@
 ||jxnwbnxslrjvds.com^
 ||jynv.cn^
 ||jywn7lkbdw.com^
+||k086c240xe.com^
 ||k0jw6qzyh.com^
 ||k0tdrkbhx.com^
 ||k0winsnua2.com^
@@ -4804,6 +4808,7 @@
 ||microscope9.com^
 ||midship24.com^
 ||mindmanager.cc^
+||minimum75.com^
 ||miniye.xjts.cn^
 ||minutes20.com^
 ||mjursnb.com^
@@ -4841,6 +4846,7 @@
 ||mt1exxfnf.com^
 ||mtaitdupf.com^
 ||mthonpga.com^
+||muagcoqppa.com^
 ||mudguard68.com^
 ||muhnbc.cn^
 ||mukkoiigam.com^
@@ -4981,6 +4987,7 @@
 ||o2o.api.xiaomi.com^
 ||o2x4h2txrc.com^
 ||o40d17vln.com^
+||o4sfphas9l.com^
 ||o5y2zd1lq8.com^
 ||o8agbq0qwm.com^
 ||o8u3n4q7fe.com^
@@ -5559,6 +5566,7 @@
 ||t1.612.com^
 ||t19olm6fd.com^
 ||t2q0gv7zjg.com^
+||t3ibsq49vk.com^
 ||t4s8t6p39.com^
 ||t57u6anx2.com^
 ||t5a64j1v4.com^
@@ -6158,6 +6166,7 @@
 ||xuexi.hydcd.com^
 ||xv62yli8iz.com^
 ||xvhttu3c9.com^
+||xvu7964gzo.com^
 ||xwafyzovqu.icu^
 ||xwddvfoasvtxjo.com^
 ||xxdongfa.com^
@@ -49001,12 +49010,3 @@
 ||iyvuwfoyykhcf.site^
 ||iyvzbbqlo.com^
 ||iyvzqt.agabangmall.com^
-||iywiyboiomivc.site^
-||iywkdmptymjja.space^
-||iyxkoshoagpfc.website^
-||iyykxvzgtxuyq.space^
-||iyzoueleuybtj.site^
-||izavjtqqznucm.site^
-||izavztlazjjdi.website^
-||izblcyhxdvzkk.com^
-||izbwce.secretoutlet.com.br^
