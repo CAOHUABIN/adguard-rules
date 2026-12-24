@@ -2,13 +2,13 @@
 
 专为**国内网络环境**整理的轻量拦截规则，聚焦国内站点广告与跟踪拦截，合并去重，不含国际全量列表。
 
-生成日期：2026-12-24 ｜ 唯一规则：**123639** 条 ｜ 唯一域名：**105069** 个
+生成日期：2026-12-25 ｜ 唯一规则：**123658** 条 ｜ 唯一域名：**105081** 个
 
 ## 来源清单
 
-- **[中文/官方] AdGuard Chinese filter（官方中文过滤）**（19842 条）
+- **[中文/官方] AdGuard Chinese filter（官方中文过滤）**（19861 条）
   https://filters.adtidy.org/extension/ublock/filters/224.txt
-- **[中文] EasyList China（EasyList 国内补充）**（16765 条）
+- **[中文] EasyList China（EasyList 国内补充）**（16780 条）
   https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 - **[中文] 乘风广告过滤规则（CJX）**（1168 条）
   https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt

@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.24.0420
-# Last modified: 2026-12-24T04:20:30+07:00
+# Version: 2026.12.25.0419
+# Last modified: 2026-12-25T04:19:01+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 105069
+# 唯一域名数: 105081
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -1729,6 +1729,7 @@
 0.0.0.0 4grqz7x6z3.com
 0.0.0.0 4h44.com
 0.0.0.0 4h87y9pc59.com
+0.0.0.0 4h9jxsx97z.com
 0.0.0.0 4hf2saujov.com
 0.0.0.0 4hfm8gfow.com
 0.0.0.0 4hg1oddm34.com
@@ -2175,6 +2176,7 @@
 0.0.0.0 63kc.com
 0.0.0.0 63r2vxacp0pr.com
 0.0.0.0 63voy9ciyi14.com
+0.0.0.0 63wtvn4rt3.com
 0.0.0.0 642596c296.com
 0.0.0.0 64430aeb03.com
 0.0.0.0 644446.com
@@ -15778,6 +15780,7 @@
 0.0.0.0 bs.nakanohito.jp
 0.0.0.0 bs.yandex.ru
 0.0.0.0 bs14.9669.cn
+0.0.0.0 bs2c383zj3.com
 0.0.0.0 bsaatcopwsmjy.website
 0.0.0.0 bsacbjemqhdig.site
 0.0.0.0 bsanciv.top
@@ -16693,6 +16696,7 @@
 0.0.0.0 c1.statcounter.com
 0.0.0.0 c101f81619.com
 0.0.0.0 c1313.f28014.cn
+0.0.0.0 c13yw0ft3l.com
 0.0.0.0 c166fuy29o.com
 0.0.0.0 c16cp358.com
 0.0.0.0 c17e7f4aa9.com
@@ -36786,6 +36790,7 @@
 0.0.0.0 gfhhghnduzqiq.site
 0.0.0.0 gfiobicsiwurg.space
 0.0.0.0 gfjcmnxyiuugp.site
+0.0.0.0 gfjfgl3cc6.com
 0.0.0.0 gflpvq.rufflebutts.com
 0.0.0.0 gfn1.ugap.fr
 0.0.0.0 gfnokk.natro.com
@@ -45327,6 +45332,7 @@
 0.0.0.0 interdependentvaluable.com
 0.0.0.0 interest.mix.sina.com.cn
 0.0.0.0 interest.truvenhealth.com
+0.0.0.0 interesting29.com
 0.0.0.0 interesting44.com
 0.0.0.0 interestphysics.com
 0.0.0.0 interestspawnmulticultural.com
@@ -51673,6 +51679,7 @@
 0.0.0.0 likemore-go.imgsmail.ru
 0.0.0.0 likenewvids.online
 0.0.0.0 likethedog.com
+0.0.0.0 likfyuha1h.com
 0.0.0.0 lilacdazedawe.com
 0.0.0.0 lilangdianqi.cn
 0.0.0.0 lilbzdxgelaih.online
@@ -62775,6 +62782,7 @@
 0.0.0.0 now.wealthmanagement.com
 0.0.0.0 nowaymail.com
 0.0.0.0 nowbtnuyljyvw.website
+0.0.0.0 nowcuebnkd.icu
 0.0.0.0 nowfantasypostman.com
 0.0.0.0 nowfavourable.com
 0.0.0.0 nowherestates.com
@@ -63713,6 +63721,7 @@
 0.0.0.0 ocahqixhegnhc.online
 0.0.0.0 ocbv0.baiyangzs.com
 0.0.0.0 ocbwmegh.in
+0.0.0.0 occ4gaa8on.com
 0.0.0.0 occasional-draft.pro
 0.0.0.0 occasionforfeitarray.com
 0.0.0.0 occaspapered.click
@@ -85372,6 +85381,7 @@
 0.0.0.0 t5gp7rzz4.com
 0.0.0.0 t6ec3seyq.com
 0.0.0.0 t75.qyqc4s.com
+0.0.0.0 t763tnrfrj.com
 0.0.0.0 t77uhajw5f.com
 0.0.0.0 t7baxp1xmw00.boxoffice.adventuretix.com
 0.0.0.0 t7cp4fldl.com
@@ -92084,6 +92094,7 @@
 0.0.0.0 u1aczgx9so.com
 0.0.0.0 u1g98fo6b.com
 0.0.0.0 u1sdata.webullfintech.com
+0.0.0.0 u1x6vx7psj.com
 0.0.0.0 u22011.com
 0.0.0.0 u22066.com
 0.0.0.0 u22088.com
@@ -96029,6 +96040,7 @@
 0.0.0.0 vogate.com
 0.0.0.0 vogozae.ru
 0.0.0.0 vogueoval.com
+0.0.0.0 vohhkihneg.icu
 0.0.0.0 voice.thewealthadvisor.com
 0.0.0.0 voiceads.cn
 0.0.0.0 voiceads.com

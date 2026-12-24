@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.24.0420
-! Last modified: 2026-12-24T04:20:30+07:00
+! Version: 2026.12.25.0419
+! Last modified: 2026-12-25T04:19:01+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19842 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (16765 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19861 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (16780 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (98451 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 123639
+! 合并去重后唯一规则总数: 123658
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -2979,6 +2979,8 @@ $websocket,domain=wap.yushuwu.cloud
 16888.com##.cardataclass
 168gamer.com,168gamer.net##.b_tad
 169bbs.com##.a_f
+169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
+169bbs.com##.wp[style="width:1200px;"]
 16fan.com##.item-newad
 16sucai.com##.pindao_ad2
 16sucai.com,bbxxbbs.net##table[width="960"]
@@ -6118,6 +6120,7 @@ $websocket,domain=wap.yushuwu.cloud
 @@||wandhi.com^$generichide
 @@||ware.shop.jd.com^$genericblock,generichide
 @@||webmail.smartlinkcorp.com/dotrans_20160909.php
+@@||wegame.com.cn/helper/$generichide
 @@||weibo.com/api/weipan/getAds
 @@||weibo.com/share/share.php$generichide
 @@||weithenn.org^$generichide
@@ -11148,6 +11151,10 @@ opdown.com##.cq-recom
 opdown.com##.gxxz-btn
 opdown.com##.listaddrs
 open.163.com###j-hbtj,#j-footertj
+opendata.vip###mpFootAd
+opendata.vip##.mpAd
+opendata.vip##.mpSlim
+opendata.vip##.mpSlot
 opticsky.cn###head > .tac
 opticsky.cn##.p83_gridC > .cc
 orangenews.hk##img[advid]
@@ -15572,6 +15579,7 @@ zzzyk.com###Tinfo
 ||4gtv.tv/4gTV_OTT.json
 ||4h44.com^
 ||4h87y9pc59.com^
+||4h9jxsx97z.com^
 ||4hf2saujov.com^
 ||4hfm8gfow.com^
 ||4hg1oddm34.com^
@@ -16163,6 +16171,7 @@ zzzyk.com###Tinfo
 ||63kc.com^
 ||63r2vxacp0pr.com^
 ||63voy9ciyi14.com^
+||63wtvn4rt3.com^
 ||63ys.com/*/gct.js
 ||63ys.com/ggg/
 ||642596c296.com^
@@ -30455,6 +30464,7 @@ zzzyk.com###Tinfo
 ||bs.nakanohito.jp^
 ||bs.yandex.ru^
 ||bs14.9669.cn^
+||bs2c383zj3.com^
 ||bsaatcopwsmjy.website^
 ||bsacbjemqhdig.site^
 ||bsanciv.top^
@@ -31416,6 +31426,7 @@ zzzyk.com###Tinfo
 ||c114.com.cn/js/channel.js
 ||c114.com.cn^*/js/ad_load-new.js
 ||c1313.f28014.cn^
+||c13yw0ft3l.com^
 ||c166fuy29o.com^
 ||c16cp358.com^
 ||c17e7f4aa9.com^
@@ -52406,6 +52417,7 @@ zzzyk.com###Tinfo
 ||gfhhghnduzqiq.site^
 ||gfiobicsiwurg.space^
 ||gfjcmnxyiuugp.site^
+||gfjfgl3cc6.com^
 ||gflpvq.rufflebutts.com^
 ||gfn1.ugap.fr^
 ||gfnokk.natro.com^
@@ -61474,6 +61486,7 @@ zzzyk.com###Tinfo
 ||interdependentvaluable.com^
 ||interest.mix.sina.com.cn^
 ||interest.truvenhealth.com^
+||interesting29.com^
 ||interesting44.com^
 ||interestphysics.com^
 ||interestspawnmulticultural.com^
@@ -68283,6 +68296,7 @@ zzzyk.com###Tinfo
 ||likemore-go.imgsmail.ru^
 ||likenewvids.online^
 ||likethedog.com^
+||likfyuha1h.com^
 ||lilacdazedawe.com^
 ||lilangdianqi.cn^
 ||lilbzdxgelaih.online^
@@ -79783,6 +79797,7 @@ zzzyk.com###Tinfo
 ||now.wealthmanagement.com^
 ||nowaymail.com^
 ||nowbtnuyljyvw.website^
+||nowcuebnkd.icu^
 ||nowfantasypostman.com^
 ||nowfavourable.com^
 ||nowherestates.com^
@@ -80738,6 +80753,7 @@ zzzyk.com###Tinfo
 ||ocahqixhegnhc.online^
 ||ocbv0.baiyangzs.com^
 ||ocbwmegh.in^
+||occ4gaa8on.com^
 ||occasional-draft.pro^
 ||occasionforfeitarray.com^
 ||occaspapered.click^
@@ -103145,6 +103161,7 @@ zzzyk.com###Tinfo
 ||t5gp7rzz4.com^
 ||t6ec3seyq.com^
 ||t75.qyqc4s.com^
+||t763tnrfrj.com^
 ||t77uhajw5f.com^
 ||t7baxp1xmw00.boxoffice.adventuretix.com^
 ||t7cp4fldl.com^
@@ -110021,6 +110038,7 @@ zzzyk.com###Tinfo
 ||u1aczgx9so.com^
 ||u1g98fo6b.com^
 ||u1sdata.webullfintech.com^
+||u1x6vx7psj.com^
 ||u22011.com^
 ||u22066.com^
 ||u22088.com^
@@ -114059,6 +114077,7 @@ zzzyk.com###Tinfo
 ||vogate.com^
 ||vogozae.ru^
 ||vogueoval.com^
+||vohhkihneg.icu^
 ||voice.thewealthadvisor.com^
 ||voiceads.cn^
 ||voiceads.com^
