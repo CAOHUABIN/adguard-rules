@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.25.0419
-# Last modified: 2026-12-25T04:19:01+07:00
+# Version: 2026.12.26.0419
+# Last modified: 2026-12-26T04:19:13+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 105081
+# 唯一域名数: 105091
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -945,6 +945,7 @@
 0.0.0.0 22blqkmkg.de
 0.0.0.0 22ccaa.com
 0.0.0.0 22eo9qlbpt.com
+0.0.0.0 22fd5ve0x.com
 0.0.0.0 22hgc.com
 0.0.0.0 22lmsi1t5.de
 0.0.0.0 22lp1.784bcct.life
@@ -2342,6 +2343,7 @@
 0.0.0.0 6mh8.com
 0.0.0.0 6mrhrbfqw9.com
 0.0.0.0 6mujth3wgx.com
+0.0.0.0 6mwc5wtep.com
 0.0.0.0 6n2443d64.com
 0.0.0.0 6n528aywi9.com
 0.0.0.0 6nwp0r33a71m.app.dev.cardahealth.com
@@ -12025,6 +12027,7 @@
 0.0.0.0 ax.ifeng.com
 0.0.0.0 ax07in8xkr.com
 0.0.0.0 ax2t0u9ly.com
+0.0.0.0 ax2wocj1r.com
 0.0.0.0 axabpelvjfqav.site
 0.0.0.0 axaiinrahtpzv.space
 0.0.0.0 axbdlox.cn
@@ -33529,6 +33532,7 @@
 0.0.0.0 ff12e2369d.com
 0.0.0.0 ff2528e9d8.com
 0.0.0.0 ff31fdce72.com
+0.0.0.0 ff9nqlpgk.com
 0.0.0.0 ffaputraiwvox.online
 0.0.0.0 ffb.feihuo.com
 0.0.0.0 ffdagjkfnjmil.site
@@ -34473,6 +34477,7 @@
 0.0.0.0 folderplan.com
 0.0.0.0 foldingcutleryhelium.com
 0.0.0.0 foliumstarp.com
+0.0.0.0 folkwtunqa.icu
 0.0.0.0 followborder.com
 0.0.0.0 followerattachment.com
 0.0.0.0 followercounter.com
@@ -44106,6 +44111,7 @@
 0.0.0.0 inestimablereddencloset.com
 0.0.0.0 inetoe.xyz
 0.0.0.0 inetstats.org
+0.0.0.0 inevitable79.com
 0.0.0.0 inexeyxzouqzh.space
 0.0.0.0 inexhaustiblenormcall.com
 0.0.0.0 inexpedientlads.com
@@ -53890,6 +53896,7 @@
 0.0.0.0 lritaly.wolterskluwer.com
 0.0.0.0 lrjejzefyzbac.space
 0.0.0.0 lrjnbf.sabon.co.jp
+0.0.0.0 lrk5mekhb.com
 0.0.0.0 lrkpzmuxgqbip.space
 0.0.0.0 lrkt-in.com
 0.0.0.0 lrldmqtslbish.site
@@ -66907,6 +66914,7 @@
 0.0.0.0 pboadsgyalldd.site
 0.0.0.0 pbogarwurwgxp.com
 0.0.0.0 pbokotlibvpet.website
+0.0.0.0 pbopfayp3.com
 0.0.0.0 pbox.no.photobox.com
 0.0.0.0 pbox.photobox.at
 0.0.0.0 pbox.photobox.be
@@ -71455,6 +71463,7 @@
 0.0.0.0 qnqdpy.edreams.net
 0.0.0.0 qnquajjjjdekm.site
 0.0.0.0 qnscvrwvccjme.online
+0.0.0.0 qnsp9xns4.com
 0.0.0.0 qnsr.com
 0.0.0.0 qntm.pro
 0.0.0.0 qnuqorqohlcxy.online
@@ -104223,6 +104232,7 @@
 0.0.0.0 zkptoldfflrtu.online
 0.0.0.0 zkpydrudyaxq.com
 0.0.0.0 zkqhqv.sizeofficial.it
+0.0.0.0 zks7bnif2.com
 0.0.0.0 zktxcubafeqen.online
 0.0.0.0 zkufifkkyarg.in
 0.0.0.0 zkuvfexwuong.in

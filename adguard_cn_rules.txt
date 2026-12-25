@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.25.0419
-! Last modified: 2026-12-25T04:19:01+07:00
+! Version: 2026.12.26.0419
+! Last modified: 2026-12-26T04:19:12+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19861 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (16780 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19873 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (16792 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (98451 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1956 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 123658
+! 合并去重后唯一规则总数: 123670
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -11184,6 +11184,8 @@ oschina.net##div[name="detail_show_footer"]
 oschina.net##div[name="floatAdbox"]
 oschina.net##div[name^="index_banner_"]
 oss-cn-hangzhou.aliyuncs.com##A.hm_item[href^='https://tcs-devops.aliyuncs.com/thumbnail/']
+oursogo.com###wp > .none
+oursogo.com##.mn > .none
 outlook.live.com##.__Microsoft_Owa_MessageListAds_ListView_templates_cs_x
 outofmemory.cn##.iloveoutofmemory660
 outofmemory.cn##.tgBar
@@ -14624,6 +14626,7 @@ zzzyk.com###Tinfo
 ||22blqkmkg.de^
 ||22ccaa.com^
 ||22eo9qlbpt.com^
+||22fd5ve0x.com^
 ||22hgc.com^
 ||22lmsi1t5.de^
 ||22lp1.784bcct.life^
@@ -16357,6 +16360,7 @@ zzzyk.com###Tinfo
 ||6mh8.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
+||6mwc5wtep.com^
 ||6n2443d64.com^
 ||6n528aywi9.com^
 ||6nwp0r33a71m.app.dev.cardahealth.com^
@@ -26431,6 +26435,7 @@ zzzyk.com###Tinfo
 ||ax1x.com/2020/06/14/NSoyHe.png
 ||ax1x.com^$domain=caibaojian.com|hktvyb.com|zzvips.com
 ||ax2t0u9ly.com^
+||ax2wocj1r.com^
 ||axabpelvjfqav.site^
 ||axaiinrahtpzv.space^
 ||axbdlox.cn^
@@ -49009,6 +49014,7 @@ zzzyk.com###Tinfo
 ||ff12e2369d.com^
 ||ff2528e9d8.com^
 ||ff31fdce72.com^
+||ff9nqlpgk.com^
 ||ffaputraiwvox.online^
 ||ffb.feihuo.com^
 ||ffdagjkfnjmil.site^
@@ -49987,6 +49993,7 @@ zzzyk.com###Tinfo
 ||folderplan.com^
 ||foldingcutleryhelium.com^
 ||foliumstarp.com^
+||folkwtunqa.icu^
 ||followborder.com^
 ||followerattachment.com^
 ||followercounter.com^
@@ -60251,6 +60258,7 @@ zzzyk.com###Tinfo
 ||inestimablereddencloset.com^
 ||inetoe.xyz^
 ||inetstats.org^
+||inevitable79.com^
 ||inexeyxzouqzh.space^
 ||inexhaustiblenormcall.com^
 ||inexpedientlads.com^
@@ -70556,6 +70564,7 @@ zzzyk.com###Tinfo
 ||lritaly.wolterskluwer.com^
 ||lrjejzefyzbac.space^
 ||lrjnbf.sabon.co.jp^
+||lrk5mekhb.com^
 ||lrkpzmuxgqbip.space^
 ||lrkt-in.com^
 ||lrldmqtslbish.site^
@@ -84009,6 +84018,7 @@ zzzyk.com###Tinfo
 ||pboadsgyalldd.site^
 ||pbogarwurwgxp.com^
 ||pbokotlibvpet.website^
+||pbopfayp3.com^
 ||pbox.no.photobox.com^
 ||pbox.photobox.at^
 ||pbox.photobox.be^
@@ -88781,6 +88791,7 @@ zzzyk.com###Tinfo
 ||qnquajjjjdekm.site^
 ||qnsb.com/news/index.php?m=poster&
 ||qnscvrwvccjme.online^
+||qnsp9xns4.com^
 ||qnsr.com^
 ||qntm.pro^
 ||qnuqorqohlcxy.online^
@@ -122745,6 +122756,7 @@ zzzyk.com###Tinfo
 ||zkptoldfflrtu.online^
 ||zkpydrudyaxq.com^
 ||zkqhqv.sizeofficial.it^
+||zks7bnif2.com^
 ||zktxcubafeqen.online^
 ||zkufifkkyarg.in^
 ||zkuvfexwuong.in^

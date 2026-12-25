@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.25.0419
-! Last modified: 2026-12-25T04:19:01+07:00
+! Version: 2026.12.26.0419
+! Last modified: 2026-12-26T04:19:13+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/104777（按来源收录数优先截取）
+! 覆盖域名: 49000/104787（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -3189,6 +3189,7 @@
 ||1wo2fytcws.com^
 ||2016.bkill.net^
 ||2020mustang.com^
+||22fd5ve0x.com^
 ||22vie9ula.com^
 ||2c4nzn0rn8.com^
 ||2e629ntxk3.com^
@@ -3273,6 +3274,7 @@
 ||6k2fehacp.com^
 ||6kpudsordv.com^
 ||6lpm5zq6t3.com^
+||6mwc5wtep.com^
 ||6ogiuks905.com^
 ||6ovzwbq4o.com^
 ||6spczz2hj1.com^
@@ -3529,6 +3531,7 @@
 ||avpr.cn^
 ||awcecrod.com^
 ||ax2t0u9ly.com^
+||ax2wocj1r.com^
 ||aybhalkar.com^
 ||aybikaemg.com^
 ||ayparnarzt.com^
@@ -4011,6 +4014,7 @@
 ||feeceeyf.com^
 ||fevgdluuiqjflm.com^
 ||fezjga8y1.com^
+||ff9nqlpgk.com^
 ||ffuakv5nl.com^
 ||fha7l0dvob.com^
 ||fhgaikrolq.com^
@@ -4026,6 +4030,7 @@
 ||flstudiochina.com^
 ||fmnoaqebhe.com^
 ||fnsdycspg.com^
+||folkwtunqa.icu^
 ||foolhardy76.com^
 ||foremost57.top^
 ||fourier.alibaba.com^
@@ -4360,6 +4365,7 @@
 ||incenter12.com^
 ||inception27.com^
 ||inequation23.com^
+||inevitable79.com^
 ||information43.com^
 ||innveu2ji6.com^
 ||ino4637d0.com^
@@ -4575,6 +4581,7 @@
 ||lpxyrjholunvdk.com^
 ||lqbe7i5gf.com^
 ||lqvz7e4xa.com^
+||lrk5mekhb.com^
 ||lruqanolg.com^
 ||lsoclwa.icu^
 ||lt3f9p5ox2.com^
@@ -4900,6 +4907,7 @@
 ||pb1b7cqwvs.com^
 ||pbe40xy8g.com^
 ||pbo8y8igrp.com^
+||pbopfayp3.com^
 ||pbuuzazvrw.com^
 ||pcc980pvul.com^
 ||pcmxcdjbgo.com^
@@ -5049,6 +5057,7 @@
 ||qmtrnqp900.com^
 ||qneb.cn^
 ||qnpy8bumnc.com^
+||qnsp9xns4.com^
 ||qnywphp.forum^
 ||qnywsrc.buzz^
 ||qo66feqfhs.com^
@@ -5993,6 +6002,7 @@
 ||zkhjsta.beauty^
 ||zkmnpnt4xg.com^
 ||zkn5zg8on.com^
+||zks7bnif2.com^
 ||zlclgzs.cn^
 ||zlnitethia.com^
 ||zmg15qfvi.com^
@@ -49000,13 +49010,3 @@
 ||ixjtpbj.cn^
 ||ixkkcgzxxcuba.online^
 ||ixkrvoclhdjtj.website^
-||ixkwmkvldknyj.space^
-||ixlnharurbvjq.space^
-||ixlplfpqttclo.online^
-||ixltsrzszinaz.space^
-||ixmcambcvsain.website^
-||ixmmlinyririp.space^
-||ixngbsrdqavgp.space^
-||ixnj.8j24h.cn^
-||ixnp.com^
-||ixnrmco.com^
