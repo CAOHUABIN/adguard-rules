@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.27.0420
-! Last modified: 2026-12-27T04:20:19+07:00
+! Version: 2026.12.28.0420
+! Last modified: 2026-12-28T04:20:20+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19885 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (16804 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19888 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (16807 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1168 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (99297 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (1984 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 124365
+! 合并去重后唯一规则总数: 124368
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -1431,13 +1431,6 @@ $websocket,domain=wap.yushuwu.cloud
 /images//ads/*
 /images/content/1436/*$domain=chineseinla.com
 /images/friend/*.webp?$domain=pornbest.org|pornlulu.com
-/images/masha*.gif
-/images/masha*.png
-/images/mobileads*.jpg
-/images/segucrwj*.gif
-/images/segucrwj*.jpg
-/images/sgcrwj*.gif
-/images/sgcrwj*.jpg
 /images/ta1234.js
 /img/91/*_1280_
 /img/91/*_600.
@@ -14440,6 +14433,7 @@ zzzyk.com###Tinfo
 ||1k5vz1ejbcx.staging.probemas.com^
 ||1kanz.cn^
 ||1kb5alcna8.com^
+||1kbo6pgdp.com^
 ||1ketang.com/Runtime/js/play
 ||1knhg4mmq.de^
 ||1ko8eg0c4.com^
@@ -56309,6 +56303,7 @@ zzzyk.com###Tinfo
 ||hepaticft.com^
 ||heptagon54.com^
 ||heptix.net^
+||heqghz3kw.com^
 ||heqipjkwjhnnn.online^
 ||heqwjmewurngy.space^
 ||herb2warn.com^
@@ -56754,6 +56749,7 @@ zzzyk.com###Tinfo
 ||histock.tw/ad/
 ||histogram33.com^
 ||historianoutstandingoverwhelm.com^
+||historical18.com^
 ||historicalaudible.com^
 ||historicalbeam.com^
 ||historyfiesta.com^
@@ -77607,6 +77603,7 @@ zzzyk.com###Tinfo
 ||mspurksuduwog.online^
 ||msqivylzpgpzn.online^
 ||msr.p-antiaging.com^
+||msrg1wh3k.com^
 ||msrnwqmoqkzkn.online^
 ||msrvt.net^
 ||mssdhde.cn^
@@ -86504,6 +86501,7 @@ zzzyk.com###Tinfo
 ||pop800.com^
 ||popads.media^
 ||popads.net^
+||popailhncb.icu^
 ||popander.com^
 ||popblockergold.com^
 ||popbounty.com^
@@ -92335,6 +92333,7 @@ zzzyk.com###Tinfo
 ||rm.sina.com.cn/$script,subdocument
 ||rm.sina.com.cn^
 ||rm358.com^
+||rm6e90ktz.com^
 ||rmads.eu.msn.com^
 ||rmads.msn.com^
 ||rmajfshtdeoko.space^
@@ -97586,6 +97585,7 @@ zzzyk.com###Tinfo
 ||sljzidwidlgul.online^
 ||sllbaqteaonea8uia4ddcveggfogua1a.com^
 ||slluhezaxbzwl.space^
+||slm8e8bqh.com^
 ||slmpjaeljsjkt.website^
 ||slngwtk.com^
 ||sloeri.com^
@@ -110653,6 +110653,7 @@ zzzyk.com###Tinfo
 ||u652.myplainview.com^
 ||u655vlo5.xyz^
 ||u67qpnaexu.com^
+||u6gfrh3p5.com^
 ||u6uy9lzdcj.com^
 ||u6vlqrwcv.com^
 ||u6xpn4qn5b.com^
@@ -113249,6 +113250,7 @@ zzzyk.com###Tinfo
 ||v10.vortex-win.data.microsoft.com^
 ||v120733.dpvps.com.au^
 ||v12group.com^
+||v15j7fju9.com^
 ||v16.56.com^
 ||v16m-default.akamaized.net.iberostar.com^
 ||v1gyb.xyz^
@@ -117805,6 +117807,7 @@ zzzyk.com###Tinfo
 ||wpymvtahjqlxv.site^
 ||wpyvue.idealwine.com^
 ||wq26xa0tr.com^
+||wq8rvjdy7.com^
 ||wqahdceczbxar.com^
 ||wqalnytxkurow.space^
 ||wqbghtlchfeir.online^

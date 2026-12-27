@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.27.0420
-# Last modified: 2026-12-27T04:20:19+07:00
+# Version: 2026.12.28.0420
+# Last modified: 2026-12-28T04:20:21+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 105772
+# 唯一域名数: 105782
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -751,6 +751,7 @@
 0.0.0.0 1k5vz1ejbcx.staging.probemas.com
 0.0.0.0 1kanz.cn
 0.0.0.0 1kb5alcna8.com
+0.0.0.0 1kbo6pgdp.com
 0.0.0.0 1knhg4mmq.de
 0.0.0.0 1ko8eg0c4.com
 0.0.0.0 1kpv4njzilv.community.intersystems.com
@@ -40433,6 +40434,7 @@
 0.0.0.0 hepaticft.com
 0.0.0.0 heptagon54.com
 0.0.0.0 heptix.net
+0.0.0.0 heqghz3kw.com
 0.0.0.0 heqipjkwjhnnn.online
 0.0.0.0 heqwjmewurngy.space
 0.0.0.0 herb2warn.com
@@ -40853,6 +40855,7 @@
 0.0.0.0 histi.co
 0.0.0.0 histogram33.com
 0.0.0.0 historianoutstandingoverwhelm.com
+0.0.0.0 historical18.com
 0.0.0.0 historicalaudible.com
 0.0.0.0 historicalbeam.com
 0.0.0.0 historyfiesta.com
@@ -60685,6 +60688,7 @@
 0.0.0.0 mspurksuduwog.online
 0.0.0.0 msqivylzpgpzn.online
 0.0.0.0 msr.p-antiaging.com
+0.0.0.0 msrg1wh3k.com
 0.0.0.0 msrnwqmoqkzkn.online
 0.0.0.0 msrvt.net
 0.0.0.0 mssdhde.cn
@@ -69268,6 +69272,7 @@
 0.0.0.0 pop800.com
 0.0.0.0 popads.media
 0.0.0.0 popads.net
+0.0.0.0 popailhncb.icu
 0.0.0.0 popander.com
 0.0.0.0 popblockergold.com
 0.0.0.0 popbounty.com
@@ -74881,6 +74886,7 @@
 0.0.0.0 rlzxejmnaxkht.website
 0.0.0.0 rm.sina.com.cn
 0.0.0.0 rm358.com
+0.0.0.0 rm6e90ktz.com
 0.0.0.0 rmads.eu.msn.com
 0.0.0.0 rmads.msn.com
 0.0.0.0 rmajfshtdeoko.space
@@ -79957,6 +79963,7 @@
 0.0.0.0 sljzidwidlgul.online
 0.0.0.0 sllbaqteaonea8uia4ddcveggfogua1a.com
 0.0.0.0 slluhezaxbzwl.space
+0.0.0.0 slm8e8bqh.com
 0.0.0.0 slmpjaeljsjkt.website
 0.0.0.0 slngwtk.com
 0.0.0.0 sloeri.com
@@ -92687,6 +92694,7 @@
 0.0.0.0 u652.myplainview.com
 0.0.0.0 u655vlo5.xyz
 0.0.0.0 u67qpnaexu.com
+0.0.0.0 u6gfrh3p5.com
 0.0.0.0 u6uy9lzdcj.com
 0.0.0.0 u6vlqrwcv.com
 0.0.0.0 u6xpn4qn5b.com
@@ -95244,6 +95252,7 @@
 0.0.0.0 v10.vortex-win.data.microsoft.com
 0.0.0.0 v120733.dpvps.com.au
 0.0.0.0 v12group.com
+0.0.0.0 v15j7fju9.com
 0.0.0.0 v16.56.com
 0.0.0.0 v16m-default.akamaized.net.iberostar.com
 0.0.0.0 v1gyb.xyz
@@ -99649,6 +99658,7 @@
 0.0.0.0 wpymvtahjqlxv.site
 0.0.0.0 wpyvue.idealwine.com
 0.0.0.0 wq26xa0tr.com
+0.0.0.0 wq8rvjdy7.com
 0.0.0.0 wqahdceczbxar.com
 0.0.0.0 wqalnytxkurow.space
 0.0.0.0 wqbghtlchfeir.online

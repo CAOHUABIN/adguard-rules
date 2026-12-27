@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.27.0420
-! Last modified: 2026-12-27T04:20:20+07:00
+! Version: 2026.12.28.0420
+! Last modified: 2026-12-28T04:20:21+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/105454（按来源收录数优先截取）
+! 覆盖域名: 49000/105464（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -3365,6 +3365,7 @@
 ||1hotu9uyll.com^
 ||1iw9r46xh5.com^
 ||1k2uh20wr.com^
+||1kbo6pgdp.com^
 ||1m5bj2707.com^
 ||1n4vrzxdms.com^
 ||1u6hvoykk3.com^
@@ -4381,6 +4382,7 @@
 ||heiw99ovji.com^
 ||heoddikvdm.com^
 ||heptagon54.com^
+||heqghz3kw.com^
 ||herculean57.com^
 ||heuristic95.top^
 ||hffxc.com^
@@ -4402,6 +4404,7 @@
 ||hijack.baidu.com^
 ||histats.com^
 ||histogram33.com^
+||historical18.com^
 ||hizechizr.com^
 ||hkai.io^
 ||hkplzozwl.com^
@@ -4794,6 +4797,7 @@
 ||msg.ettoday.net^
 ||msg.iqiyi.com^
 ||msite.baidu.com^
+||msrg1wh3k.com^
 ||mssdk.volces.com^
 ||mtaitdupf.com^
 ||mudguard68.com^
@@ -5029,6 +5033,7 @@
 ||pnlx1ofua.com^
 ||pnpq9y4te.com^
 ||polygon58.top^
+||popailhncb.icu^
 ||porqbb.icu^
 ||porthole58.top^
 ||pow46ru6c.com^
@@ -5206,6 +5211,7 @@
 ||rlogs.youdao.com^
 ||rltwz2cmo.com^
 ||rlvyrr.icu^
+||rm6e90ktz.com^
 ||rmt827wgr.com^
 ||rmv8gc43g.com^
 ||rnikvuneo.com^
@@ -5302,6 +5308,7 @@
 ||skirmish33.top^
 ||sl2qzbsn5.com^
 ||sledgehammer09.com^
+||slm8e8bqh.com^
 ||slz99md2o.com^
 ||sm-cloud.yunsafe.top^
 ||smkqwa.icu^
@@ -5537,6 +5544,7 @@
 ||u39q45jzoj.com^
 ||u62x055tr.com^
 ||u67qpnaexu.com^
+||u6gfrh3p5.com^
 ||u6uy9lzdcj.com^
 ||u6vlqrwcv.com^
 ||u6xpn4qn5b.com^
@@ -5602,6 +5610,7 @@
 ||v0su9ogte.com^
 ||v1.kwpewga.cn^
 ||v1.taksh.cn^
+||v15j7fju9.com^
 ||v2bo21e4k.com^
 ||v4dwkcv.com^
 ||v4ox630nia.com^
@@ -5773,6 +5782,7 @@
 ||wowad.wow-classic.com^
 ||wpsxwkz.com^
 ||wq26xa0tr.com^
+||wq8rvjdy7.com^
 ||wrating.com^
 ||wrlhhgeyh.com^
 ||ws9jdpz802.com^
@@ -49000,13 +49010,3 @@
 ||isypmogfhabmp.space^
 ||iszbxqps.com^
 ||iszvalttjohra.online^
-||it-business.vodafone.com^
-||it-go.experian.com^
-||it.sharpmarketing.eu^
-||it5.cc^
-||it760.com^
-||itaapteran.com^
-||italianadirectory.com^
-||italianbeepimpediment.com^
-||italiangooseberry.com^
-||italy-lottery.com^
