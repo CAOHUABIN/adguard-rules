@@ -1,12 +1,12 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 DNS 拦截清单（AdGuard 格式）
 ! Description: 国内专用 DNS 去重域名清单（||域名^），适用于 AdGuard/AdGuard Home DNS 订阅，每日自动更新。
-! Version: 2026.12.28.0420
-! Last modified: 2026-12-28T04:20:21+07:00
+! Version: 2026.12.29.0419
+! Last modified: 2026-12-29T04:19:01+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
-! 唯一域名数: 105782
+! 唯一域名数: 105808
 ! 适用于 AdGuard / AdGuard Home DNS 过滤订阅
 !
 ||0.myikas.com^
@@ -705,6 +705,7 @@
 ||1e2hyl3b.wq42211.com^
 ||1e3ddf28e0.com^
 ||1e90.pandasuite.io^
+||1ea6hxuvxo.com^
 ||1ebda33434.com^
 ||1ehioxpqe.com^
 ||1ep2l1253.de^
@@ -3133,6 +3134,7 @@
 ||9s4l9nik.de^
 ||9s6q.cn^
 ||9sgckbc7e.com^
+||9skt5zqres.com^
 ||9soefyenw.com^
 ||9t5.me^
 ||9t9r2tkr9.com^
@@ -6994,7 +6996,6 @@
 ||ads.cup.com.cn^
 ||ads.exoclick.com^
 ||ads.finance.yahoo.com^
-||ads.google.cn^
 ||ads.huan.tv^
 ||ads.huantest.com^
 ||ads.icloseli.cn^
@@ -8327,6 +8328,7 @@
 ||aixczpyxgcbiu.space^
 ||aixintou.com.cn^
 ||aixkmxfejbsvb.online^
+||aiyangquans8.cn^
 ||aiyouji.xyz^
 ||aizaruzyzipdj.website^
 ||aizhantj.com^
@@ -9119,6 +9121,7 @@
 ||analytics.163.com^
 ||analytics.adjust.cn^
 ||analytics.google.com^
+||analytics.map.qq.com^
 ||analytics.oceanengine.com^
 ||analytics.pinterest.com^
 ||analytics.pointdrive.linkedin.com^
@@ -9126,6 +9129,7 @@
 ||analytics.rayjump.com^
 ||analytics.s3.amazonaws.com^
 ||analytics.tiktok.com^
+||analytics.us.tiktok.com^
 ||analytics.woozooo.com^
 ||analytics.yahoo.com^
 ||analytics00.meride.tv^
@@ -13281,6 +13285,7 @@
 ||bdl.xefyr.com^
 ||bdlm.120askimages.com^
 ||bdlmggcs1.familydoctor.com.cn^
+||bdlog.tanx.com^
 ||bdm.911cha.com^
 ||bdm.ye-su.cn^
 ||bdmjs.xywy.com^
@@ -15057,6 +15062,7 @@
 ||boothmythevergreen.com^
 ||bootingunpickedusable.com^
 ||bootpreload.uve.weibo.com^
+||bootrealtime.uve.weibo.com^
 ||bootstraplugin.com^
 ||bootstron.com^
 ||bootyregisteredcleared.com^
@@ -15469,6 +15475,7 @@
 ||brandsfive.com^
 ||brandshow.58.com^
 ||brandsmat.com^
+||brandvideo.biz.weibo.com^
 ||brandybison.com^
 ||brashesdetort.com^
 ||brashgrandchild.com^
@@ -18315,6 +18322,7 @@
 ||chef.newtrina.com^
 ||cheftoondiligord.site^
 ||cheh9k4t.com^
+||cheka.biz.weibo.com^
 ||chelaepentrit.click^
 ||chelsea.clicks.hqo.co^
 ||chemdraw.com^
@@ -21788,6 +21796,7 @@
 ||csnyoydcaayfs.site^
 ||csom844jkc.com^
 ||csotbarel.com^
+||csowgaef7f.com^
 ||csp-collector.appspot.com^
 ||csp-reporting.cloudflare.com^
 ||csp.godaddy.com^
@@ -32464,6 +32473,7 @@
 ||ewygto.swanicoco.co.kr^
 ||ewykdrcicvpob.online^
 ||ewyncbrhvnpnq.site^
+||ex.m.jd.com^
 ||ex.mobmore.com^
 ||ex.tanx.com^
 ||exacdn.com^
@@ -38692,6 +38702,7 @@
 ||graduateangeles.com^
 ||graduatedfreezing.com^
 ||graduatedoutside.com^
+||graduation34.com^
 ||graduationpaltryherbal.com^
 ||gradwcntoprvn.online^
 ||grafana-agent.cuboxx.io^
@@ -39608,6 +39619,7 @@
 ||h27aq0mc6.com^
 ||h2ji5.xyz^
 ||h2m1op6zw.com^
+||h2qusyzac3.com^
 ||h2sry.site^
 ||h2tcbox.baidu.com^
 ||h32rbpk7ne.com^
@@ -41348,6 +41360,7 @@
 ||hodrefers.com^
 ||hoebchzyhnrqy.space^
 ||hoeinstitutionbye.com^
+||hoeishbniy.icu^
 ||hoeshinkc.com^
 ||hoffpsrrqcymm.site^
 ||hofxbrhznoggg.space^
@@ -48930,6 +48943,7 @@
 ||kaden.netoff.co.jp^
 ||kadime.cc^
 ||kadlec.psjhealth.org^
+||kadmimage.biz.weibo.com^
 ||kadmkyie.com^
 ||kaebyy.autouncle.se^
 ||kafiribulkin.com^
@@ -54108,6 +54122,7 @@
 ||lpgouuzcqcfjz.site^
 ||lphzghnxjvujh.online^
 ||lpiclzjsiwsaw.online^
+||lpiiqi.cn^
 ||lpipua.kcar.com^
 ||lpjnugxqeofzm.site^
 ||lpjxlnldaryvk.online^
@@ -63652,6 +63667,7 @@
 ||nvxntvdttjbrg.site^
 ||nvxxspkywoqig.space^
 ||nw-rail-03.com^
+||nw5di44rrt.com^
 ||nwafilfwaas.in^
 ||nwajdf.zakzak.co.jp^
 ||nwaxgbg.com^
@@ -69732,6 +69748,8 @@
 ||pregrados.javeriana.edu.co^
 ||prehendkafirs.com^
 ||prelandappslab.com^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||prelude69.com^
 ||premierbuyer.edm.globalsources.com^
 ||premiumads.net^
@@ -77740,12 +77758,15 @@
 ||sdk.zhangyuyidong.cn^
 ||sdk.zsdfm.com^
 ||sdk4push.com^
+||sdkaction.biz.weibo.com^
 ||sdkapi.cloooud.com^
 ||sdkapp.mobile.sina.cn^
 ||sdkapp.uve.weibo.com^
 ||sdkauth.hpplay.cn^
+||sdkclick.biz.weibo.com^
 ||sdkclick.com^
 ||sdkclick.mobile.sina.cn^
+||sdkclick.uve.weibo.com^
 ||sdkconf.avlyun.com^
 ||sdkconfig.ad.intl.xiaomi.com^
 ||sdkconfig.ad.xiaomi.com^
@@ -77758,6 +77779,7 @@
 ||sdklnlsknvcks.com^
 ||sdklog.uu.cc^
 ||sdklog.zhangyuyidong.cn^
+||sdkmonitor.biz.weibo.com^
 ||sdkoptedge.chinanetcenter.com^
 ||sdkpay.uu.cc^
 ||sdkrec.tf.360.cn^
@@ -78225,6 +78247,7 @@
 ||seebait.com^
 ||seedilyspottle.com^
 ||seedlingsaudacious.com^
+||seeds-sina.xycdn.com^
 ||seedscissors.com^
 ||seedtag.com^
 ||seefarger.com^
@@ -78856,6 +78879,7 @@
 ||sh-qiruizx.com^
 ||sh.b.inhaabit.com^
 ||sh.hsfzexsg.com^
+||sh.jd.com^
 ||sh996.dftoutiao.com^
 ||sha50.com^
 ||shabby-original.pro^
@@ -88471,6 +88495,7 @@
 ||tobjobbnmi.icu^
 ||toblog.ctobsnssdk.com^
 ||toblog.snssdk.com^
+||toblog.volceapplog.com^
 ||toboads.com^
 ||toc.io^
 ||tocembkjynznc.space^
@@ -96898,6 +96923,7 @@
 ||vrzhovgxkeoag.space^
 ||vrzmfy.fool.com^
 ||vrzuhj.icu^
+||vs.biz.weibo.com^
 ||vs.funshion.com^
 ||vs.target.com^
 ||vs.verisure.fr^

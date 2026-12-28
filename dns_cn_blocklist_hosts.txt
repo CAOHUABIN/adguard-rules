@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.28.0420
-# Last modified: 2026-12-28T04:20:21+07:00
+# Version: 2026.12.29.0419
+# Last modified: 2026-12-29T04:19:01+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 105782
+# 唯一域名数: 105808
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -704,6 +704,7 @@
 0.0.0.0 1e2hyl3b.wq42211.com
 0.0.0.0 1e3ddf28e0.com
 0.0.0.0 1e90.pandasuite.io
+0.0.0.0 1ea6hxuvxo.com
 0.0.0.0 1ebda33434.com
 0.0.0.0 1ehioxpqe.com
 0.0.0.0 1ep2l1253.de
@@ -3132,6 +3133,7 @@
 0.0.0.0 9s4l9nik.de
 0.0.0.0 9s6q.cn
 0.0.0.0 9sgckbc7e.com
+0.0.0.0 9skt5zqres.com
 0.0.0.0 9soefyenw.com
 0.0.0.0 9t5.me
 0.0.0.0 9t9r2tkr9.com
@@ -6993,7 +6995,6 @@
 0.0.0.0 ads.cup.com.cn
 0.0.0.0 ads.exoclick.com
 0.0.0.0 ads.finance.yahoo.com
-0.0.0.0 ads.google.cn
 0.0.0.0 ads.huan.tv
 0.0.0.0 ads.huantest.com
 0.0.0.0 ads.icloseli.cn
@@ -8326,6 +8327,7 @@
 0.0.0.0 aixczpyxgcbiu.space
 0.0.0.0 aixintou.com.cn
 0.0.0.0 aixkmxfejbsvb.online
+0.0.0.0 aiyangquans8.cn
 0.0.0.0 aiyouji.xyz
 0.0.0.0 aizaruzyzipdj.website
 0.0.0.0 aizhantj.com
@@ -9118,6 +9120,7 @@
 0.0.0.0 analytics.163.com
 0.0.0.0 analytics.adjust.cn
 0.0.0.0 analytics.google.com
+0.0.0.0 analytics.map.qq.com
 0.0.0.0 analytics.oceanengine.com
 0.0.0.0 analytics.pinterest.com
 0.0.0.0 analytics.pointdrive.linkedin.com
@@ -9125,6 +9128,7 @@
 0.0.0.0 analytics.rayjump.com
 0.0.0.0 analytics.s3.amazonaws.com
 0.0.0.0 analytics.tiktok.com
+0.0.0.0 analytics.us.tiktok.com
 0.0.0.0 analytics.woozooo.com
 0.0.0.0 analytics.yahoo.com
 0.0.0.0 analytics00.meride.tv
@@ -13280,6 +13284,7 @@
 0.0.0.0 bdl.xefyr.com
 0.0.0.0 bdlm.120askimages.com
 0.0.0.0 bdlmggcs1.familydoctor.com.cn
+0.0.0.0 bdlog.tanx.com
 0.0.0.0 bdm.911cha.com
 0.0.0.0 bdm.ye-su.cn
 0.0.0.0 bdmjs.xywy.com
@@ -15056,6 +15061,7 @@
 0.0.0.0 boothmythevergreen.com
 0.0.0.0 bootingunpickedusable.com
 0.0.0.0 bootpreload.uve.weibo.com
+0.0.0.0 bootrealtime.uve.weibo.com
 0.0.0.0 bootstraplugin.com
 0.0.0.0 bootstron.com
 0.0.0.0 bootyregisteredcleared.com
@@ -15468,6 +15474,7 @@
 0.0.0.0 brandsfive.com
 0.0.0.0 brandshow.58.com
 0.0.0.0 brandsmat.com
+0.0.0.0 brandvideo.biz.weibo.com
 0.0.0.0 brandybison.com
 0.0.0.0 brashesdetort.com
 0.0.0.0 brashgrandchild.com
@@ -18314,6 +18321,7 @@
 0.0.0.0 chef.newtrina.com
 0.0.0.0 cheftoondiligord.site
 0.0.0.0 cheh9k4t.com
+0.0.0.0 cheka.biz.weibo.com
 0.0.0.0 chelaepentrit.click
 0.0.0.0 chelsea.clicks.hqo.co
 0.0.0.0 chemdraw.com
@@ -21787,6 +21795,7 @@
 0.0.0.0 csnyoydcaayfs.site
 0.0.0.0 csom844jkc.com
 0.0.0.0 csotbarel.com
+0.0.0.0 csowgaef7f.com
 0.0.0.0 csp-collector.appspot.com
 0.0.0.0 csp-reporting.cloudflare.com
 0.0.0.0 csp.godaddy.com
@@ -32463,6 +32472,7 @@
 0.0.0.0 ewygto.swanicoco.co.kr
 0.0.0.0 ewykdrcicvpob.online
 0.0.0.0 ewyncbrhvnpnq.site
+0.0.0.0 ex.m.jd.com
 0.0.0.0 ex.mobmore.com
 0.0.0.0 ex.tanx.com
 0.0.0.0 exacdn.com
@@ -38691,6 +38701,7 @@
 0.0.0.0 graduateangeles.com
 0.0.0.0 graduatedfreezing.com
 0.0.0.0 graduatedoutside.com
+0.0.0.0 graduation34.com
 0.0.0.0 graduationpaltryherbal.com
 0.0.0.0 gradwcntoprvn.online
 0.0.0.0 grafana-agent.cuboxx.io
@@ -39607,6 +39618,7 @@
 0.0.0.0 h27aq0mc6.com
 0.0.0.0 h2ji5.xyz
 0.0.0.0 h2m1op6zw.com
+0.0.0.0 h2qusyzac3.com
 0.0.0.0 h2sry.site
 0.0.0.0 h2tcbox.baidu.com
 0.0.0.0 h32rbpk7ne.com
@@ -41347,6 +41359,7 @@
 0.0.0.0 hodrefers.com
 0.0.0.0 hoebchzyhnrqy.space
 0.0.0.0 hoeinstitutionbye.com
+0.0.0.0 hoeishbniy.icu
 0.0.0.0 hoeshinkc.com
 0.0.0.0 hoffpsrrqcymm.site
 0.0.0.0 hofxbrhznoggg.space
@@ -48929,6 +48942,7 @@
 0.0.0.0 kaden.netoff.co.jp
 0.0.0.0 kadime.cc
 0.0.0.0 kadlec.psjhealth.org
+0.0.0.0 kadmimage.biz.weibo.com
 0.0.0.0 kadmkyie.com
 0.0.0.0 kaebyy.autouncle.se
 0.0.0.0 kafiribulkin.com
@@ -54107,6 +54121,7 @@
 0.0.0.0 lpgouuzcqcfjz.site
 0.0.0.0 lphzghnxjvujh.online
 0.0.0.0 lpiclzjsiwsaw.online
+0.0.0.0 lpiiqi.cn
 0.0.0.0 lpipua.kcar.com
 0.0.0.0 lpjnugxqeofzm.site
 0.0.0.0 lpjxlnldaryvk.online
@@ -63651,6 +63666,7 @@
 0.0.0.0 nvxntvdttjbrg.site
 0.0.0.0 nvxxspkywoqig.space
 0.0.0.0 nw-rail-03.com
+0.0.0.0 nw5di44rrt.com
 0.0.0.0 nwafilfwaas.in
 0.0.0.0 nwajdf.zakzak.co.jp
 0.0.0.0 nwaxgbg.com
@@ -69731,6 +69747,8 @@
 0.0.0.0 pregrados.javeriana.edu.co
 0.0.0.0 prehendkafirs.com
 0.0.0.0 prelandappslab.com
+0.0.0.0 preload-click.uve.weibo.com
+0.0.0.0 preload-impression.uve.weibo.com
 0.0.0.0 prelude69.com
 0.0.0.0 premierbuyer.edm.globalsources.com
 0.0.0.0 premiumads.net
@@ -77739,12 +77757,15 @@
 0.0.0.0 sdk.zhangyuyidong.cn
 0.0.0.0 sdk.zsdfm.com
 0.0.0.0 sdk4push.com
+0.0.0.0 sdkaction.biz.weibo.com
 0.0.0.0 sdkapi.cloooud.com
 0.0.0.0 sdkapp.mobile.sina.cn
 0.0.0.0 sdkapp.uve.weibo.com
 0.0.0.0 sdkauth.hpplay.cn
+0.0.0.0 sdkclick.biz.weibo.com
 0.0.0.0 sdkclick.com
 0.0.0.0 sdkclick.mobile.sina.cn
+0.0.0.0 sdkclick.uve.weibo.com
 0.0.0.0 sdkconf.avlyun.com
 0.0.0.0 sdkconfig.ad.intl.xiaomi.com
 0.0.0.0 sdkconfig.ad.xiaomi.com
@@ -77757,6 +77778,7 @@
 0.0.0.0 sdklnlsknvcks.com
 0.0.0.0 sdklog.uu.cc
 0.0.0.0 sdklog.zhangyuyidong.cn
+0.0.0.0 sdkmonitor.biz.weibo.com
 0.0.0.0 sdkoptedge.chinanetcenter.com
 0.0.0.0 sdkpay.uu.cc
 0.0.0.0 sdkrec.tf.360.cn
@@ -78224,6 +78246,7 @@
 0.0.0.0 seebait.com
 0.0.0.0 seedilyspottle.com
 0.0.0.0 seedlingsaudacious.com
+0.0.0.0 seeds-sina.xycdn.com
 0.0.0.0 seedscissors.com
 0.0.0.0 seedtag.com
 0.0.0.0 seefarger.com
@@ -78855,6 +78878,7 @@
 0.0.0.0 sh-qiruizx.com
 0.0.0.0 sh.b.inhaabit.com
 0.0.0.0 sh.hsfzexsg.com
+0.0.0.0 sh.jd.com
 0.0.0.0 sh996.dftoutiao.com
 0.0.0.0 sha50.com
 0.0.0.0 shabby-original.pro
@@ -88470,6 +88494,7 @@
 0.0.0.0 tobjobbnmi.icu
 0.0.0.0 toblog.ctobsnssdk.com
 0.0.0.0 toblog.snssdk.com
+0.0.0.0 toblog.volceapplog.com
 0.0.0.0 toboads.com
 0.0.0.0 toc.io
 0.0.0.0 tocembkjynznc.space
@@ -96897,6 +96922,7 @@
 0.0.0.0 vrzhovgxkeoag.space
 0.0.0.0 vrzmfy.fool.com
 0.0.0.0 vrzuhj.icu
+0.0.0.0 vs.biz.weibo.com
 0.0.0.0 vs.funshion.com
 0.0.0.0 vs.target.com
 0.0.0.0 vs.verisure.fr
