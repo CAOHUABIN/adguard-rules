@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.30.0420
-! Last modified: 2026-12-30T04:20:59+07:00
+! Version: 2026.12.31.0419
+! Last modified: 2026-12-31T04:19:58+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/106584（按来源收录数优先截取）
+! 覆盖域名: 49000/106593（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -4017,6 +4017,7 @@
 ||zyy25t69u.com^
 ||zzfxfz.com^
 ||zzhizbzowrzlvy.com^
+||03stxs0k92.com^
 ||094kk.com^
 ||0f8zvjr1i.com^
 ||1.15lu.com^
@@ -4040,6 +4041,7 @@
 ||11.yiqig.com^
 ||192168.luyouwang.com^
 ||1f0l.top^
+||1i6h3c0gnw.com^
 ||1wkg.cn^
 ||2016.bkill.net^
 ||2020mustang.com^
@@ -4600,6 +4602,7 @@
 ||estuary98.top^
 ||etahub.com^
 ||ethicalads.io^
+||etiquette33.com^
 ||etjkljs.beauty^
 ||eutrnfnm.com^
 ||events.reddit.com^
@@ -5211,6 +5214,7 @@
 ||n7fyrdeen.com^
 ||n7hnij4fah.com^
 ||nahdlvqwqkzxby.com^
+||naqcghaj5w.com^
 ||nawpush.com^
 ||naxqhla.com^
 ||nbdpbxkf.top^
@@ -5302,6 +5306,7 @@
 ||p2muoczf5.com^
 ||p43c4oysmb.com^
 ||p4p.sina.com.cn^
+||p6cjje4bpy.com^
 ||p6p5ux6ki.com^
 ||paintbrush27.top^
 ||paintbrush82.top^
@@ -5476,6 +5481,7 @@
 ||rlogs.youdao.com^
 ||rmt827wgr.com^
 ||rnikvuneo.com^
+||roilesonuz.icu^
 ||rotovator44.top^
 ||rowlock05.com^
 ||rp9zb27jn1.com^
@@ -5779,6 +5785,7 @@
 ||uvd9re60w.com^
 ||uxfe.cn^
 ||uxjw.cn^
+||uy2453txem.com^
 ||v1.kwpewga.cn^
 ||v1.taksh.cn^
 ||v13hm902a.com^
@@ -5968,6 +5975,7 @@
 ||xlx2ddw4f.com^
 ||xmgi1tqka.com^
 ||xmm.wxc.cc^
+||xmsv803b0q.com^
 ||xn--wxtr44c.video^
 ||xnm4x0ali.com^
 ||xo2ra1fu7.com^
@@ -6010,6 +6018,7 @@
 ||y2o57pzzx.com^
 ||y40milgijh.com^
 ||y55lspa2v6.com^
+||y5ey2l5686.com^
 ||y6p7022ep4.com^
 ||y89fjgm3vc.com^
 ||yakhaknog.com^
@@ -49001,12 +49010,3 @@
 ||inwardupsettingcudgel.com^
 ||inwemo.com^
 ||inwmizqchqjlk.space^
-||inyofzebtuavx.space^
-||inyxxkpjibhyh.com^
-||inzicht.cz.nl^
-||io.fapnow.xxx^
-||io.piupiu.io^
-||io1g.net^
-||ioadserve.com^
-||ioam.de^
-||ioassrlwlhqzk.website^

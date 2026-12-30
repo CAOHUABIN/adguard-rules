@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.30.0420
-! Last modified: 2026-12-30T04:20:58+07:00
+! Version: 2026.12.31.0419
+! Last modified: 2026-12-31T04:19:58+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19915 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (16832 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19926 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (16842 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1173 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (101097 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
-!   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5376 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
-!   [中文/DNS] AWAvenue Ads Rule（hosts 版） (2020 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 125531
+!   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5377 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
+!   [中文/DNS] AWAvenue Ads Rule（hosts 版） (2042 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
+! 合并去重后唯一规则总数: 125565
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -2121,6 +2121,7 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 bid.shanghailingye.cn
 0.0.0.0 bj-td-menta-01-callback.advlion.com
 0.0.0.0 bj.ad.track.66mobi.com
+0.0.0.0 bjuser.jpush.cn
 0.0.0.0 books-analytics-events.apple.com
 0.0.0.0 boost-cmp.hismarttv.com
 0.0.0.0 bootpreload.uve.weibo.com
@@ -2156,6 +2157,8 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 cdn.iads.unitychina.cn
 0.0.0.0 cdn.liftoff-creatives.io
 0.0.0.0 cdn.ynuf.aliapp.org
+0.0.0.0 ce3e75d5-ipv6.jpush.cn
+0.0.0.0 ce3e75d5.jpush.cn
 0.0.0.0 cfg.imtt.qq.com
 0.0.0.0 chat1.jd.com
 0.0.0.0 cheka.biz.weibo.com
@@ -2182,6 +2185,7 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 conf.hpplay.cn
 0.0.0.0 config.chsmarttv.com
 0.0.0.0 config.inmobi.com
+0.0.0.0 config.jpush.cn
 0.0.0.0 config.unityads.unity3d.com
 0.0.0.0 cpc-service-square.aiclk.com
 0.0.0.0 cpro.baidustatic.com
@@ -2313,6 +2317,7 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 ifs.tanx.com
 0.0.0.0 ii.gdt.qq.com
 0.0.0.0 im-x.jd.com
+0.0.0.0 im64.jpush.cn
 0.0.0.0 image-ad.sm.cn
 0.0.0.0 image.hpplay.cn
 0.0.0.0 images.outbrainimg.com
@@ -2336,9 +2341,7 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 ixav-cse.avlyun.com
 0.0.0.0 iyfbodn.com
 0.0.0.0 janapi.jd.com
-0.0.0.0 jiguang.cn
 0.0.0.0 jp.ad.gameley.com
-0.0.0.0 jpush.cn
 0.0.0.0 jpush.html5.qq.com
 0.0.0.0 jpush.io
 0.0.0.0 jswebcollects.kugou.com
@@ -2567,6 +2570,7 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 rtb.adxsenmeng.com
 0.0.0.0 rtb.voiceads.cn
 0.0.0.0 s.amazon-adsystem.com
+0.0.0.0 s.jpush.cn
 0.0.0.0 s1.cdn-sg.advlion.com
 0.0.0.0 s8t.teads.tv
 0.0.0.0 saad.ms.zhangyue.net
@@ -2630,6 +2634,7 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 shihuo.log.shihuocdn.cn
 0.0.0.0 shouji.sogou.com
 0.0.0.0 sigmob.com
+0.0.0.0 sis-ipv6.jpush.cn
 0.0.0.0 skdisplay.jd.com
 0.0.0.0 sl.hpplay.cn
 0.0.0.0 slb-p2p.vcloud.ks-live.com
@@ -2640,6 +2645,8 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 sngmta.qq.com
 0.0.0.0 snowflake.qq.com
 0.0.0.0 ssapi.anythinktech.com
+0.0.0.0 ssp-sdk-api.jiguang.cn
+0.0.0.0 ssp-sdk-status.jiguang.cn
 0.0.0.0 ssp.cloooud.com
 0.0.0.0 staging-notify.sec.miui.com
 0.0.0.0 stat.dongqiudi.com
@@ -2649,6 +2656,8 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 static.fancyapi.com
 0.0.0.0 statichf.shihuocdn.cn
 0.0.0.0 statics.woozooo.com
+0.0.0.0 stats-ipv6.jpush.cn
+0.0.0.0 stats.jpush.cn
 0.0.0.0 stats.wp.com
 0.0.0.0 statsigapi.net
 0.0.0.0 stg-data.ads.heytapmobi.com
@@ -2726,6 +2735,7 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 tracking-adnet.vivo.com.cn
 0.0.0.0 tracking.miui.com
 0.0.0.0 tracking.rus.miui.com
+0.0.0.0 tsis.jpush.cn
 0.0.0.0 tstatic.66mobi.com
 0.0.0.0 tuiguang.meitu.com
 0.0.0.0 tvapp.hpplay.cn
@@ -2761,6 +2771,7 @@ $websocket,domain=wap.yushuwu.cloud
 0.0.0.0 upgrade-update.hismarttv.com
 0.0.0.0 uranus.jd.com
 0.0.0.0 us.l.qq.com
+0.0.0.0 user.jpush.cn
 0.0.0.0 usr-api.aiclk.com
 0.0.0.0 utoken.umeng.com
 0.0.0.0 v.110route.cn
@@ -4224,6 +4235,7 @@ $websocket,domain=wap.yushuwu.cloud
 :: bid.shanghailingye.cn
 :: bj-td-menta-01-callback.advlion.com
 :: bj.ad.track.66mobi.com
+:: bjuser.jpush.cn
 :: books-analytics-events.apple.com
 :: boost-cmp.hismarttv.com
 :: bootpreload.uve.weibo.com
@@ -4259,6 +4271,8 @@ $websocket,domain=wap.yushuwu.cloud
 :: cdn.iads.unitychina.cn
 :: cdn.liftoff-creatives.io
 :: cdn.ynuf.aliapp.org
+:: ce3e75d5-ipv6.jpush.cn
+:: ce3e75d5.jpush.cn
 :: cfg.imtt.qq.com
 :: chat1.jd.com
 :: cheka.biz.weibo.com
@@ -4285,6 +4299,7 @@ $websocket,domain=wap.yushuwu.cloud
 :: conf.hpplay.cn
 :: config.chsmarttv.com
 :: config.inmobi.com
+:: config.jpush.cn
 :: config.unityads.unity3d.com
 :: cpc-service-square.aiclk.com
 :: cpro.baidustatic.com
@@ -4416,6 +4431,7 @@ $websocket,domain=wap.yushuwu.cloud
 :: ifs.tanx.com
 :: ii.gdt.qq.com
 :: im-x.jd.com
+:: im64.jpush.cn
 :: image-ad.sm.cn
 :: image.hpplay.cn
 :: images.outbrainimg.com
@@ -4439,9 +4455,7 @@ $websocket,domain=wap.yushuwu.cloud
 :: ixav-cse.avlyun.com
 :: iyfbodn.com
 :: janapi.jd.com
-:: jiguang.cn
 :: jp.ad.gameley.com
-:: jpush.cn
 :: jpush.html5.qq.com
 :: jpush.io
 :: jswebcollects.kugou.com
@@ -4670,6 +4684,7 @@ $websocket,domain=wap.yushuwu.cloud
 :: rtb.adxsenmeng.com
 :: rtb.voiceads.cn
 :: s.amazon-adsystem.com
+:: s.jpush.cn
 :: s1.cdn-sg.advlion.com
 :: s8t.teads.tv
 :: saad.ms.zhangyue.net
@@ -4733,6 +4748,7 @@ $websocket,domain=wap.yushuwu.cloud
 :: shihuo.log.shihuocdn.cn
 :: shouji.sogou.com
 :: sigmob.com
+:: sis-ipv6.jpush.cn
 :: skdisplay.jd.com
 :: sl.hpplay.cn
 :: slb-p2p.vcloud.ks-live.com
@@ -4743,6 +4759,8 @@ $websocket,domain=wap.yushuwu.cloud
 :: sngmta.qq.com
 :: snowflake.qq.com
 :: ssapi.anythinktech.com
+:: ssp-sdk-api.jiguang.cn
+:: ssp-sdk-status.jiguang.cn
 :: ssp.cloooud.com
 :: staging-notify.sec.miui.com
 :: stat.dongqiudi.com
@@ -4752,6 +4770,8 @@ $websocket,domain=wap.yushuwu.cloud
 :: static.fancyapi.com
 :: statichf.shihuocdn.cn
 :: statics.woozooo.com
+:: stats-ipv6.jpush.cn
+:: stats.jpush.cn
 :: stats.wp.com
 :: statsigapi.net
 :: stg-data.ads.heytapmobi.com
@@ -4829,6 +4849,7 @@ $websocket,domain=wap.yushuwu.cloud
 :: tracking-adnet.vivo.com.cn
 :: tracking.miui.com
 :: tracking.rus.miui.com
+:: tsis.jpush.cn
 :: tstatic.66mobi.com
 :: tuiguang.meitu.com
 :: tvapp.hpplay.cn
@@ -4864,6 +4885,7 @@ $websocket,domain=wap.yushuwu.cloud
 :: upgrade-update.hismarttv.com
 :: uranus.jd.com
 :: us.l.qq.com
+:: user.jpush.cn
 :: usr-api.aiclk.com
 :: utoken.umeng.com
 :: v.110route.cn
@@ -8687,6 +8709,7 @@ ghxi.com##.ad_single_12
 ghxi.com##.entry-content > div[style^="position:"]
 ghxi.com##.widget_html_ad + div[style]
 ghxi.com##.wpcom_ad_wrap:style(position: absolute !important; left: -3000px !important;)
+ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 99; background-color: rgb(204, 68, 68); color: rgb(255, 255, 255);']
 ghxi.com##a[href^="https://www.aipyaipy.com/"]
 ghxi.com#@#.social-item
 ghxi.com,mcdulll.com,pixnet.net##div[id*="-ad-"]
@@ -9559,9 +9582,9 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > [i
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > [id*="00"]:not(.result):not(.result-op) > tbody
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > [id*="00"]:not(.result):not(.result-op) > ul
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > [style*="important"]
+ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div > div[data-placeid]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div.result[data-cost]:has(.c-row > a[target="_blank"] > span:contains(腾讯广告))
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div:has(.ec-tuiguang)
-ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div:not([class]) > div[data-placeid]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div:not([id]) > div[id][data-rendered="true"]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div[class][style]:not([id])
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div[id*="00"]:not(.result):not(.result-op) + div[class]:not(.result):not(.result-op)
@@ -11739,6 +11762,7 @@ riaway.com##.info_message_container
 right.com.cn###hd > div.wp > div.hdc > h2 img.boardlogo
 right.com.cn##.wp > .a_t:has(> table > tbody > tr > td > .adsbygoogle)
 right.com.cn##a[href^="https://jd.dangbei.com/"]
+right.com.cn##body > #enshan_grid_wrap
 right.com.cn#@##sitefocus.focus
 rising.cn###left50
 rising.cn###lowerrightAd
@@ -13649,6 +13673,7 @@ zzzyk.com###Tinfo
 ||03in08p3r1.com^
 ||03mhpavj25.com^
 ||03mnj87wir.com^
+||03stxs0k92.com^
 ||04.lzzncm.com^
 ||042.cn/adver/
 ||0439.com/javascript.php?part=advertisement&
@@ -14459,6 +14484,7 @@ zzzyk.com###Tinfo
 ||1hkmr7jb0.de^
 ||1hmklj60i.com^
 ||1hotu9uyll.com^
+||1i6h3c0gnw.com^
 ||1i8c0f11.de^
 ||1igare0jn.de^
 ||1itot7tm.de^
@@ -47667,6 +47693,7 @@ zzzyk.com###Tinfo
 ||ethylicswears.com^
 ||eticqqlihrwil.space^
 ||etienlw.top^
+||etiquette33.com^
 ||etivbuvltde.com^
 ||etjkljs.beauty^
 ||etjoeybjppksy.site^
@@ -58394,6 +58421,7 @@ zzzyk.com###Tinfo
 ||huifangwen.com^
 ||huihuiqi.com^
 ||huiji-fs.oss-cn-qingdao.aliyuncs.com/huijiad/
+||huijiwiki.com/api/advertising/
 ||huilian.info^
 ||huimg.cn/e/hd.e.wap.
 ||huiruwei.com^
@@ -79198,6 +79226,7 @@ zzzyk.com###Tinfo
 ||nappyattack.com^
 ||nappyneck.com^
 ||nappyonsetstiffness.com^
+||naqcghaj5w.com^
 ||naqcmtpruisyh.space^
 ||naqigs.com^
 ||naqiwjj.icu^
@@ -84502,6 +84531,7 @@ zzzyk.com###Tinfo
 ||p5si0mu8u7.com^
 ||p5y45sk1v3.com^
 ||p66jed4iv.com^
+||p6cjje4bpy.com^
 ||p6kw8oizo.com^
 ||p6n0g0ia.xyz^
 ||p6p5ux6ki.com^
@@ -93354,6 +93384,7 @@ zzzyk.com###Tinfo
 ||roikingdom.com^
 ||roilbereave.click^
 ||roiledmoats.com^
+||roilesonuz.icu^
 ||roinjg.mkluzkoviny.cz^
 ||roirevolution.com^
 ||roirocket.com^
@@ -114101,6 +114132,7 @@ zzzyk.com###Tinfo
 ||uxyqugxmogylb.online^
 ||uxyuwwziecylr.online^
 ||uxzybqtqlauaa.space^
+||uy2453txem.com^
 ||uyamyozivntew.space^
 ||uybtuqphvoirv.site^
 ||uycvcmotpmgsu.online^
@@ -120881,6 +120913,7 @@ zzzyk.com###Tinfo
 ||xms.lol^
 ||xmshqh.com^
 ||xmsqz.com^
+||xmsv803b0q.com^
 ||xmtrading.com^
 ||xmuczhmlqwiye.space^
 ||xmuwxndzrvaqy.site^
@@ -121737,6 +121770,7 @@ zzzyk.com###Tinfo
 ||y4e04gql5o1b.www.nookgaming.com^
 ||y4g8fgj6ra.com^
 ||y55lspa2v6.com^
+||y5ey2l5686.com^
 ||y5kvsuy8wr7c.com^
 ||y66xvgo5i.chuimg.com^
 ||y6a7ap3io3.com^

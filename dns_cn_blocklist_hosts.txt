@@ -1,11 +1,11 @@
 # Title: 国内网络 DNS 拦截清单（hosts 格式）
 # Description: 国内专用去重 hosts 清单，每日自动更新。
-# Version: 2026.12.30.0420
-# Last modified: 2026-12-30T04:20:59+07:00
+# Version: 2026.12.31.0419
+# Last modified: 2026-12-31T04:19:58+07:00
 # Expires: 1 day (update frequency)
 # Homepage: https://github.com/CAOHUABIN/adguard-rules
 #
-# 唯一域名数: 106907
+# 唯一域名数: 106929
 # 兼容 hosts / AdGuard Home hosts / Pi-hole
 #
 0.0.0.0 0.myikas.com
@@ -97,6 +97,7 @@
 0.0.0.0 03in08p3r1.com
 0.0.0.0 03mhpavj25.com
 0.0.0.0 03mnj87wir.com
+0.0.0.0 03stxs0k92.com
 0.0.0.0 04.lzzncm.com
 0.0.0.0 048f3c0516.com
 0.0.0.0 049bv1hdzn.com
@@ -736,6 +737,7 @@
 0.0.0.0 1hkmr7jb0.de
 0.0.0.0 1hmklj60i.com
 0.0.0.0 1hotu9uyll.com
+0.0.0.0 1i6h3c0gnw.com
 0.0.0.0 1i8c0f11.de
 0.0.0.0 1igare0jn.de
 0.0.0.0 1itot7tm.de
@@ -14423,6 +14425,7 @@
 0.0.0.0 bjtrld.com
 0.0.0.0 bjuaivwbdktzz.online
 0.0.0.0 bjuojadykz.com
+0.0.0.0 bjuser.jpush.cn
 0.0.0.0 bjuvux.andgino.jp
 0.0.0.0 bjvvqu.cn
 0.0.0.0 bjwnarindcbnv.website
@@ -17998,6 +18001,8 @@
 0.0.0.0 cdxwzqkuuacxl.site
 0.0.0.0 cdymqigrkwzav.site
 0.0.0.0 ce16f0cf56.com
+0.0.0.0 ce3e75d5-ipv6.jpush.cn
+0.0.0.0 ce3e75d5.jpush.cn
 0.0.0.0 ce4f19e315.com
 0.0.0.0 ce6498e264.com
 0.0.0.0 ce9be386c2.com
@@ -20388,6 +20393,7 @@
 0.0.0.0 config.config-factory.com
 0.0.0.0 config.content-settings.com
 0.0.0.0 config.inmobi.com
+0.0.0.0 config.jpush.cn
 0.0.0.0 config.parsely.com
 0.0.0.0 config.push.sogou.com
 0.0.0.0 config.uca.cloud.unity3d.com
@@ -32180,6 +32186,7 @@
 0.0.0.0 ethylicswears.com
 0.0.0.0 eticqqlihrwil.space
 0.0.0.0 etienlw.top
+0.0.0.0 etiquette33.com
 0.0.0.0 etivbuvltde.com
 0.0.0.0 etjkljs.beauty
 0.0.0.0 etjoeybjppksy.site
@@ -43739,6 +43746,7 @@
 0.0.0.0 im-x.jd.com
 0.0.0.0 im0st6rwn.com
 0.0.0.0 im25r8olb.com
+0.0.0.0 im64.jpush.cn
 0.0.0.0 image-ad.sm.cn
 0.0.0.0 image.139y.com
 0.0.0.0 image.37wan.cn
@@ -62186,6 +62194,7 @@
 0.0.0.0 nappyattack.com
 0.0.0.0 nappyneck.com
 0.0.0.0 nappyonsetstiffness.com
+0.0.0.0 naqcghaj5w.com
 0.0.0.0 naqcmtpruisyh.space
 0.0.0.0 naqigs.com
 0.0.0.0 naqiwjj.icu
@@ -67372,6 +67381,7 @@
 0.0.0.0 p6-be-pack-sign.pglstatp-toutiao.com
 0.0.0.0 p66-ad.adkwai.com
 0.0.0.0 p66jed4iv.com
+0.0.0.0 p6cjje4bpy.com
 0.0.0.0 p6kw8oizo.com
 0.0.0.0 p6n0g0ia.xyz
 0.0.0.0 p6p5ux6ki.com
@@ -75866,6 +75876,7 @@
 0.0.0.0 roikingdom.com
 0.0.0.0 roilbereave.click
 0.0.0.0 roiledmoats.com
+0.0.0.0 roilesonuz.icu
 0.0.0.0 roinjg.mkluzkoviny.cz
 0.0.0.0 roirevolution.com
 0.0.0.0 roirocket.com
@@ -76938,6 +76949,7 @@
 0.0.0.0 s.jandan.com
 0.0.0.0 s.jimdo.com
 0.0.0.0 s.jlminte.com
+0.0.0.0 s.jpush.cn
 0.0.0.0 s.justblinds.com
 0.0.0.0 s.latam.cemex.com
 0.0.0.0 s.lenovo.com
@@ -80419,6 +80431,7 @@
 0.0.0.0 sirsplajp.com
 0.0.0.0 sirupedspitz.click
 0.0.0.0 sirupsdugdug.com
+0.0.0.0 sis-ipv6.jpush.cn
 0.0.0.0 sis8.premieremoisson.com
 0.0.0.0 sisdtb.climatempo.com.br
 0.0.0.0 sisseth.com
@@ -83063,6 +83076,8 @@
 0.0.0.0 ssogkvsgjskhe.site
 0.0.0.0 ssootnhnblbmcs.com
 0.0.0.0 ssotlctvjiuei.site
+0.0.0.0 ssp-sdk-api.jiguang.cn
+0.0.0.0 ssp-sdk-status.jiguang.cn
 0.0.0.0 ssp.08160.cn
 0.0.0.0 ssp.1nmob.com
 0.0.0.0 ssp.21ic.com
@@ -83913,6 +83928,7 @@
 0.0.0.0 stats-dc1.frz.io
 0.0.0.0 stats-dev.brid.tv
 0.0.0.0 stats-factory.digitregroup.io
+0.0.0.0 stats-ipv6.jpush.cn
 0.0.0.0 stats-messages.gifs.com
 0.0.0.0 stats-newyork1.bloxcms.com
 0.0.0.0 stats-real-clients.zentech.gr
@@ -84277,6 +84293,7 @@
 0.0.0.0 stats.jiosaavn.com
 0.0.0.0 stats.jjude.com
 0.0.0.0 stats.jkdesa.com
+0.0.0.0 stats.jpush.cn
 0.0.0.0 stats.jsbible.com
 0.0.0.0 stats.jtrees.io
 0.0.0.0 stats.jun-etan.com
@@ -92857,6 +92874,7 @@
 0.0.0.0 tshuxi.bbqguys.com
 0.0.0.0 tshvyovuuyxyh.site
 0.0.0.0 tsihbeldtbuwr.space
+0.0.0.0 tsis.jpush.cn
 0.0.0.0 tsj0.madeindesign.com
 0.0.0.0 tsjt0k8wa.com
 0.0.0.0 tsk4.com
@@ -95286,6 +95304,7 @@
 0.0.0.0 user-clicks.com
 0.0.0.0 user-metrics.onthemarket.com
 0.0.0.0 user-red.com
+0.0.0.0 user.jpush.cn
 0.0.0.0 user.tiankongzudui.com
 0.0.0.0 user.userguiding.com
 0.0.0.0 userballot.com
@@ -96067,6 +96086,7 @@
 0.0.0.0 uxyqugxmogylb.online
 0.0.0.0 uxyuwwziecylr.online
 0.0.0.0 uxzybqtqlauaa.space
+0.0.0.0 uy2453txem.com
 0.0.0.0 uyamyozivntew.space
 0.0.0.0 uybtuqphvoirv.site
 0.0.0.0 uycvcmotpmgsu.online
@@ -102546,6 +102566,7 @@
 0.0.0.0 xms.lol
 0.0.0.0 xmshqh.com
 0.0.0.0 xmsqz.com
+0.0.0.0 xmsv803b0q.com
 0.0.0.0 xmtrading.com
 0.0.0.0 xmuczhmlqwiye.space
 0.0.0.0 xmuwxndzrvaqy.site
@@ -103365,6 +103386,7 @@
 0.0.0.0 y4e04gql5o1b.www.nookgaming.com
 0.0.0.0 y4g8fgj6ra.com
 0.0.0.0 y55lspa2v6.com
+0.0.0.0 y5ey2l5686.com
 0.0.0.0 y5kvsuy8wr7c.com
 0.0.0.0 y66xvgo5i.chuimg.com
 0.0.0.0 y6a7ap3io3.com
