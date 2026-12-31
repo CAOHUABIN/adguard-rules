@@ -1,14 +1,14 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络 Safari 精简拦截规则（主机名版）
 ! Description: 仅含国内来源（AdGuard Chinese/EasyList China/CJX/anti-AD/jiekouAD/AWAvenue）的 ||域名^ 规则，约 49000 条，适配 iPhone/iPad AdGuard Safari 保护，每日自动更新。
-! Version: 2026.12.31.0419
-! Last modified: 2026-12-31T04:19:58+07:00
+! Version: 2027.1.1.0419
+! Last modified: 2027-01-01T04:19:00+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 只含 Safari 支持的主机名规则 ||域名^，不含进阶语法
 ! 来源: AdGuard Chinese / EasyList China / CJX / anti-AD / jiekouAD / AWAvenue
-! 覆盖域名: 49000/106593（按来源收录数优先截取）
+! 覆盖域名: 49000/106604（按来源收录数优先截取）
 !
 ||enennsa.gushiwen.cn^
 ||udiab1.jianshu.com^
@@ -4382,6 +4382,7 @@
 ||cataract77.top^
 ||cavalcade86.com^
 ||cbqh4uqmzm.com^
+||cbrbbe4dv.com^
 ||ccjyphp.forum^
 ||cdn.wenzhangba.cn^
 ||cdnlog.zhenai.com^
@@ -4511,6 +4512,7 @@
 ||dig.qbao.com^
 ||dig.zjurl.cn^
 ||dinatoikw.com^
+||directory88.com^
 ||disability29.top^
 ||disentangle56.top^
 ||dishwasher46.com^
@@ -4909,6 +4911,7 @@
 ||i14laze0.xyz^
 ||i16vlgqdhh.com^
 ||i2ye9dnle.com^
+||i7ehpuusw.com^
 ||iads.xinmin.cn^
 ||iadsdk.apple.com^
 ||ibns3ibgf.com^
@@ -5062,6 +5065,7 @@
 ||leektiylpi.com^
 ||legislator85.top^
 ||leotard54.com^
+||leqeitdrii.icu^
 ||letvdbrwhbnhrs.com^
 ||lgaekait.com^
 ||lgu7in90o.com^
@@ -5156,6 +5160,7 @@
 ||meihu56.cn^
 ||metheny.cn^
 ||metrika.yandex.ru^
+||mg2pevzr4.com^
 ||mgfikuktpi.com^
 ||mhdnspro.com^
 ||mhgu.cn^
@@ -5922,6 +5927,8 @@
 ||x3lps9uuog.com^
 ||x6kd8l204b.com^
 ||x94pjnejo.com^
+||x9flmz1gp.com^
+||xb5lywbfg.com^
 ||xbold171e.com^
 ||xc.mydrivers.com^
 ||xc5r5huxrr.com^
@@ -5967,6 +5974,7 @@
 ||xjwhtz8.com^
 ||xjwhtz9.com^
 ||xkblzuz.com^
+||xkfrhal.com^
 ||xktoy8fub.com^
 ||xkum.cn^
 ||xlivrdr.com^
@@ -49002,11 +49010,3 @@
 ||invoca.net^
 ||invoca.solutions^
 ||invoiceboldmansfield.com^
-||invoicetick.com^
-||invol.co^
-||involve.asia^
-||involvingparentalducks.com^
-||inwardsscamped.click^
-||inwardupsettingcudgel.com^
-||inwemo.com^
-||inwmizqchqjlk.space^

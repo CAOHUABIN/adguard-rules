@@ -1,21 +1,21 @@
 [Adblock Plus 2.0]
 ! Title: 国内网络专用拦截规则（AdGuard 格式）
 ! Description: 合并 AdGuard Chinese filter + EasyList China + CJX + anti-AD + jiekouAD + AWAvenue 的中文规则合集，聚焦国内站点广告与跟踪，体积更小、误伤更低，每日自动更新。
-! Version: 2026.12.31.0419
-! Last modified: 2026-12-31T04:19:58+07:00
+! Version: 2027.1.1.0418
+! Last modified: 2027-01-01T04:18:59+07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/CAOHUABIN/adguard-rules
 !
 ! 说明: 专为国内网络环境整理，合并去重以下中文/国内来源。聚焦国内站点广告与跟踪拦截，
 !       不含国际全量列表，体积更小、误伤更低。适用于 AdGuard / AdGuard Home / uBlock Origin / Adblock Plus。
 ! 来源清单（合并前原始规则数）：
-!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19926 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
-!   [中文] EasyList China（EasyList 国内补充） (16842 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
+!   [中文/官方] AdGuard Chinese filter（官方中文过滤） (19938 条): https://filters.adtidy.org/extension/ublock/filters/224.txt
+!   [中文] EasyList China（EasyList 国内补充） (16850 条): https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 !   [中文] 乘风广告过滤规则（CJX） (1173 条): https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 !   [中文/DNS] anti-AD（中文广告+跟踪） (101097 条): https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 !   [中文/DNS] jiekouAD 轻量广告拦截（banad） (5377 条): https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 !   [中文/DNS] AWAvenue Ads Rule（hosts 版） (2042 条): https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
-! 合并去重后唯一规则总数: 125565
+! 合并去重后唯一规则总数: 125577
 !
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -1667,6 +1667,7 @@ $websocket,domain=wap.yushuwu.cloud
 /scripts/snstyle.js?v=2$~third-party
 /scrollgg_index.js
 /sda/*$domain=chineseinla.com
+/sdk/ad/request$domain=oflgrjnqr.cc
 /secretmine_out.js
 /sfsafsadfjbbj-dsafjnb-1321533417.
 /shangvsnhfbrq220923.js
@@ -32460,6 +32461,7 @@ zzzyk.com###Tinfo
 ||cbpgpg.bombshellsportswear.com^
 ||cbqh4uqmzm.com^
 ||cbqkiuokpxtti.space^
+||cbrbbe4dv.com^
 ||cbro.win^
 ||cbs.wondershare.com^
 ||cbsloirslgakw.space^
@@ -41740,6 +41742,7 @@ zzzyk.com###Tinfo
 ||directions.mdanderson.org^
 ||directlysmother.com^
 ||directnavbt.com^
+||directory88.com^
 ||directorydessert.com^
 ||directorym.com^
 ||directprimal.com^
@@ -58986,6 +58989,7 @@ zzzyk.com###Tinfo
 ||i6nnwepgm.com^
 ||i7akpd1.xyz^
 ||i7bqmgn87.com^
+||i7ehpuusw.com^
 ||i7kawpnwhb.com^
 ||i7pnx0t.cn^
 ||i7xkqmhjw.com^
@@ -68779,6 +68783,7 @@ zzzyk.com###Tinfo
 ||lepomislahore.com^
 ||leprosyderipia.com^
 ||lepxtxsbucqzl.space^
+||leqeitdrii.icu^
 ||leqrcirjuawwi.site^
 ||lerg.bpafree.cn^
 ||lesayxnqiehdt.website^
@@ -76487,6 +76492,7 @@ zzzyk.com###Tinfo
 ||mg0pfou5o.com^
 ||mg21.com/wp-content/uploads/ad/
 ||mg2connext.com^
+||mg2pevzr4.com^
 ||mgaljegszno.com^
 ||mgatwcupcsojs.space^
 ||mgbfxr.formongde.com^
@@ -90446,6 +90452,7 @@ zzzyk.com###Tinfo
 ||qtaxwgebqeplj.site^
 ||qtbaye.mona.ch^
 ||qtcdjwwotogic.com^
+||qtcqacxq.cc^
 ||qtd95fj.online^
 ||qtdkfh.beautywelt.de^
 ||qtdkxs.travellink.dk^
@@ -98662,6 +98669,7 @@ zzzyk.com###Tinfo
 ||smartoffer.site^
 ||smartology.co^
 ||smartracker.net^
+||smartrecoedge.com^
 ||smartredirect.de^
 ||smartselling.cz^
 ||smarttds.org^
@@ -119956,6 +119964,7 @@ zzzyk.com###Tinfo
 ||x9.shinobi.jp^
 ||x94pjnejo.com^
 ||x9cyu364.xyz^
+||x9flmz1gp.com^
 ||x9flqeptn.com^
 ||xaaaluzygbrgc.space^
 ||xaaitpzcofwdm.site^
@@ -120025,6 +120034,7 @@ zzzyk.com###Tinfo
 ||xazbts.com^
 ||xazhuozhi.com^
 ||xb588.net^
+||xb5lywbfg.com^
 ||xbalamxxugrxh.site^
 ||xbam7box6.com^
 ||xbbnshajxovxo.space^
@@ -120724,6 +120734,7 @@ zzzyk.com###Tinfo
 ||xkcxh.com^
 ||xkdcvahtww.com^
 ||xkddvf.gigantti.fi^
+||xkfrhal.com^
 ||xkfygwyqbecbr.online^
 ||xkgjebxajbgom.online^
 ||xkgtxj.edomator.pl^
@@ -124249,6 +124260,7 @@ zzzyk.com###Tinfo
 ||zgplixcxacduz.online^
 ||zgqgig.skillbox.ru^
 ||zgqpcsvyzwkrg.space^
+||zgqqdllqu.cc^
 ||zgqsc3shr.com^
 ||zgqvlcljuuzyx.website^
 ||zgryqtatsskdj.website^
