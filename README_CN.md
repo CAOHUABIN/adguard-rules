@@ -2,19 +2,19 @@
 
 专为**国内网络环境**整理的轻量拦截规则，聚焦国内站点广告与跟踪拦截，合并去重，不含国际全量列表。
 
-生成日期：2027-01-01 ｜ 唯一规则：**125577** 条 ｜ 唯一域名：**106940** 个
+生成日期：2027-01-02 ｜ 唯一规则：**126498** 条 ｜ 唯一域名：**107880** 个
 
 ## 来源清单
 
-- **[中文/官方] AdGuard Chinese filter（官方中文过滤）**（19938 条）
+- **[中文/官方] AdGuard Chinese filter（官方中文过滤）**（19937 条）
   https://filters.adtidy.org/extension/ublock/filters/224.txt
-- **[中文] EasyList China（EasyList 国内补充）**（16850 条）
+- **[中文] EasyList China（EasyList 国内补充）**（16849 条）
   https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 - **[中文] 乘风广告过滤规则（CJX）**（1173 条）
   https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
-- **[中文/DNS] anti-AD（中文广告+跟踪）**（101097 条）
+- **[中文/DNS] anti-AD（中文广告+跟踪）**（102513 条）
   https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
-- **[中文/DNS] jiekouAD 轻量广告拦截（banad）**（5377 条）
+- **[中文/DNS] jiekouAD 轻量广告拦截（banad）**（5379 条）
   https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt
 - **[中文/DNS] AWAvenue Ads Rule（hosts 版）**（2042 条）
   https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt
