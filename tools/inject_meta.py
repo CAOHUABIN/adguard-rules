@@ -10,7 +10,7 @@
 """
 import sys, datetime, zoneinfo
 
-TZ = zoneinfo.ZoneInfo("Asia/Bangkok")
+TZ = zoneinfo.ZoneInfo("Asia/Shanghai")
 REPO = "https://github.com/CAOHUABIN/adguard-rules"
 
 KEYS = ("Title", "Description", "Version", "Last modified", "Expires", "Homepage")
@@ -48,7 +48,8 @@ def main():
         kept.append(ln)
 
     now = datetime.datetime.now(TZ)
-    version = f"{now.year}.{now.month}.{now.day}.{now.hour:02d}{now.minute:02d}"
+    # 定长补零版本号：YYYY.MM.DD.HHMM（如 2027.01.02.2110），便于排序与比对
+    version = f"{now.year}.{now.month:02d}.{now.day:02d}.{now.hour:02d}{now.minute:02d}"
     iso = now.isoformat(timespec="seconds")
     c = "#" if is_hosts else "!"
 

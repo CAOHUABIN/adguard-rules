@@ -159,6 +159,14 @@ def main():
     lines.append("")
     lines.append("## 订阅地址（jsDelivr CDN，国内可直接访问）")
     lines.append("")
+    lines.append("**推荐：国内外统一订阅（国际+国内合并去重、已应用白名单，AGH 只加这一条）**")
+    lines.append("")
+    lines.append("https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/dns_unified_adguard.txt")
+    lines.append("")
+    lines.append("**白名单放行规则（@@ 例外，可选）**")
+    lines.append("")
+    lines.append("https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/whitelist_adguard.txt")
+    lines.append("")
     cn_subs = [
         ("国内 DNS 拦截（AdGuard `||域名^` 格式，推荐）", "dns_cn_blocklist_adguard.txt"),
         ("国内 DNS 拦截（一行一个域名）", "dns_cn_blocklist.txt"),

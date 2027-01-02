@@ -60,6 +60,25 @@ def main():
                     cn_dns = m.group(1)
                     break
 
+    # 读取统一订阅与白名单统计
+    unified_count = wl_count = None
+    unified_path = os.path.join(OUT, "dns_unified_adguard.txt")
+    wl_path = os.path.join(OUT, "whitelist_adguard.txt")
+    if os.path.exists(unified_path):
+        for line in open(unified_path, encoding="utf-8"):
+            if line.startswith("! 唯一域名数"):
+                m = re.search(r":\s*([\d,]+)", line)
+                if m:
+                    unified_count = m.group(1)
+                    break
+    if os.path.exists(wl_path):
+        for line in open(wl_path, encoding="utf-8"):
+            if line.startswith("! 放行域名数"):
+                m = re.search(r":\s*([\d,]+)", line)
+                if m:
+                    wl_count = m.group(1)
+                    break
+
     L = []
     L.append("# AdGuard 拦截规则合集（每日自动更新）")
     L.append("")
@@ -69,13 +88,32 @@ def main():
     L.append(f"- DNS 拦截域名：**{dns_count}** 个（dns_blocklist*.txt）")
     if cn_rules is not None:
         L.append(f"- 国内网络专用规则：**{cn_rules}** 条 / **{cn_dns}** 个域名（adguard_cn_rules.txt 等）")
+    if unified_count is not None:
+        L.append(f"- **国内外统一 DNS 订阅：{unified_count}** 个域名（dns_unified_adguard.txt，已合并去重并应用白名单）")
+    if wl_count is not None:
+        L.append(f"- 白名单放行域名：**{wl_count}** 个（whitelist_adguard.txt）")
     L.append("")
     L.append("## 订阅地址（AdGuard / AdGuard Home 直接添加）")
     L.append("")
     L.append("> 以下均为 **jsDelivr CDN 加速地址，国内可直接访问**（GitHub raw 在国内常无法访问，仅作海外备用）。")
     L.append("")
+    if unified_count is not None:
+        L.append("### 推荐：只加这一条（国内外合一）")
+        L.append("")
+        L.append("国际 + 国内 DNS 来源合并去重，并已剔除白名单域名。AdGuard Home 只需添加这一条即可覆盖国内外广告与跟踪。")
+        L.append("")
+        L.append("**国内外统一 DNS 拦截（AdGuard `||域名^` 格式）**")
+        L.append("")
+        L.append("https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/dns_unified_adguard.txt")
+        L.append("")
+        L.append("**白名单放行规则（`@@` 例外，可选）**")
+        L.append("")
+        L.append("把误杀的域名写入仓库根目录 `whitelist.txt`（每行一个，默认含子域），每日更新后自动生成；也可作为 AGH 允许列表单独订阅，对所有拦截列表全局生效。")
+        L.append("")
+        L.append("https://cdn.jsdelivr.net/gh/CAOHUABIN/adguard-rules@main/whitelist_adguard.txt")
+        L.append("")
     subs = [
-        ("DNS 拦截（AdGuard `||域名^` 格式，推荐）", "dns_blocklist_adguard.txt"),
+        ("国际 DNS 拦截（AdGuard `||域名^` 格式）", "dns_blocklist_adguard.txt"),
         ("Safari 精简拦截规则（主机名版，约 4.9 万条）", "safari_rules.txt"),
     ]
     for label, fn in subs:
@@ -115,8 +153,10 @@ def main():
     L.append("")
     L.append("## 说明")
     L.append("")
-    L.append("- 本仓库每日自动更新（重新拉取各来源 → 合并去重 → 推送）。")
+    L.append("- 本仓库每日自动更新（重新拉取各来源 → 合并去重 → 白名单过滤 → 推送）。")
     L.append("- 全格式文件较大（数十万条），低配置设备建议用 DNS 域名版。")
+    L.append("- 白名单：编辑 `whitelist.txt`，每行一个域名（`example.com` 同时放行其子域）；统一订阅会剔除命中域名，并生成 `whitelist_adguard.txt` 作为全局 `@@` 例外。")
+    L.append("- 版本号采用定长格式 `YYYY.MM.DD.HHMM`（北京时间），便于排序与比对。")
     L.append("- 生成脚本见 tools/ 目录，可自行复现。")
     L.append("")
     with open(os.path.join(OUT, "README.md"), "w", encoding="utf-8") as f:
